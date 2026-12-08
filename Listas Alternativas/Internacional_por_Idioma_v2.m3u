@@ -1,0 +1,719 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://raw.githubusercontent.com/Lu-a-png/Lista-IPTV/refs/heads/main/Epg/epg_nuvem_25mb.xml,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/br.xml,http://epgontvhdbr.com/" x-tvg-url="https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://raw.githubusercontent.com/Lu-a-png/Lista-IPTV/refs/heads/main/Epg/epg_nuvem_25mb.xml,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/br.xml,http://epgontvhdbr.com/"
+#EXTINF:-1 tvg-id="BemMaisTV.br" tvg-name="Bem Mais TV" tvg-logo="https://i.imgur.com/kG2br4g.png" group-title="TV Aberta em Português",Bem Mais TV
+https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="ColetivaTV.br" tvg-name="Coletiva TV" tvg-logo="" group-title="TV Aberta em Português",Coletiva TV
+https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
+#EXTINF:-1 tvg-id="DemaisTV.br" tvg-name="Demais TV" tvg-logo="" group-title="TV Aberta em Português",Demais TV
+https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
+#EXTINF:-1 tvg-id="DemandAfrica.br" tvg-name="Demand Africa" tvg-logo="https://i.imgur.com/1vnp5N1.png" group-title="TV Aberta em Português",Demand Africa
+https://demandafrica-por-samsungbr.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV" tvg-logo="https://i.imgur.com/ZcHrNoa.png" group-title="TV Aberta em Português",ISTV
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+#EXTINF:-1 tvg-id="NGT.br" tvg-name="NGT" tvg-logo="https://i.imgur.com/u6DuMQk.png" group-title="TV Aberta em Português",NGT
+https://isaocorp.cloudecast.com/ngt/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="PetloversTV.br" tvg-name="Petlovers TV" tvg-logo="https://i.imgur.com/9bGTRlb.png" group-title="TV Aberta em Português",Petlovers TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+#EXTINF:-1 tvg-id="PUCTVGoias.br" tvg-name="PUC TV Goiás" tvg-logo="" group-title="TV Aberta em Português",PUC TV Goiás
+https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
+#EXTINF:-1 tvg-id="RbatvBandPA.br" tvg-name="Rbatv Band PA" tvg-logo="" group-title="TV Aberta em Português",Rbatv Band PA
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/YTWxRSp.png" group-title="TV Aberta em Português",Rede Brasil
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/2c489d00-883d-4633-b143-3e2f1b728d5d/rede_minas_150x150.png" group-title="TV Aberta em Português",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeSPTV.br" tvg-name="Rede SPTV" tvg-logo="https://i.imgur.com/1JqP03l.png" group-title="TV Aberta em Português",Rede SPTV
+https://video01.logicahost.com.br/websptv/websptv/chunklist.m3u8
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV Paraná" tvg-logo="https://images.pluto.tv/channels/6048fc47a44e540007745d2b/colorLogoPNG.png" group-title="TV Aberta em Português",Rede TV Paraná
+https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeUTV.br" tvg-name="Rede UTV" tvg-logo="https://i.imgur.com/0HK61zq.png" group-title="TV Aberta em Português",Rede UTV
+https://utvsoultv.acessaradios.com.br/utvsoultv/utvsoultv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTInteriorSP.br" tvg-name="SBT Interior SP" tvg-logo="https://i.imgur.com/srURmsi.png" group-title="TV Aberta em Português",SBT Interior SP
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="TendaTV.br" tvg-name="Tenda TV" tvg-logo="https://i.imgur.com/tEQn90j.png" group-title="TV Aberta em Português",Tenda TV
+https://tv02.zas.media:1936/tendatv/tendatv/playlist.m3u8
+#EXTINF:-1 tvg-id="TopMixTV.br" tvg-name="Top Mix TV" tvg-logo="https://i.imgur.com/LuvJMBp.png" group-title="TV Aberta em Português",Top Mix TV
+https://video03.logicahost.com.br/topmixtv/topmixtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://i.imgur.com/faZEzAh.png" group-title="TV Aberta em Português",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCafeViola.br" tvg-name="TV Café Viola" tvg-logo="https://i.imgur.com/LXEJ3b2.png" group-title="TV Aberta em Português",TV Café Viola
+https://srv5.zcast.com.br/tvcafe/tvcafe/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCatve.br" tvg-name="TV Catve" tvg-logo="https://i.imgur.com/r18rHyH.png" group-title="TV Aberta em Português",TV Catve
+https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCNB.br" tvg-name="TV CNB" tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="TV Aberta em Português",TV CNB
+https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/chunklist.m3u8
+#EXTINF:-1 tvg-id="TVCulturaNacional.br" tvg-name="TV Cultura" tvg-logo="https://i.imgur.com/zmheeSl.png" group-title="TV Aberta em Português",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV Escola" tvg-logo="https://i.imgur.com/77Vszxq.png" group-title="TV Aberta em Português",TV Escola
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGalegaBlumenau.br" tvg-name="TV Galega" tvg-logo="https://i.imgur.com/PMSiLyy.png" group-title="TV Aberta em Português",TV Galega
+https://cdn.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGalegaBlumenau.br" tvg-name="TV Galega" tvg-logo="https://i.imgur.com/PMSiLyy.png" group-title="TV Aberta em Português",TV Galega
+https://cdn.live.br1.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMarcheti.br" tvg-name="TV Marcheti" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/95/2023/07/logo-tv-projeto-e1690460421190.jpg" group-title="TV Aberta em Português",TV Marcheti
+https://stmv1.samcast.com.br/junior4319/junior4319/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMAX.br" tvg-name="TV MAX" tvg-logo="https://i.imgur.com/2Pg0baJ.png" group-title="TV Aberta em Português",TV MAX
+https://5cf4a2c2512a2.streamlock.net:443/tvmax/tvmax/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMetropole16.br" tvg-name="TV Metropole 16" tvg-logo="https://i.imgur.com/5SsUIpn.png" group-title="TV Aberta em Português",TV Metropole 16
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-id="WTJTV.br" tvg-name="WTJ TV" tvg-logo="" group-title="TV Aberta em Português",WTJ TV
+https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8
+#EXTINF:-1 tvg-id="XtremeTV.br" tvg-name="Xtreme TV" tvg-logo="https://i.imgur.com/VvGaGpj.png" group-title="TV Aberta em Português",Xtreme TV
+https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
+#EXTINF:-1 tvg-id="Zoom.br" tvg-name="Zoom" tvg-logo="https://i.imgur.com/gNt3xcI.png" group-title="TV Aberta em Português",Zoom
+https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:-1 tvg-id="CNBAmerican.br" tvg-name="CNB American" tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="TV Aberta em Inglês",CNB American
+https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/chunklist.m3u8
+#EXTINF:-1 tvg-id="ARTV" tvg-name="ARTV Canal Parlamento" tvg-logo="https://i.imgur.com/UaQXbL1.png" group-title="Notícias em Português",ARTV Canal Parlamento
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/master.m3u8
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="Notícias em Português",Record News
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
+#EXTINF:-1 tvg-id="RTP3.pt" tvg-name="RTP 3" tvg-logo="https://i.imgur.com/MXV6Wl5.png" group-title="Notícias em Português",RTP 3
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP3.pt" tvg-name="RTP 3" tvg-logo="https://i.imgur.com/MXV6Wl5.png" group-title="Notícias em Português",RTP 3
+https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlego.br" tvg-name="TV Alego" tvg-logo="https://i.imgur.com/UyRDotD.png" group-title="Notícias em Português",TV Alego
+https://ngbvqmbygn.zoeweb.tv/alegolive/ngrp:alegolive_all/master.m3u8
+#EXTINF:-1 tvg-id="TVALMG.br" tvg-name="TV ALMG" tvg-logo="https://i.imgur.com/SyzEjqx.png" group-title="Notícias em Português",TV ALMG
+https://streaming.almg.gov.br/live/tvalmg.m3u8
+#EXTINF:-1 tvg-id="TVBRICSPortuguese.ru" tvg-name="TV BRICS (Português)" tvg-logo="https://i.imgur.com/XxkYhC0.png" group-title="Notícias em Português",TV BRICS (Português)
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 tvg-id="BlackNewsChannel.us" tvg-name="Black News Channel" tvg-logo="http://images.pluto.tv/channels/5f1efad04320070007dbb60b/colorLogoPNG.png" group-title="Notícias em Inglês",Black News Channel
+https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DeutscheWelleIngles.us" tvg-name="Deutsche Welle (Inglês)" tvg-logo="https://i.imgur.com/CsHdYhG.png" group-title="Notícias em Inglês",Deutsche Welle (Inglês)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="DeutscheWelleIngles.us" tvg-name="Deutsche Welle (Inglês)" tvg-logo="https://i.imgur.com/CsHdYhG.png" group-title="Notícias em Inglês",Deutsche Welle (Inglês)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1265
+#EXTINF:-1 tvg-id="France24English.fr" tvg-name="France 24 English" tvg-logo="https://i.imgur.com/Tj0KCYI.png" group-title="Notícias em Inglês",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24English.fr" tvg-name="France 24 English" tvg-logo="https://i.imgur.com/Tj0KCYI.png" group-title="Notícias em Inglês",France 24 English
+https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea605674085f0040ddc79d" tvg-name="Law & Crime" tvg-logo="https://i.imgur.com/3LBntt0.png" group-title="Notícias em Inglês",Law & Crime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=970
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea605674085f0040ddc79d" tvg-name="Law & Crime 2" tvg-logo="https://i.imgur.com/3LBntt0.png" group-title="Notícias em Inglês",Law & Crime 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1011
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea605674085f0040ddc79d" tvg-name="Law & Crime 3" tvg-logo="https://i.imgur.com/3LBntt0.png" group-title="Notícias em Inglês",Law & Crime 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1016
+#EXTINF:-1 tvg-id="5459795fc9f133a519bc0bef" tvg-name="Newsy" tvg-logo="http://images.pluto.tv/channels/5459795fc9f133a519bc0bef/colorLogoPNG.png" group-title="Notícias em Inglês",Newsy
+https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+#EXTINF:-1 tvg-id="FRBA3300024L2" tvg-name="Reuters Now" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/reuters_reutersnow_1.png" group-title="Notícias em Inglês",Reuters Now
+https://ajo.prod.reuters.tv/rest/v2/playlist/assets/58197,464695,464688,464478,57445,58156,464697,127706,464687,58089,464661,58117,464511,127694,464474,58090,464715,127785,464752,127680,464740,58118,464712,127800,464733,127800,464701,58061,464541,127710,464507,58048,464622,127681,464625,58147,464452,58061,464617,127711,464449,58018,464479,58058,464539,127679,464466,318501/master.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea71d65252710041e0ccbc" tvg-name="Reuters TV" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/reuters_reutersnow_1.png" group-title="Notícias em Inglês",Reuters TV
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60df3e18541143002f3b8607" tvg-name="USA Today" tvg-logo="https://i.imgur.com/gs2ojmv.png" group-title="Notícias em Inglês",USA Today
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8?us_privacy=1---&did=62274240-07e7-5d94-8dc8-ef68cf19e175&dnt=0&X-Plex-Token=vB1fQVteisRvSpyJtSgH&channelId=60df3e18541143002f3b8607
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-62441016cc4140a6505193da" tvg-name="Very Local" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=949
+#EXTINF:-1 tvg-id="VeryLocalAlbuquerque.us" tvg-name="Very Local Albuquerque" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Albuquerque
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=947
+#EXTINF:-1 tvg-id="VeryLocalBaltimore.us" tvg-name="Very Local Baltimore" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Baltimore
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=941
+#EXTINF:-1 tvg-id="VeryLocalBirmingham.us" tvg-name="Very Local Birmingham" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Birmingham
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=936
+#EXTINF:-1 tvg-id="VeryLocalBoston.us" tvg-name="Very Local Boston" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Boston
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=952
+#EXTINF:-1 tvg-id="VeryLocalBurlington.us" tvg-name="Very Local Burlington" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Burlington
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=956
+#EXTINF:-1 tvg-id="VeryLocalCincinnati.us" tvg-name="Very Local Cincinnati" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Cincinnati
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=938
+#EXTINF:-1 tvg-id="VeryLocalDesMoines.us" tvg-name="Very Local Des Moines" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Des Moines
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=942
+#EXTINF:-1 tvg-id="VeryLocalFTSmith.us" tvg-name="Very Local FT. Smith" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local FT. Smith
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=948
+#EXTINF:-1 tvg-id="VeryLocalGreenville.us" tvg-name="Very Local Greenville" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Greenville
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=945
+#EXTINF:-1 tvg-id="VeryLocalJackson.us" tvg-name="Very Local Jackson" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Jackson
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=955
+#EXTINF:-1 tvg-id="VeryLocalKansas.us" tvg-name="Very Local Kansas" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Kansas
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=933
+#EXTINF:-1 tvg-id="VeryLocalLancaster.us" tvg-name="Very Local Lancaster" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Lancaster
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=946
+#EXTINF:-1 tvg-id="VeryLocalLouisville.us" tvg-name="Very Local Louisville" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Louisville
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=943
+#EXTINF:-1 tvg-id="VeryLocalMaine.us" tvg-name="Very Local Maine" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Maine
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=953
+#EXTINF:-1 tvg-id="VeryLocalManchester.us" tvg-name="Very Local Manchester" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Manchester
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=930
+#EXTINF:-1 tvg-id="VeryLocalMilwaukee.us" tvg-name="Very Local Milwaukee" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Milwaukee
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=944
+#EXTINF:-1 tvg-id="VeryLocalMonterey.us" tvg-name="Very Local Monterey" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Monterey
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=940
+#EXTINF:-1 tvg-id="VeryLocalNewOrleans.us" tvg-name="Very Local New Orleans" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local New Orleans
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=932
+#EXTINF:-1 tvg-id="VeryLocalOklahoma.us" tvg-name="Very Local Oklahoma" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Oklahoma
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=937
+#EXTINF:-1 tvg-id="VeryLocalOmaha.us" tvg-name="Very Local Omaha" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Omaha
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=935
+#EXTINF:-1 tvg-id="VeryLocalOrlando.us" tvg-name="Very Local Orlando" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Orlando
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=934
+#EXTINF:-1 tvg-id="VeryLocalPittsburgh.us" tvg-name="Very Local Pittsburgh" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Pittsburgh
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=931
+#EXTINF:-1 tvg-id="VeryLocalSacramento.us" tvg-name="Very Local Sacramento" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Sacramento
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=939
+#EXTINF:-1 tvg-id="VeryLocalSavannah.us" tvg-name="Very Local Savannah" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Savannah
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=893
+#EXTINF:-1 tvg-id="VeryLocalTampa.us" tvg-name="Very Local Tampa" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Tampa
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=950
+#EXTINF:-1 tvg-id="VeryLocalWestPalmBeach.us" tvg-name="Very Local West Palm Beach" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local West Palm Beach
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=951
+#EXTINF:-1 tvg-id="VeryLocalWinstonSalem.us" tvg-name="Very Local Winston-Salem" tvg-logo="https://i.imgur.com/4aepIMW.png" group-title="Notícias em Inglês",Very Local Winston-Salem
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=954
+#EXTINF:-1 tvg-id="VoxafricaIngles.us" tvg-name="VoxAfrica (Inglês)" tvg-logo="https://i.imgur.com/qjcUn49.png" group-title="Notícias em Inglês",VoxAfrica (Inglês)
+https://1494836162.rsc.cdn77.org/LS-PRG-59570-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170f01b898490041b49dd1" tvg-name="Yahoo Finance" tvg-logo="http://images.pluto.tv/channels/5f161c0a8ba90f0007d5bd0b/colorLogoPNG.png" group-title="Notícias em Inglês",Yahoo Finance
+https://yahoofinance-localnow.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DWEspanol.de" tvg-name="Deutsche Welle (Espanhol)" tvg-logo="https://i.imgur.com/CsHdYhG.png" group-title="Notícias em Espanhol",Deutsche Welle (Espanhol)
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="BilliardTV2.us" tvg-name="Billiard TV 2" tvg-logo="https://i.imgur.com/7B4AahB.png" group-title="Esportes em Inglês",Billiard TV 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2538
+#EXTINF:-1 tvg-id="BilliardTV3.us" tvg-name="Billiard TV 3" tvg-logo="https://i.imgur.com/7B4AahB.png" group-title="Esportes em Inglês",Billiard TV 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=840
+#EXTINF:-1 tvg-id="BilliardTV4.us" tvg-name="Billiard TV 4" tvg-logo="https://i.imgur.com/7B4AahB.png" group-title="Esportes em Inglês",Billiard TV 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2167
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3" tvg-name="Choppertown" tvg-logo="http://images.pluto.tv/channels/5d2646a1970eb273b28db077/colorLogoPNG.png" group-title="Esportes em Inglês",Choppertown
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=963
+#EXTINF:-1 tvg-id="foxsports.com.au" tvg-name="Fox Sports News" tvg-logo="https://i.imgur.com/vLdszKt.png" group-title="Esportes em Inglês",Fox Sports News
+https://austchannel-live.akamaized.net/hls/live/2002736/austchannel-sport/master.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-605a309dc5acdc002c7a20aa" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/oqT92nF.png" group-title="Esportes em Inglês",FTF Sports
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=843
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5fd115bdb7ef8d002dcf1820" tvg-name="Hard Knocks" tvg-logo="https://i.imgur.com/xxRq9Z3.png" group-title="Esportes em Inglês",Hard Knocks
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1352
+#EXTINF:-1 tvg-id="ATBA3300030EZ" tvg-name="Horse and Country" tvg-logo="https://i.imgur.com/iVRlKNH.png" group-title="Esportes em Inglês",Horse and Country
+https://hncfree-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GBBA2200008YU" tvg-name="Horse and Country" tvg-logo="https://i.imgur.com/iVRlKNH.png" group-title="Esportes em Inglês",Horse and Country
+https://hncfree-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LacrosseTV.us" tvg-name="Lacrosse TV" tvg-logo="https://i.imgur.com/7ky7XsD.png" group-title="Esportes em Inglês",Lacrosse TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2000
+#EXTINF:-1 tvg-id="LSN.us" tvg-name="LSN" tvg-logo="https://i.imgur.com/Tuwpis1.png" group-title="Esportes em Inglês",LSN
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=842
+#EXTINF:-1 tvg-id="LSN2.us" tvg-name="LSN 2" tvg-logo="https://i.imgur.com/Tuwpis1.png" group-title="Esportes em Inglês",LSN 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1132
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=443
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 10" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 10
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=846
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 14" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 14
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1755
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 15" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 15
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2020
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 2" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=444
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 3" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=460
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 4" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1314
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 7" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Inglês",Motorvision 7
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60aeb5cd87f9b1002ce12323" tvg-name="NHRA Championship Drag Racing 1" tvg-logo="https://i.imgur.com/8OgnSVV.png" group-title="Esportes em Inglês",NHRA Championship Drag Racing 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=732
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60aeb5cd87f9b1002ce12323" tvg-name="NHRA Championship Drag Racing 2" tvg-logo="https://i.imgur.com/8OgnSVV.png" group-title="Esportes em Inglês",NHRA Championship Drag Racing 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=733
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60aeb5cd87f9b1002ce12323" tvg-name="NHRA Championship Drag Racing 3" tvg-logo="https://i.imgur.com/8OgnSVV.png" group-title="Esportes em Inglês",NHRA Championship Drag Racing 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=734
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60aeb5cd87f9b1002ce12323" tvg-name="NHRA Championship Drag Racing 5" tvg-logo="https://i.imgur.com/8OgnSVV.png" group-title="Esportes em Inglês",NHRA Championship Drag Racing 5
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2010
+#EXTINF:-1 tvg-id="5ecd60a893483f0007d9b98d" tvg-name="Outside TV" tvg-logo="http://images.pluto.tv/channels/5ecd60a893483f0007d9b98d/colorLogoPNG.png" group-title="Esportes em Inglês",Outside TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=379
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60afc726623f2f002c5bb49f" tvg-name="Poker Night" tvg-logo="https://i.imgur.com/OtX1uj2.png" group-title="Esportes em Inglês",Poker Night
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1353
+#EXTINF:-1 tvg-id="RedBullTV.us" tvg-name="Red Bull TV" tvg-logo="https://i.imgur.com/f9B5Dnp.png" group-title="Esportes em Inglês",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.uk" tvg-name="Red Bull TV" tvg-logo="https://i.imgur.com/f9B5Dnp.png" group-title="Esportes em Inglês",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/622817/BoRB-US/master.m3u8
+#EXTINF:-1 tvg-id="SkyRacing1.uk" tvg-name="Sky Racing 1" tvg-logo="https://i.imgur.com/QweV0BP.png" group-title="Esportes em Inglês",Sky Racing 1
+https://skylivetab-i.akamaihd.net/hls/live/569779/tablive/sky1.m3u8
+#EXTINF:-1 tvg-id="SkyRacing2.uk" tvg-name="Sky Racing 2" tvg-logo="https://i.imgur.com/7MkX0Ct.png" group-title="Esportes em Inglês",Sky Racing 2
+https://skylivetab-i.akamaihd.net/hls/live/569779/tablive/sky2.m3u8
+#EXTINF:-1 tvg-id="Slopes.us" tvg-name="Slopes" tvg-logo="https://i.imgur.com/96KsJdS.png" group-title="Esportes em Inglês",Slopes
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=72
+#EXTINF:-1 tvg-id="Slopes.us" tvg-name="Slopes" tvg-logo="https://i.imgur.com/96KsJdS.png" group-title="Esportes em Inglês",Slopes
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2585
+#EXTINF:-1 tvg-id="Slopes.us" tvg-name="Slopes" tvg-logo="https://i.imgur.com/96KsJdS.png" group-title="Esportes em Inglês",Slopes
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2596
+#EXTINF:-1 tvg-id="SwerveSports.us" tvg-name="Swerve Sports" tvg-logo="https://i.imgur.com/QOZyeg6.png" group-title="Esportes em Inglês",Swerve Sports
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1555
+#EXTINF:-1 tvg-id="TennisChannel.uk" tvg-name="Tennis Channel" tvg-logo="https://i.imgur.com/n3C7ytq.png" group-title="Esportes em Inglês",Tennis Channel
+https://tennischannel-intl-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.au" tvg-name="Trace Sport Stars" tvg-logo="https://i.imgur.com/ndCkouf.png" group-title="Esportes em Inglês",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldBilliardsTV.us" tvg-name="World Billiards TV" tvg-logo="https://i.imgur.com/D20gKxq.png" group-title="Esportes em Inglês",World Billiards TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=297
+#EXTINF:-1 tvg-id="WorldBilliardsTV3.us" tvg-name="World Billiards TV 3" tvg-logo="https://i.imgur.com/D20gKxq.png" group-title="Esportes em Inglês",World Billiards TV 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=869
+#EXTINF:-1 tvg-id="WorldBilliardsTV3.us" tvg-name="World Billiards TV 3" tvg-logo="https://i.imgur.com/D20gKxq.png" group-title="Esportes em Inglês",World Billiards TV 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=874
+#EXTINF:-1 tvg-id="XFCTV.us" tvg-name="XFC TV" tvg-logo="https://i.imgur.com/3JC3DOb.png" group-title="Esportes em Inglês",XFC TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2351
+#EXTINF:-1 tvg-id="XFCTV.us" tvg-name="XFC TV" tvg-logo="https://i.imgur.com/3JC3DOb.png" group-title="Esportes em Inglês",XFC TV
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=1986
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-60da3a5c0d1cc1002c38370e" tvg-name="Motorvision" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Espanhol",Motorvision
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=757
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-60da3a5c0d1cc1002c38370e" tvg-name="Motorvision" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Espanhol",Motorvision
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1677
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-60da3a5c0d1cc1002c38370e" tvg-name="Motorvision" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="Esportes em Espanhol",Motorvision
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2182
+#EXTINF:-1 tvg-id="Moviesphere.br" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/DF6CIfC.png" group-title="Filmes e Séries em Português",MovieSphere
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-runtimelatam/playlist.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetworkBrasil.br" tvg-name="MyTime Movie Network Brasil" tvg-logo="https://i.imgur.com/Fvg43uJ.png" group-title="Filmes e Séries em Português",MyTime Movie Network Brasil
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Runtime.br" tvg-name="RunTime" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
+#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="RunTime Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Ação
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552
+#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="RunTime Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Ação
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6128
+#EXTINF:-1 tvg-id="RuntimeCinespanto.br" tvg-name="RunTime CinEspanto" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime CinEspanto
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
+#EXTINF:-1 tvg-id="RuntimeComedia.br" tvg-name="RunTime Comédia" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Comédia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
+#EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="RunTime Crime" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Crime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
+#EXTINF:-1 tvg-id="RuntimeFamilia.br" tvg-name="RunTime Família" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Família
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
+#EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="RunTime Romance" tvg-logo="https://i.imgur.com/4c7bwSN.png" group-title="Filmes e Séries em Português",RunTime Romance
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
+#EXTINF:-1 tvg-id="24HourFreeMovies.us" tvg-name="24 Hour Free Movies" tvg-logo="https://i.imgur.com/3SuqJaK.png" group-title="Filmes e Séries em Inglês",24 Hour Free Movies
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1356
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-616df1e90dfa27ee465797fa" tvg-name="CineLife" tvg-logo="" group-title="Filmes e Séries em Inglês",CineLife
+https://magnolia-cinelife.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinepride.us" tvg-name="Cinepride" tvg-logo="https://i.imgur.com/D9TPZPk.png" group-title="Filmes e Séries em Inglês",Cinepride
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2579
+#EXTINF:-1 tvg-id="Cinepride.us" tvg-name="Cinepride" tvg-logo="https://i.imgur.com/D9TPZPk.png" group-title="Filmes e Séries em Inglês",Cinepride
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2591
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621674502c2627c068e73ada" tvg-name="FrightFlix" tvg-logo="https://i.imgur.com/zRU6SZi.png" group-title="Filmes e Séries em Inglês",FrightFlix
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2582
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621674502c2627c068e73ada" tvg-name="FrightFlix" tvg-logo="https://i.imgur.com/zRU6SZi.png" group-title="Filmes e Séries em Inglês",FrightFlix
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2594
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672e42c2627c068e73ad8" tvg-name="Galxy TV 1" tvg-logo="https://i.imgur.com/iuosgyp.png" group-title="Filmes e Séries em Inglês",Galxy TV 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2595
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672e42c2627c068e73ad8" tvg-name="Galxy TV 2" tvg-logo="https://i.imgur.com/iuosgyp.png" group-title="Filmes e Séries em Inglês",Galxy TV 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=82
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672e42c2627c068e73ad8" tvg-name="Galxy TV 3" tvg-logo="https://i.imgur.com/iuosgyp.png" group-title="Filmes e Séries em Inglês",Galxy TV 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2584
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f64c4ef35f612003f6ffe30" tvg-name="Hi-YAH!" tvg-logo="https://i.imgur.com/Bq0AGTk.png" group-title="Filmes e Séries em Inglês",Hi-YAH!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1119
+#EXTINF:-1 tvg-id="HorrorMachine.us" tvg-name="Horror Machine" tvg-logo="" group-title="Filmes e Séries em Inglês",Horror Machine
+https://linear-82.frequency.stream/dist/localnow/82/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="KmoviesIngles.us" tvg-name="KMovies (Inglês)" tvg-logo="https://i.imgur.com/wncVwti.png" group-title="Filmes e Séries em Inglês",KMovies (Inglês)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+#EXTINF:-1 tvg-id="Kmovies2Ingles.us" tvg-name="KMovies 2 (Inglês)" tvg-logo="https://i.imgur.com/wncVwti.png" group-title="Filmes e Séries em Inglês",KMovies 2 (Inglês)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=742
+#EXTINF:-1 tvg-id="Kmovies3Ingles.us" tvg-name="KMovies 3 (Inglês)" tvg-logo="https://i.imgur.com/wncVwti.png" group-title="Filmes e Séries em Inglês",KMovies 3 (Inglês)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
+#EXTINF:-1 tvg-id="ESBA2200004G5" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/Fvg43uJ.png" group-title="Filmes e Séries em Inglês",MyTime Movie Network
+https://mytime-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheArchive.us" tvg-name="The Archive" tvg-logo="https://i.imgur.com/jRHBzOm.png" group-title="Filmes e Séries em Inglês",The Archive
+https://dai.google.com/linear/hls/event/MdbYPXWRStmMq1DaQhsBUw/master.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6196c9241d310bf925e02616" tvg-name="The Lone Star Channel" tvg-logo="https://i.imgur.com/Sxf26dk.png" group-title="Filmes e Séries em Inglês",The Lone Star Channel
+https://lonestar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WatchItScream.us" tvg-name="Watch It Scream!" tvg-logo="https://i.imgur.com/G7IOBNf.png" group-title="Filmes e Séries em Inglês",Watch It Scream!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2587
+#EXTINF:-1 tvg-id="WatchItScream.us" tvg-name="Watch It Scream!" tvg-logo="https://i.imgur.com/G7IOBNf.png" group-title="Filmes e Séries em Inglês",Watch It Scream!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2598
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-617afafd7ab406f93af02607" tvg-name="Horrorfy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fe3c7159-2d42-47c3-a112-2c0cd847e4ef/horrorfy_logo.png" group-title="Filmes e Séries em Espanhol",Horrorfy
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01024-olympusat-horrorfy-plex/playlist.m3u8?us_privacy=1---&did=62274240-07e7-5d94-8dc8-ef68cf19e175&dnt=0&X-Plex-To
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f5132e362fe160040f26c15" tvg-name="Runtime Español" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/runtime-espanol.png" group-title="Filmes e Séries em Espanhol",Runtime Español
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154
+#EXTINF:-1 tvg-id="ToonGogglesEmPortugues.br" tvg-name="Toon Goggles em Português" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Português",Toon Goggles em Português
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=274
+#EXTINF:-1 tvg-id="ToonGogglesEmPortugues.br" tvg-name="Toon Goggles em Português" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Português",Toon Goggles em Português
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=465
+#EXTINF:-1 tvg-id="ToonGogglesEmPortugues.br" tvg-name="Toon Goggles em Português" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Português",Toon Goggles em Português
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1296
+#EXTINF:-1 tvg-id="ToonGogglesEmPortugues.br" tvg-name="Toon Goggles em Português" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Português",Toon Goggles em Português
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5442
+#EXTINF:-1 tvg-id="AdventuresOfSonicTheHedgehog.us" tvg-name="Adventures of Sonic the Hedgehog" tvg-logo="https://i.imgur.com/OsYajEP.png" group-title="Infantil em Inglês",Adventures of Sonic the Hedgehog
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2365
+#EXTINF:-1 tvg-id="AngryBirds.us" tvg-name="Angry Birds" tvg-logo="https://i.imgur.com/zuNWELM.png" group-title="Infantil em Inglês",Angry Birds
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=547
+#EXTINF:-1 tvg-id="AngryBirds.us" tvg-name="Angry Birds" tvg-logo="https://i.imgur.com/zuNWELM.png" group-title="Infantil em Inglês",Angry Birds
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=823
+#EXTINF:-1 tvg-id="BabyEinstein.us" tvg-name="Baby Einstein" tvg-logo="https://i.imgur.com/04IizxF.png" group-title="Infantil em Inglês",Baby Einstein
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1398
+#EXTINF:-1 tvg-id="BabyEinstein2.us" tvg-name="Baby Einstein 2" tvg-logo="https://i.imgur.com/04IizxF.png" group-title="Infantil em Inglês",Baby Einstein 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=60
+#EXTINF:-1 tvg-id="BabyEinstein3.us" tvg-name="Baby Einstein 3" tvg-logo="https://i.imgur.com/04IizxF.png" group-title="Infantil em Inglês",Baby Einstein 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=563
+#EXTINF:-1 tvg-id="CampCoolKids.us" tvg-name="Camp Cool Kids" tvg-logo="https://i.imgur.com/7Q2o4Ar.png" group-title="Infantil em Inglês",Camp Cool Kids
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=285
+#EXTINF:-1 tvg-id="CampSpoopy.us" tvg-name="Camp Spoopy" tvg-logo="https://i.imgur.com/NerxSEb.png" group-title="Infantil em Inglês",Camp Spoopy
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=264
+#EXTINF:-1 tvg-id="CanalDasCriancas.us" tvg-name="Canal das Crianças" tvg-logo="https://i.imgur.com/g505N5r.png" group-title="Infantil em Inglês",Canal das Crianças
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=271
+#EXTINF:-1 tvg-id="CanalDasCriancas2.us" tvg-name="Canal das Crianças 2" tvg-logo="https://i.imgur.com/g505N5r.png" group-title="Infantil em Inglês",Canal das Crianças 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=465
+#EXTINF:-1 tvg-id="CanalDeFilmeParaCriancas.us" tvg-name="Canal de Filme para Crianças" tvg-logo="https://i.imgur.com/g505N5r.png" group-title="Infantil em Inglês",Canal de Filme para Crianças
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=292
+#EXTINF:-1 tvg-id="CanalDeFilmeParaCriancas2.us" tvg-name="Canal de Filme para Crianças 2" tvg-logo="https://i.imgur.com/g505N5r.png" group-title="Infantil em Inglês",Canal de Filme para Crianças 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=294
+#EXTINF:-1 tvg-id="EddieSWonderland.us" tvg-name="Eddie's Wonderland" tvg-logo="https://i.imgur.com/V7F9oa1.png" group-title="Infantil em Inglês",Eddie's Wonderland
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=294
+#EXTINF:-1 tvg-id="GrossOutTV.us" tvg-name="Gross Out TV" tvg-logo="https://i.imgur.com/9BnMuCk.png" group-title="Infantil em Inglês",Gross Out TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=41
+#EXTINF:-1 tvg-id="KartoonChannel.us" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/nZwgvCt.png" group-title="Infantil em Inglês",Kartoon Channel!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=252
+#EXTINF:-1 tvg-id="KartoonChannel3.us" tvg-name="Kartoon Channel! 3" tvg-logo="https://i.imgur.com/nZwgvCt.png" group-title="Infantil em Inglês",Kartoon Channel! 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=251
+#EXTINF:-1 tvg-id="KartoonChannel4.us" tvg-name="Kartoon Channel! 4" tvg-logo="https://i.imgur.com/nZwgvCt.png" group-title="Infantil em Inglês",Kartoon Channel! 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=548
+#EXTINF:-1 tvg-id="KartoonChannel6.us" tvg-name="Kartoon Channel! 6" tvg-logo="https://i.imgur.com/nZwgvCt.png" group-title="Infantil em Inglês",Kartoon Channel! 6
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=696
+#EXTINF:-1 tvg-id="KartoonChannel7.us" tvg-name="Kartoon Channel! 7" tvg-logo="https://i.imgur.com/nZwgvCt.png" group-title="Infantil em Inglês",Kartoon Channel! 7
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2613
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea605574085f0040ddc797" tvg-name="KidsFlix" tvg-logo="https://i.imgur.com/T5Gtuln.png" group-title="Infantil em Inglês",KidsFlix
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5eea605574085f0040ddc797" tvg-name="KidsFlix 2" tvg-logo="https://i.imgur.com/T5Gtuln.png" group-title="Infantil em Inglês",KidsFlix 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=134
+#EXTINF:-1 tvg-id="Mytoonz.us" tvg-name="MyToonz" tvg-logo="https://i.imgur.com/DhfY2xc.jpg" group-title="Infantil em Inglês",MyToonz
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-id="OmNomStories.us" tvg-name="Om Nom Stories" tvg-logo="https://i.imgur.com/QGLGOJk.png" group-title="Infantil em Inglês",Om Nom Stories
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=34
+#EXTINF:-1 tvg-id="KETCDT2.us" tvg-name="PBS Kids" tvg-logo="https://i.imgur.com/uepDxAh.png" group-title="Infantil em Inglês",PBS Kids
+https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="KETCDT2.us" tvg-name="PBS Kids" tvg-logo="https://i.imgur.com/uepDxAh.png" group-title="Infantil em Inglês",PBS Kids
+https://livestream.pbskids.org/out/v1/1e3d77b418ad4a819b3f4c80ac0373b5/est.m3u8?CatOTA21117&NationalWebstream
+#EXTINF:-1 tvg-id="RyanAndFriends.au" tvg-name="Ryan and Friends" tvg-logo="https://i.imgur.com/M8VTWFk.jpg" group-title="Infantil em Inglês",Ryan and Friends
+https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SparklePower.us" tvg-name="Sparkle Power" tvg-logo="https://i.imgur.com/eCIWYV2.png" group-title="Infantil em Inglês",Sparkle Power
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=35
+#EXTINF:-1 tvg-id="SparklePower.us" tvg-name="Sparkle Power" tvg-logo="https://i.imgur.com/eCIWYV2.png" group-title="Infantil em Inglês",Sparkle Power
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=826
+#EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-name="Super Simple Songs" tvg-logo="https://i.imgur.com/PIMngg9.png" group-title="Infantil em Inglês",Super Simple Songs
+https://janson-supersimplesongs-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tayo.us" tvg-name="Tayo" tvg-logo="https://i.imgur.com/cijaMiN.png?1" group-title="Infantil em Inglês",Tayo
+https://tayo-lyd-lg.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TGJunior.us" tvg-name="TG Junior" tvg-logo="https://i.imgur.com/XusVyxA.jpg" group-title="Infantil em Inglês",TG Junior
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=31
+#EXTINF:-1 tvg-id="TGJunior2.us" tvg-name="TG Junior 2" tvg-logo="https://i.imgur.com/XusVyxA.jpg" group-title="Infantil em Inglês",TG Junior 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=36
+#EXTINF:-1 tvg-id="TGJunior4.us" tvg-name="TG Junior 4" tvg-logo="https://i.imgur.com/XusVyxA.jpg" group-title="Infantil em Inglês",TG Junior 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=264
+#EXTINF:-1 tvg-id="TGJunior5.us" tvg-name="TG Junior 5" tvg-logo="https://i.imgur.com/XusVyxA.jpg" group-title="Infantil em Inglês",TG Junior 5
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=824
+#EXTINF:-1 tvg-id="TGMovies.us" tvg-name="TG Movies" tvg-logo="https://i.imgur.com/US6Elbf.png" group-title="Infantil em Inglês",TG Movies
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=286
+#EXTINF:-1 tvg-id="TGMovies2.us" tvg-name="TG Movies 2" tvg-logo="https://i.imgur.com/US6Elbf.png" group-title="Infantil em Inglês",TG Movies 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=827
+#EXTINF:-1 tvg-id="TGMovies3.us" tvg-name="TG Movies 3" tvg-logo="https://i.imgur.com/US6Elbf.png" group-title="Infantil em Inglês",TG Movies 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=285
+#EXTINF:-1 tvg-id="TGMovies4.us" tvg-name="TG Movies 4" tvg-logo="https://i.imgur.com/US6Elbf.png" group-title="Infantil em Inglês",TG Movies 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=291
+#EXTINF:-1 tvg-id="TGMovies5.us" tvg-name="TG Movies 5" tvg-logo="https://i.imgur.com/US6Elbf.png" group-title="Infantil em Inglês",TG Movies 5
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=293
+#EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="Toon Goggles" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=33
+#EXTINF:-1 tvg-id="ToonGoggles10.us" tvg-name="Toon Goggles 10" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 10
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=158
+#EXTINF:-1 tvg-id="ToonGoggles11.us" tvg-name="Toon Goggles 11" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 11
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=172
+#EXTINF:-1 tvg-id="ToonGoggles12.us" tvg-name="Toon Goggles 12" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 12
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=189
+#EXTINF:-1 tvg-id="ToonGoggles13.us" tvg-name="Toon Goggles 13" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 13
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=191
+#EXTINF:-1 tvg-id="ToonGoggles14.us" tvg-name="Toon Goggles 14" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 14
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=193
+#EXTINF:-1 tvg-id="ToonGoggles15.us" tvg-name="Toon Goggles 15" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 15
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=199
+#EXTINF:-1 tvg-id="ToonGoggles16.us" tvg-name="Toon Goggles 16" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 16
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=188
+#EXTINF:-1 tvg-id="ToonGoggles17.us" tvg-name="Toon Goggles 17" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 17
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=190
+#EXTINF:-1 tvg-id="ToonGoggles19.us" tvg-name="Toon Goggles 19" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 19
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=198
+#EXTINF:-1 tvg-id="ToonGoggles2.us" tvg-name="Toon Goggles 2" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=37
+#EXTINF:-1 tvg-id="ToonGoggles20.us" tvg-name="Toon Goggles 20" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 20
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=195
+#EXTINF:-1 tvg-id="ToonGoggles21.us" tvg-name="Toon Goggles 21" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 21
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=222
+#EXTINF:-1 tvg-id="ToonGoggles22.us" tvg-name="Toon Goggles 22" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 22
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=223
+#EXTINF:-1 tvg-id="ToonGoggles23.us" tvg-name="Toon Goggles 23" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 23
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=60
+#EXTINF:-1 tvg-id="ToonGoggles24.us" tvg-name="Toon Goggles 24" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 24
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=61
+#EXTINF:-1 tvg-id="ToonGoggles27.us" tvg-name="Toon Goggles 27" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 27
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=225
+#EXTINF:-1 tvg-id="ToonGoggles28.us" tvg-name="Toon Goggles 28" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 28
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1312
+#EXTINF:-1 tvg-id="ToonGoggles29.us" tvg-name="Toon Goggles 29" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 29
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1316
+#EXTINF:-1 tvg-id="ToonGoggles30.us" tvg-name="Toon Goggles 30" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 30
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=264
+#EXTINF:-1 tvg-id="ToonGoggles31.us" tvg-name="Toon Goggles 31" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 31
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=275
+#EXTINF:-1 tvg-id="ToonGoggles32.us" tvg-name="Toon Goggles 32" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 32
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
+#EXTINF:-1 tvg-id="ToonGoggles33.us" tvg-name="Toon Goggles 33" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 33
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=592
+#EXTINF:-1 tvg-id="ToonGoggles34.us" tvg-name="Toon Goggles 34" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 34
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=562
+#EXTINF:-1 tvg-id="ToonGoggles38.us" tvg-name="Toon Goggles 38" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 38
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=619
+#EXTINF:-1 tvg-id="ToonGoggles39.us" tvg-name="Toon Goggles 39" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 39
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=805
+#EXTINF:-1 tvg-id="ToonGoggles4.us" tvg-name="Toon Goggles 4" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=142
+#EXTINF:-1 tvg-id="ToonGoggles40.us" tvg-name="Toon Goggles 40" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 40
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2541
+#EXTINF:-1 tvg-id="ToonGoggles41.us" tvg-name="Toon Goggles 41" tvg-logo="https://i.imgur.com/eCIWYV2.png" group-title="Infantil em Inglês",Toon Goggles 41
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=125
+#EXTINF:-1 tvg-id="ToonGoggles43.us" tvg-name="Toon Goggles 43" tvg-logo="https://i.imgur.com/eCIWYV2.png" group-title="Infantil em Inglês",Toon Goggles 43
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1378
+#EXTINF:-1 tvg-id="ToonGoggles44.us" tvg-name="Toon Goggles 44" tvg-logo="https://i.imgur.com/eCIWYV2.png" group-title="Infantil em Inglês",Toon Goggles 44
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=825
+#EXTINF:-1 tvg-id="ToonGoggles5.us" tvg-name="Toon Goggles 5" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 5
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=100
+#EXTINF:-1 tvg-id="ToonGoggles6.us" tvg-name="Toon Goggles 6" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 6
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=58
+#EXTINF:-1 tvg-id="ToonGoggles7.us" tvg-name="Toon Goggles 7" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 7
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=59
+#EXTINF:-1 tvg-id="ToonGoggles8.us" tvg-name="Toon Goggles 8" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=143
+#EXTINF:-1 tvg-id="ToonGoggles9.us" tvg-name="Toon Goggles 9" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="Infantil em Inglês",Toon Goggles 9
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=157
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672612c2627c068e73ad6" tvg-name="Watch It Kid!" tvg-logo="https://i.imgur.com/TWjb72Q.png" group-title="Infantil em Inglês",Watch It Kid!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=84
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672612c2627c068e73ad6" tvg-name="Watch It Kid!" tvg-logo="https://i.imgur.com/TWjb72Q.png" group-title="Infantil em Inglês",Watch It Kid!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2586
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621672612c2627c068e73ad6" tvg-name="Watch It Kid!" tvg-logo="https://i.imgur.com/TWjb72Q.png" group-title="Infantil em Inglês",Watch It Kid!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2597
+#EXTINF:-1 tvg-id="ZooMoo.us" tvg-name="Zoo Moo" tvg-logo="https://i.imgur.com/bQS9dl0.png" group-title="Infantil em Inglês",Zoo Moo
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=40
+#EXTINF:-1 tvg-id="ZooMoo.us" tvg-name="Zoo Moo" tvg-logo="https://i.imgur.com/bQS9dl0.png" group-title="Infantil em Inglês",Zoo Moo
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=467
+#EXTINF:-1 tvg-id="BigBuckBunny.es" tvg-name="Big Buck Bunny" tvg-logo="https://i.imgur.com/oTff37d.png" group-title="Infantil em Espanhol",Big Buck Bunny
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1268
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=771
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español 2" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=533
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español 4" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=514
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español 5" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español 5
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=658
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español 7" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español 7
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1746
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6041643175c115002dc51259" tvg-name="Toon Goggles en Español 8" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/Toon-Goggles-en-Espanol_logo_dark.png" group-title="Infantil em Espanhol",Toon Goggles en Español 8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1297
+#EXTINF:-1 tvg-id="SpaceTodayTV.br" tvg-name="Space Today TV" tvg-logo="" group-title="Documentários em Português",Space Today TV
+https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
+#EXTINF:-1 tvg-id="GuinnessWorldRecords.us" tvg-name="Guinness World Records" tvg-logo="https://i.imgur.com/ZPA2yTM.png" group-title="Documentários em Inglês",Guinness World Records
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=567
+#EXTINF:-1 tvg-id="UNWebTV.us" tvg-name="ONU Web TV" tvg-logo="https://i.imgur.com/lPyJhBN.png" group-title="Documentários em Inglês",ONU Web TV
+https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/KgzDPn4.png" group-title="Documentários em Inglês",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+#EXTINF:-1 tvg-id="Timeline.uk" tvg-name="Timeline" tvg-logo="https://i.imgur.com/AzZhwWR.jpg" group-title="Documentários em Inglês",Timeline
+https://timeline-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-614398a08f30fa61e0da7c97" tvg-name="True History" tvg-logo="https://i.imgur.com/j3libxD.png" group-title="Documentários em Inglês",True History
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=72
+#EXTINF:-1 tvg-id="USAJ3400014LK" tvg-name="Weather Spy" tvg-logo="https://i.imgur.com/E9r23h4.png" group-title="Documentários em Inglês",Weather Spy
+https://jukin-weatherspy-2-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135" tvg-name="Wild Earth" tvg-logo="https://i.imgur.com/ssxtGlH.png" group-title="Documentários em Inglês",Wild Earth
+https://wildearth-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Xplore.cy" tvg-name="Xplore (Legenda em Grego)" tvg-logo="https://i.imgur.com/ErFj6rR.png" group-title="Documentários em Inglês",Xplore (Legenda em Grego)
+https://web.onair-radio.eu/explorecy/explorecy/master.m3u8
+#EXTINF:-1 tvg-id="AndaluciaTurismo.es" tvg-name="Andalucía Turismo" tvg-logo="https://i.imgur.com/MK9DPEK.png" group-title="Documentários em Espanhol",Andalucía Turismo
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1253
+#EXTINF:-1 tvg-id="AlphaFM.br" tvg-name="Alpha FM" tvg-logo="https://i.imgur.com/XKDj8Qh.png" group-title="Música em Português",Alpha FM
+https://ice.fabricahost.com.br/alphafm1021
+#EXTINF:-1 tvg-id="ClubbingTV.br" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/a4YXzGU.png" group-title="Música em Português",Clubbing TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=609
+#EXTINF:-1 tvg-id="TraceBrazuca.br" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/453JQfl.png" group-title="Música em Português",Trace Brazuca
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNPraiseHim.us" tvg-name="3ABN Praise Him" tvg-logo="https://i.imgur.com/iBcqT8L.png" group-title="Música em Inglês",3ABN Praise Him
+https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/master.m3u8
+#EXTINF:-1 tvg-id="Afrobeats.uk" tvg-name="Afrobeats" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="Música em Inglês",Afrobeats
+https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="ESBB19000012F" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/a4YXzGU.png" group-title="Música em Inglês",Clubbing TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=738
+#EXTINF:-1 tvg-id="CHBB1900001XL" tvg-name="Clubbing TV 2" tvg-logo="https://i.imgur.com/a4YXzGU.png" group-title="Música em Inglês",Clubbing TV 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=753
+#EXTINF:-1 tvg-id="DroneTV.us" tvg-name="Drone TV" tvg-logo="https://i.imgur.com/fDV10iU.png" group-title="Música em Inglês",Drone TV
+https://airvuz-dronetv-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FestivaCountryMusic.us" tvg-name="Festiva Country Music" tvg-logo="https://i.imgur.com/wtFM93h.png" group-title="Música em Inglês",Festiva Country Music
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1275
+#EXTINF:-1 tvg-id="FestivaHipHop.us" tvg-name="Festiva Hip Hop" tvg-logo="https://i.imgur.com/wtFM93h.png" group-title="Música em Inglês",Festiva Hip Hop
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1273
+#EXTINF:-1 tvg-id="FestivaTop40TV.us" tvg-name="Festiva Top 40 TV" tvg-logo="https://i.imgur.com/wtFM93h.png" group-title="Música em Inglês",Festiva Top 40 TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1274
+#EXTINF:-1 tvg-id="Livexlive.us" tvg-name="LiveXLive" tvg-logo="https://i.imgur.com/YAHdppR.png" group-title="Música em Inglês",LiveXLive
+https://dai.google.com/linear/hls/event/xC8SDBfbTKCTCa20kFJQXQ/master.m3u8
+#EXTINF:-1 tvg-id="5812bd9f249444e05d09cc4e" tvg-name="Naturescape by Stingray" tvg-logo="https://i.imgur.com/zmZil0O.png" group-title="Música em Inglês",Naturescape by Stingray
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=570
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60b0f65c0c8ffb002c821a75" tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/qwesttv-jazz&beyond_channel_logo_dark.png" group-title="Música em Inglês",Qwest TV Jazz & Beyond
+https://qwest-jazz-lg.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60b0f65c0c8ffb002c821a75" tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/qwesttv-jazz&beyond_channel_logo_dark.png" group-title="Música em Inglês",Qwest TV Jazz & Beyond
+https://qwest-jazz-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioLABRLoveABrotherRadio.us" tvg-name="Rádio LABR - Love a Brother Radio" tvg-logo="https://labr.online/theme/images/LABR_LOGO.png" group-title="Música em Inglês",Rádio LABR - Love a Brother Radio
+https://solid2.streamupsolutions.com/proxy/mqxncdsf?mp=/stream
+#EXTINF:-1 tvg-id="RadioRivendell.us" tvg-name="Rádio Rivendell" tvg-logo="https://i.imgur.com/sLGzAQ1.png" group-title="Música em Inglês",Rádio Rivendell
+https://play.radiorivendell.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="3e4b9cada2b74cf18977298804134a36" tvg-name="Screendreams by Invincible" tvg-logo="https://i.imgur.com/YITPJFX.png" group-title="Música em Inglês",Screendreams by Invincible
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=5301
+#EXTINF:-1 tvg-id="3e4b9cada2b74cf18977298804134a36" tvg-name="Screendreams by Invincible" tvg-logo="https://i.imgur.com/YITPJFX.png" group-title="Música em Inglês",Screendreams by Invincible
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5301
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca" tvg-name="Stingray 80s" tvg-logo="https://i.imgur.com/evwnpzg.png" group-title="Música em Inglês",Stingray 80s
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1387
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca" tvg-name="Stingray Classic Rock" tvg-logo="https://i.imgur.com/8HCjnPt.png" group-title="Música em Inglês",Stingray Classic Rock
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1389
+#EXTINF:-1 tvg-id="StingrayGreatestHits.ca" tvg-name="Stingray Greatest Hits" tvg-logo="https://i.imgur.com/Qu65qzl.png" group-title="Música em Inglês",Stingray Greatest Hits
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1385
+#EXTINF:-1 tvg-id="StingrayHitList.ca" tvg-name="Stingray Hit List" tvg-logo="https://i.imgur.com/2GXzMx8.png" group-title="Música em Inglês",Stingray Hit List
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1388
+#EXTINF:-1 tvg-id="StingrayHotCountry.ca" tvg-name="Stingray Hot Country" tvg-logo="https://i.imgur.com/hgTlysA.png" group-title="Música em Inglês",Stingray Hot Country
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2704
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5fe27da28c198b002d179199" tvg-name="Stingray Qello Concerts" tvg-logo="https://i.imgur.com/z0mmnRk.png" group-title="Música em Inglês",Stingray Qello Concerts
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=568
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca" tvg-name="Stingray Soul Storm" tvg-logo="https://i.imgur.com/h4NsDgP.png" group-title="Música em Inglês",Stingray Soul Storm
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1390
+#EXTINF:-1 tvg-id="TheIndieBeat.us" tvg-name="The Indie Beat" tvg-logo="https://i.imgur.com/a0iGaU3.png" group-title="Música em Inglês",The Indie Beat
+https://tv.theindiebeat.fm/hls/1/stream.m3u8
+#EXTINF:-1 tvg-id="DEBA3300030O1" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/zcpM1Ty.png" group-title="Música em Inglês",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DEBA3300030O1" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/zcpM1Ty.png" group-title="Música em Inglês",Trace Urban
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="V2beatTV.us" tvg-name="V2Beat TV" tvg-logo="https://i.imgur.com/S5LI4ps.png" group-title="Música em Inglês",V2Beat TV
+https://abr.de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioVTVVenezuela.us" tvg-name="Rádio VTV Venezuela" tvg-logo="https://i.imgur.com/bjSFUUQ.png" group-title="Música em Espanhol",Rádio VTV Venezuela
+https://guri.tepuyserver.net/8110/stream
+#EXTINF:-1 tvg-id="ESBA3300042Y6" tvg-name="Trace Latina" tvg-logo="https://i.imgur.com/IJRDWGo.png" group-title="Música em Espanhol",Trace Latina
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatina-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="DEBA2200007V6" tvg-name="Xite" tvg-logo="https://i.imgur.com/wvo2EYr.jpg" group-title="Música em Alemão",Xite
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/xiteaaaaa-xite-samsung-de/playlist.m3u8
+#EXTINF:-1 tvg-id="Mubeat.us" tvg-name="Mubeat" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=711
+#EXTINF:-1 tvg-id="Mubeat2.us" tvg-name="Mubeat 2" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=884
+#EXTINF:-1 tvg-id="Mubeat3.us" tvg-name="Mubeat 3" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=887
+#EXTINF:-1 tvg-id="4KurdHD.fr" tvg-name="4 Kurd" tvg-logo="https://i.imgur.com/9gzUcqG.png" group-title="Música em Curdo",4 Kurd
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Reload.cy" tvg-name="Reload" tvg-logo="https://i.imgur.com/ZOKNxfc.png" group-title="Música em Grego",Reload
+https://web.onair-radio.eu/video/video/master.m3u8
+#EXTINF:-1 tvg-id="7Radiovisione.it" tvg-name="7 RadioVisione" tvg-logo="https://i.imgur.com/tOX70D5.png" group-title="Música em Italiano",7 RadioVisione
+https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="PersianaMusic.fr" tvg-name="Persiana Music" tvg-logo="https://i.imgur.com/SHxxi5I.png" group-title="Música em Persa",Persiana Music
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaNostalgia.fr" tvg-name="Persiana Nostalgia" tvg-logo="https://i.imgur.com/SWO9CKA.png" group-title="Música em Persa",Persiana Nostalgia
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaSonnati.fr" tvg-name="Persiana Sonnati" tvg-logo="https://i.imgur.com/yqq5PlP.png" group-title="Música em Persa",Persiana Sonnati
+https://sonhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle" tvg-logo="https://i.imgur.com/sADrtoy.png" group-title="Música em Punjabi",Balle Balle
+https://mcncdndigital.com/balleballetv/index.m3u8
+#EXTINF:-1 tvg-id="AssimEPortugal.br" tvg-name="Assim é Portugal" tvg-logo="https://assimeportugal.com/wp-content/uploads/2020/10/lg-assim-01.png" group-title="Variedades em Português",Assim é Portugal
+https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
+#EXTINF:-1 tvg-id="AstralTV.br" tvg-name="Astral TV" tvg-logo="https://i.imgur.com/V4pVaA9.png" group-title="Variedades em Português",Astral TV
+https://isaocorp.cloudecast.com/astraltv/playlist.m3u8
+#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-name="MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG.png" group-title="Variedades em Português",MasterChef Brasil
+https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP 1" tvg-logo="https://i.imgur.com/gsS7Kv5.png" group-title="Variedades em Português",RTP 1
+https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-name="RTP Açores" tvg-logo="https://i.imgur.com/vkSRSWQ.png" group-title="Variedades em Português",RTP Açores
+https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-name="RTP África" tvg-logo="https://i.imgur.com/vkSRSWQ.png" group-title="Variedades em Português",RTP África
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPiAmerica.pt" tvg-name="RTP Internacional" tvg-logo="https://i.imgur.com/SBlCf1m.png" group-title="Variedades em Português",RTP Internacional
+https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-name="RTP Madeira" tvg-logo="https://i.imgur.com/vZrqQPX.png" group-title="Variedades em Português",RTP Madeira
+https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-name="RTP Memória" tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/rtpMemoria_negativo_horiz_RGB.png" group-title="Variedades em Português",RTP Memória
+https://streaming-live.rtp.pt/liverepeater/estudoemcasa.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Yeeaah.br" tvg-name="Yeeaah" tvg-logo="https://i.imgur.com/S7DCwx0.png" group-title="Variedades em Português",Yeeaah
+https://srv3.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
+#EXTINF:-1 tvg-id="USAJ2200021NW" tvg-name="Brat TV" tvg-logo="https://i.imgur.com/Zbo724r.png" group-title="Variedades em Inglês",Brat TV
+https://brat-samsung-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-62166f7e5abdd3d5556a1bad" tvg-name="Business Rockstars" tvg-logo="https://i.imgur.com/5UDyshA.png" group-title="Variedades em Inglês",Business Rockstars
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2578
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-62166f7e5abdd3d5556a1bad" tvg-name="Business Rockstars" tvg-logo="https://i.imgur.com/5UDyshA.png" group-title="Variedades em Inglês",Business Rockstars
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2590
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=165
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=207
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=46
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=476
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=816
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/F09qSdk.png" group-title="Variedades em Inglês",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1682
+#EXTINF:-1 tvg-id="INBA49000291X" tvg-name="Don't Tell the Bride" tvg-logo="https://i.imgur.com/QxLgGDB.png?1" group-title="Variedades em Inglês",Don't Tell the Bride
+https://lds-donttellbride-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DungeonTV.us" tvg-name="Dungeon TV" tvg-logo="https://i.imgur.com/wdQb0AU.png" group-title="Variedades em Inglês",Dungeon TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=79
+#EXTINF:-1 tvg-id="DungeonTV.us" tvg-name="Dungeon TV" tvg-logo="https://i.imgur.com/wdQb0AU.png" group-title="Variedades em Inglês",Dungeon TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2580
+#EXTINF:-1 tvg-id="DungeonTV.us" tvg-name="Dungeon TV" tvg-logo="https://i.imgur.com/wdQb0AU.png" group-title="Variedades em Inglês",Dungeon TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2592
+#EXTINF:-1 tvg-id="DungeonTV.us" tvg-name="Dungeon TV" tvg-logo="https://i.imgur.com/wdQb0AU.png" group-title="Variedades em Inglês",Dungeon TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1954
+#EXTINF:-1 tvg-id="EntrepreneurTV.us" tvg-name="Entrepreneur TV" tvg-logo="https://i.imgur.com/uK81DD8.png" group-title="Variedades em Inglês",Entrepreneur TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2506
+#EXTINF:-1 tvg-id="FunRoadsTV.us" tvg-name="Fun Roads TV" tvg-logo="https://i.imgur.com/gzVR6uv.png" group-title="Variedades em Inglês",Fun Roads TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=978
+#EXTINF:-1 tvg-id="GotTalentGlobal.us" tvg-name="Got Talent Global" tvg-logo="https://i.imgur.com/WTFbvqm.png" group-title="Variedades em Inglês",Got Talent Global
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=117
+#EXTINF:-1 tvg-id="USAK3508724A" tvg-name="Gusto TV" tvg-logo="https://i.imgur.com/btOMdTq.png" group-title="Variedades em Inglês",Gusto TV
+https://gusto-localnow.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="USBA300022JX" tvg-name="InSight TV" tvg-logo="https://images.pluto.tv/channels/5f042bf0241c6f0007721021/colorLogoPNG.png" group-title="Variedades em Inglês",InSight TV
+https://insighttv-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NothingScripted.us" tvg-name="Nothing Scripted" tvg-logo="https://i.imgur.com/Hib53q9.png?1" group-title="Variedades em Inglês",Nothing Scripted
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1502
+#EXTINF:-1 tvg-id="PrankTV.us" tvg-name="Prank TV" tvg-logo="https://i.imgur.com/iDW6SMg.png" group-title="Variedades em Inglês",Prank TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1849
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d9" tvg-name="Revry 3" tvg-logo="https://i.imgur.com/Bk1bFX8.png" group-title="Variedades em Inglês",Revry 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=762
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d9" tvg-name="Revry 3" tvg-logo="https://i.imgur.com/Bk1bFX8.png" group-title="Variedades em Inglês",Revry 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=852
+#EXTINF:-1 tvg-id="KVHFLD2.us" tvg-name="Right Now TV" tvg-logo="https://i.imgur.com/IlGXcrI.png" group-title="Variedades em Inglês",Right Now TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1028
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=38
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 2" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=39
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 3" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 3
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=200
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 4" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=71
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 6" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 6
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=144
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 7" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 7
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=145
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5f170d62b898490041b49374" tvg-name="SKWAD 8" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Variedades em Inglês",SKWAD 8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=201
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6041643175c115002dc5125d" tvg-name="So Yummy!" tvg-logo="https://i.imgur.com/b9w2mGn.png" group-title="Variedades em Inglês",So Yummy!
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1149
+#EXTINF:-1 tvg-id="Tankee1.us" tvg-name="Tankee 1" tvg-logo="https://i.imgur.com/wK9I1o5.png" group-title="Variedades em Inglês",Tankee 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=38
+#EXTINF:-1 tvg-id="Tankee2.us" tvg-name="Tankee 2" tvg-logo="https://i.imgur.com/wK9I1o5.png" group-title="Variedades em Inglês",Tankee 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1295
+#EXTINF:-1 tvg-id="TDAmeritradeNetwork.us" tvg-name="TD Ameritrade Network" tvg-logo="https://i.imgur.com/Ay5jSQn.png" group-title="Variedades em Inglês",TD Ameritrade Network
+https://tdameritrade-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Videogame1035.us" tvg-name="Videogame 1035" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 1035
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1035
+#EXTINF:-1 tvg-id="Videogame159.us" tvg-name="Videogame 159" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 159
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=159
+#EXTINF:-1 tvg-id="Videogame160.us" tvg-name="Videogame 160" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 160
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=160
+#EXTINF:-1 tvg-id="Videogame217.us" tvg-name="Videogame 217" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 217
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=217
+#EXTINF:-1 tvg-id="Videogame39.us" tvg-name="Videogame 39" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 39
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=39
+#EXTINF:-1 tvg-id="Videogame468.us" tvg-name="Videogame 468" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 468
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=468
+#EXTINF:-1 tvg-id="Videogame564.us" tvg-name="Videogame 564" tvg-logo="https://i.imgur.com/JOc4SVF.png" group-title="Variedades em Inglês",Videogame 564
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=564
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="https://i.imgur.com/H6oHlis.png" group-title="Religiosos em Português",Rede Gospel
+https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21" tvg-logo="https://i.imgur.com/ZHO33ib.png" group-title="Religiosos em Português",Rede Século 21
+https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/master.m3u8
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Rede_Vida_logo.png" group-title="Religiosos em Português",Rede Vida
+https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://i.imgur.com/NJCEHbQ.png" group-title="Religiosos em Português",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/master.m3u8
+#EXTINF:-1 tvg-id="TVManaBrasil.br" tvg-name="TV Maná Brasil" tvg-logo="https://static.wixstatic.com/media/bc26fa_37a468a15e8e49bba8cfdf0c7a99af19~mv2.png/v1/fill/w_363,h_151,al_c,lg_1,q_85,enc_avif,quality_auto/LOGO_TV_MANA_BRASIL_V4-396x108-1.png" group-title="Religiosos em Português",TV Maná Brasil
+https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8

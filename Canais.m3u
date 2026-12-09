@@ -310,6 +310,14 @@ https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 #EXTINF:-1 tvg-id="pluto-tv-terror-trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="Filmes",Pluto TV Terror Trash
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-logo="https://televisao.tv/images/mega-one-tv.webp" group-title="Filmes" tvg-id="MegaOneTV.br",Mega One TV
+https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_384_1776876052.png" group-title="Filmes" tvg-id="TVClassicosDoCinema.br",Clássicos do Cinema
+https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Filmrise.svg/250px-Filmrise.svg.png" group-title="Filmes" tvg-id="FilmRise.br",FilmRise
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889320
+#EXTINF:-1 group-title="Filmes" tvg-id="ORTVWEB.br",ORTVWEB
+https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Guará HD" tvg-logo="https://i.imgur.com/8PErNBT.png" group-title="Record",TV Guara (720p) [Not 24/7]
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="record.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Record",RecordTV MT
@@ -586,6 +594,8 @@ https://cis-no-samsung.otteravision.com/cis/no/no_h265.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Séries e Novelas",TVI Ficcao (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
+#EXTINF:-1 tvg-logo="https://clubecanais.com.br/uploads/logos/logo_39_1790861696.png" group-title="Séries e Novelas" tvg-id="BSTVOnline.br",BS TV Online
+https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
 #EXTINF:-1 tvg-id="diffrent-strokes-ptv1" tvg-logo="https://i.imgur.com/jkmouY3.png" group-title="Canais 24hs",Diff'rent Strokes Arnold
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 #EXTINF:-1 tvg-id="macgyver-ptv3" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/featuredImage.jpg" group-title="Canais 24hs",MacGyver
@@ -726,6 +736,10 @@ https://stmv1.srvif.com/anime/anime/playlist.m3u8
 https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
 #EXTINF:-1 group-title="Infantil e Animação" tvg-id="+SBT Kids",SBC Kids
 https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_570_1788994917.png" group-title="Infantil e Animação" tvg-id="XtremeTV.br",Xtreme TV
+https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://online-television.net/uploads/posts/2023-03/retro-cartoon-channel.webp" group-title="Infantil e Animação" tvg-id="RetroCartoon.br",Retro Cartoon
+https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" group-title="Comédia" tvg-id="comedy-central-pluto-tv-ptv1",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="pegadinhas-just-for-laughs" tvg-logo="https://images.pluto.tv/channels/67802a22a5d8215f99dcee30/featuredImage.jpg" group-title="Comédia",Pegadinhas Just for Laughs (720p)

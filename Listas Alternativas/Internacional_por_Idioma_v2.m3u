@@ -163,6 +163,8 @@ https://1494836162.rsc.cdn77.org/LS-PRG-59570-1/tracks-v1a1/mono.m3u8
 https://yahoofinance-localnow.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEspanol.de" tvg-name="Deutsche Welle (Espanhol)" tvg-logo="https://i.imgur.com/CsHdYhG.png" group-title="Notícias em Espanhol",Deutsche Welle (Espanhol)
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+#EXTINF:-1 tvg-name="Onda Digital TV" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_100_X_100.png" group-title="Notícias em Espanhol",Onda Digital TV
+https://live.ondadigitaltv.com/ODTV/index.m3u8
 #EXTINF:-1 tvg-id="BilliardTV2.us" tvg-name="Billiard TV 2" tvg-logo="https://i.imgur.com/7B4AahB.png" group-title="Esportes em Inglês",Billiard TV 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2538
 #EXTINF:-1 tvg-id="BilliardTV3.us" tvg-name="Billiard TV 3" tvg-logo="https://i.imgur.com/7B4AahB.png" group-title="Esportes em Inglês",Billiard TV 3

@@ -77,6 +77,8 @@ https://ngbvqmbygn.zoeweb.tv/alegolive/ngrp:alegolive_all/master.m3u8
 https://streaming.almg.gov.br/live/tvalmg.m3u8
 #EXTINF:-1 tvg-id="TVBRICSPortuguese.ru" tvg-name="TV BRICS (Português)" tvg-logo="https://i.imgur.com/XxkYhC0.png" group-title="Notícias em Português",TV BRICS (Português)
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 tvg-name="Euronews Português" group-title="Notícias em Português",Euronews Português
+https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="BlackNewsChannel.us" tvg-name="Black News Channel" tvg-logo="http://images.pluto.tv/channels/5f1efad04320070007dbb60b/colorLogoPNG.png" group-title="Notícias em Inglês",Black News Channel
 https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DeutscheWelleIngles.us" tvg-name="Deutsche Welle (Inglês)" tvg-logo="https://i.imgur.com/CsHdYhG.png" group-title="Notícias em Inglês",Deutsche Welle (Inglês)
@@ -523,6 +525,8 @@ https://ice.fabricahost.com.br/alphafm1021
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=609
 #EXTINF:-1 tvg-id="TraceBrazuca.br" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/453JQfl.png" group-title="Música em Português",Trace Brazuca
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-name="Nasci Para Cantar" group-title="Música em Português",Nasci Para Cantar
+https://nasciparacantarserver.hopto.me:8443/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="3ABNPraiseHim.us" tvg-name="3ABN Praise Him" tvg-logo="https://i.imgur.com/iBcqT8L.png" group-title="Música em Inglês",3ABN Praise Him
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/master.m3u8
 #EXTINF:-1 tvg-id="Afrobeats.uk" tvg-name="Afrobeats" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="Música em Inglês",Afrobeats
@@ -589,6 +593,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=711
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=884
 #EXTINF:-1 tvg-id="Mubeat3.us" tvg-name="Mubeat 3" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat 3
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=887
+#EXTINF:-1 tvg-name="Kpop TV Play" group-title="Música em Coreano",Kpop TV Play
+https://d1243acc59954ef9bdd02bd9d13025cb.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-br_NewKPop/playlist.m3u8
 #EXTINF:-1 tvg-id="4KurdHD.fr" tvg-name="4 Kurd" tvg-logo="https://i.imgur.com/9gzUcqG.png" group-title="Música em Curdo",4 Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Reload.cy" tvg-name="Reload" tvg-logo="https://i.imgur.com/ZOKNxfc.png" group-title="Música em Grego",Reload
@@ -719,3 +725,5 @@ https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/in
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/master.m3u8
 #EXTINF:-1 tvg-id="TVManaBrasil.br" tvg-name="TV Maná Brasil" tvg-logo="https://static.wixstatic.com/media/bc26fa_37a468a15e8e49bba8cfdf0c7a99af19~mv2.png/v1/fill/w_363,h_151,al_c,lg_1,q_85,enc_avif,quality_auto/LOGO_TV_MANA_BRASIL_V4-396x108-1.png" group-title="Religiosos em Português",TV Maná Brasil
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="IURDTV Europa" group-title="Religiosos em Português",IURDTV Europa
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/fdc85437d7631afb59fe3767dcc464dd/source/index.m3u8

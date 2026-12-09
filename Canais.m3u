@@ -1150,6 +1150,8 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_
 http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
 #EXTINF:-1 group-title="Variedades e Entretenimento" tvg-id="UrbanTravel.br",Urban Travel
 http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
+#EXTINF:-1 group-title="Variedades e Entretenimento" tvg-id="WooHoo",WooHoo
+http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="homeful-ptv2" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Homeful (720p)
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8
 #EXTINF:-1 tvg-id="mais-masterchef-brasil" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Mais MasterChef Brasil

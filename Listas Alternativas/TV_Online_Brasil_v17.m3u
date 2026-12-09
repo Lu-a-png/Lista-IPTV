@@ -314,7 +314,7 @@ https://5ad482a77183d.streamlock.net/portalecovalegmail.com/portalecovalegmail.c
 #EXTINF:-1 tvg-id="TVFoz.br" tvg-name="TV Foz" tvg-logo="" group-title="TV Aberta",TV Foz
 https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFutura.br" tvg-name="TV Futura" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/futura-br.png" group-title="TV Aberta",TV Futura
-https://tv.unisc.br/hls/test.m3u8
+http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="TVGalinhaChoca.br" tvg-name="TV Galinha Choca" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_25_1787517711.png" group-title="TV Aberta",TV Galinha Choca
 https://stmv4.voxtvhd.com.br/tvgalinhachoca/tvgalinhachoca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGallo.br" tvg-name="TV Gallo" tvg-logo="" group-title="TV Aberta",TV Gallo

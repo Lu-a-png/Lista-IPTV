@@ -111,7 +111,7 @@ https://cbtvnow.com:5866/hls/livest2024.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/IAQIkuQ.png" group-title="Canais Abertos e Regionais" tvg-id="ge-tv",BS TV
 https://br5093.streamingdevideo.com.br/bstv/bstv/chunklist_w1014792137.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal-Futura.png" group-title="Canais Abertos e Regionais" tvg-id="CANAL RURAL",CANAL FUTURA
-https://tv.unisc.br/hls/test.m3u8
+http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/qUiPZiw.png" group-title="Canais Abertos e Regionais",CARAVANA PLAY
 https://srv4.zcast.com.br/keynni2406/keynni2406/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/AUdVAuP.png" group-title="Canais Abertos e Regionais",CONECTV
@@ -1152,7 +1152,7 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_
 http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
 #EXTINF:-1 group-title="Variedades e Entretenimento" tvg-id="UrbanTravel.br",Urban Travel
 http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
-#EXTINF:-1 group-title="Variedades e Entretenimento" tvg-id="WooHoo",WooHoo
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/WOOHOO.png" group-title="Variedades e Entretenimento" tvg-id="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="homeful-ptv2" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Homeful (720p)
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8

@@ -1,0 +1,83 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://raw.githubusercontent.com/Lu-a-png/Lista-IPTV/refs/heads/main/Epg/epg_nuvem_25mb.xml,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/br.xml,http://epgontvhdbr.com/" x-tvg-url="https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://raw.githubusercontent.com/Lu-a-png/Lista-IPTV/refs/heads/main/Epg/epg_nuvem_25mb.xml,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/PlutoTV/br.xml,http://epgontvhdbr.com/"
+#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="Runtime Ação" tvg-logo="" group-title="Ação",Runtime Ação
+https://run-rt-ra-samsung.otteravision.com/run/rt_ra_h265/rt_ra_h265.m3u8
+#EXTINF:-1 tvg-id="CharlieSilentMovies.br" tvg-name="Charlie Silent Movies" tvg-logo="" group-title="Clássicos",Charlie Silent Movies
+https://amogonetworx-charlie-1-br.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineClassicos.br" tvg-name="Pluto TV Cine Clássicos" tvg-logo="" group-title="Clássicos",Pluto TV Cine Clássicos
+https://service-stitcher-ipv4.clusters.pluto.tv/stitch/hls/channel/5fa1612a669ba0000702017b/master.m3u8?advertisingId=&appName=web&appVersion=5.103.1-8fad9f5523fef57dce06179da605682c035afe99&app_name=web&clientDeviceType=0&clientID=3878c229-195a-4843-9847-d066d964e2de&clientModelNumber=1.0.0&country=BR&deviceDNT=false&deviceId=3878c229-195a-4843-9847-d066d964e2de&deviceLat=-10.4017&deviceLon=-39.0337&deviceMake=chromium-webview&deviceModel=web&deviceType=web&deviceVersion=93.0.4577&marketingRegion=BR&serverSideAds=true&sessionID=0452bc54-0c9a-11ec-abd1-0242ac110003&sid=0452bc54-0c9a-11ec-abd1-0242ac110003&userId=
+#EXTINF:-1 tvg-id="MaxcineComedy.br" tvg-name="Maxcine Comedy" tvg-logo="" group-title="Comédia",Maxcine Comedy
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:-1 tvg-id="RuntimeComedia.br" tvg-name="Runtime Comédia" tvg-logo="" group-title="Comédia",Runtime Comédia
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/151f0cac9fb245cfa39b660fecf14382/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineDrama.br" tvg-name="Pluto TV Cine Drama" tvg-logo="" group-title="Drama",Pluto TV Cine Drama
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1210d14ae1f80007bafb1d/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 tvg-id="GrjngoFaroeste.br" tvg-name="Grjngo (Faroeste)" tvg-logo="" group-title="Faroeste",Grjngo (Faroeste)
+https://amogonetworx-grjngo-1-eu.plex.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-id="GrjngoFilmesDeFaroeste.br" tvg-name="Grjngo Filmes de Faroeste" tvg-logo="" group-title="Faroeste",Grjngo Filmes de Faroeste
+https://3cc0f4a39247429eb514d724345c9be1.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vidaa-br_GrjngoFilmesDeFaroeste/playlist.m3u8?ads.wurl_channel=1220&ads.wurl_name=GrjngoFilmesDeFaroeste&ads.coppa=0&ads.ifa=&ads.dnt=&ads.us_privacy=&ads.gdpr=&ads.gdpr_consent=&ads.app_name=&ads.app_bundle=&ads.app_store_url=&ads.ifa_type=&ads.custom=&ads.device_make=&ads.device_model=&ads.vidaa_ads_param=1190406319&ads.vauth=&ads.device_type=&ads.brand_name=&ads.device_osv=&ads.device_language=&ads.w=&ads.h=&ads.language=&ads.rating=&ads.ic=&ads.channel_name=&ads.content_producer_name=&ads.content_genre=&ads.client_section=&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9303
+#EXTINF:-1 tvg-id="WesternBoundEmPortugues.br" tvg-name="Western Bound em Português" tvg-logo="" group-title="Faroeste",Western Bound em Português
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f5db557dc5ea4552bb723690a52f5aee/playlist.m3u8
+#EXTINF:-1 tvg-id="AdoroCinema.br" tvg-name="Adoro Cinema" tvg-logo="" group-title="Filmes",Adoro Cinema
+https://1e876365f9bb431e8eb8e87808b6f245.mediatailor.us-east-1.amazonaws.com/v1/master/28cabd810dcffe6911c4fb534c3616fcb64e6894/Adoro_Cinema/index.m3u8
+#EXTINF:-1 tvg-id="CineBrasil.br" tvg-name="Cine Brasil" tvg-logo="" group-title="Filmes",Cine Brasil
+http://168.205.87.198:8555/live/1355/123456/331.m3u8
+#EXTINF:-1 tvg-id="CineFamilia.br" tvg-name="Cine Família" tvg-logo="" group-title="Filmes",Cine Família
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ebdd098e1daf4002a64bb6e5014cd704/playlist.m3u8
+#EXTINF:-1 tvg-id="Filmelier.br" tvg-name="Filmelier" tvg-logo="" group-title="Filmes",Filmelier
+https://amg00740-sofa-amg00740c8-lg-br-7321.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmelierTV.br" tvg-name="Filmelier TV" tvg-logo="" group-title="Filmes",Filmelier TV
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/59df292b969c470fb6201c8c99dc02de/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmelierTVEsperanca.br" tvg-name="Filmelier TV Esperança" tvg-logo="" group-title="Filmes",Filmelier TV Esperança
+https://amg00740-sofa-amg00740c13-tcl-us-8730.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmelierTVVidaReal.br" tvg-name="Filmelier TV Vida Real" tvg-logo="" group-title="Filmes",Filmelier TV Vida Real
+https://amg00740-sofa-amg00740c16-tcl-us-8738.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HalloMovies.br" tvg-name="Hallo Movies" tvg-logo="" group-title="Filmes",Hallo Movies
+https://cdn-5.nxplay.com.br/HALLOMOVIES/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="HTOFilmes.br" tvg-name="HTO Filmes" tvg-logo="" group-title="Filmes",HTO Filmes
+https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Maxcine.br" tvg-name="Maxcine" tvg-logo="" group-title="Filmes",Maxcine
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
+#EXTINF:-1 tvg-id="Maxcine2.br" tvg-name="Maxcine 2" tvg-logo="" group-title="Filmes",Maxcine 2
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
+#EXTINF:-1 tvg-id="MaxcineFamily.br" tvg-name="Maxcine Family" tvg-logo="" group-title="Filmes",Maxcine Family
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
+#EXTINF:-1 tvg-id="MegaCine.br" tvg-name="Mega Cine" tvg-logo="" group-title="Filmes",Mega Cine
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-id="Moviesphere.br" tvg-name="Moviesphere" tvg-logo="" group-title="Filmes",Moviesphere
+https://amg00353-amg00353c29-tcl-us-6383.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetworkBrasil.br" tvg-name="MyTime Movie Network Brasil" tvg-logo="" group-title="Filmes",MyTime Movie Network Brasil
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimemovie-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="Netmovies.br" tvg-name="Netmovies" tvg-logo="" group-title="Filmes",Netmovies
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/663b9de4f999220008230fa8/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D
+#EXTINF:-1 tvg-id="PlaypocaFilmes.br" tvg-name="Playpoca Filmes" tvg-logo="" group-title="Filmes",Playpoca Filmes
+http://168.205.87.198:8555/live/1355/123456/326.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineFamilia.br" tvg-name="Pluto TV Cine Família" tvg-logo="" group-title="Filmes",Pluto TV Cine Família
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f171f032cd22e0007f17f3d/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 tvg-id="PlutoTVFilmesNacionais.br" tvg-name="Pluto TV Filmes Nacionais" tvg-logo="" group-title="Filmes",Pluto TV Filmes Nacionais
+https://service-stitcher-ipv4.clusters.pluto.tv/stitch/hls/channel/5f5a545d0dbf7f0007c09408/master.m3u8?advertisingId=&appName=web&appVersion=5.103.1-8fad9f5523fef57dce06179da605682c035afe99&app_name=web&clientDeviceType=0&clientID=3878c229-195a-4843-9847-d066d964e2de&clientModelNumber=1.0.0&country=BR&deviceDNT=false&deviceId=3878c229-195a-4843-9847-d066d964e2de&deviceLat=-10.4017&deviceLon=-39.0337&deviceMake=chromium-webview&deviceModel=web&deviceType=web&deviceVersion=93.0.4577&marketingRegion=BR&serverSideAds=true&sessionID=0452bc54-0c9a-11ec-abd1-0242ac110003&sid=0452bc54-0c9a-11ec-abd1-0242ac110003&userId=
+#EXTINF:-1 tvg-id="RuntimeFamilia.br" tvg-name="Runtime Família" tvg-logo="" group-title="Filmes",Runtime Família
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3ada6fb1fe464ae5aa5b8b60ae285c73/playlist.m3u8
+#EXTINF:-1 tvg-id="RuntimeTVEFilmes.br" tvg-name="Runtime TV e Filmes" tvg-logo="" group-title="Filmes",Runtime TV e Filmes
+https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_br/rt_br.m3u8
+#EXTINF:-1 tvg-id="TOPFilme.br" tvg-name="TOP Filme" tvg-logo="" group-title="Filmes",TOP Filme
+https://amg00609-amg00609c4-rlaxx-us-6404.playouts.now.amagi.tv/playlist/amg00609-palatinmediafast-topfilme-rlaxxus/playlist.m3u8?tag_id=105305&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0261&content_producer_name=Amagi_PalatinMedia_TopFilme&content_categories=IAB1-5%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+#EXTINF:-1 tvg-id="UrbanMovies.br" tvg-name="Urban Movies" tvg-logo="" group-title="Filmes",Urban Movies
+http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
+#EXTINF:-1 tvg-id="MaxcineKids.br" tvg-name="Maxcine Kids" tvg-logo="" group-title="Infantil",Maxcine Kids
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmelierTVPaixao.br" tvg-name="Filmelier TV Paixão" tvg-logo="" group-title="Romance",Filmelier TV Paixão
+https://amg00740-sofa-amg00740c17-tcl-us-8638.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineRomance.br" tvg-name="Pluto TV Cine Romance" tvg-logo="" group-title="Romance",Pluto TV Cine Romance
+https://service-stitcher-ipv4.clusters.pluto.tv/stitch/hls/channel/5f171f988ab9780007fa95ea/master.m3u8?advertisingId=&appName=web&appVersion=5.103.1-8fad9f5523fef57dce06179da605682c035afe99&app_name=web&clientDeviceType=0&clientID=3878c229-195a-4843-9847-d066d964e2de&clientModelNumber=1.0.0&country=BR&deviceDNT=false&deviceId=3878c229-195a-4843-9847-d066d964e2de&deviceLat=-10.4017&deviceLon=-39.0337&deviceMake=chromium-webview&deviceModel=web&deviceType=web&deviceVersion=93.0.4577&marketingRegion=BR&serverSideAds=true&sessionID=f84953a8-0c9c-11ec-8983-0242ac110003&sid=f84953a8-0c9c-11ec-8983-0242ac110003&userId=
+#EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="Runtime Romance" tvg-logo="" group-title="Romance",Runtime Romance
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/daf56ed11a104537888487ebcc17c256/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmesSuspense.br" tvg-name="Pluto TV Filmes Suspense" tvg-logo="" group-title="Suspense",Pluto TV Filmes Suspense
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f171d3442a0500007362f22/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="Runtime Crime" tvg-logo="" group-title="Suspense",Runtime Crime
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5b99b8c4aa6d4fbc8937eb7d01463c5b/playlist.m3u8
+#EXTINF:-1 tvg-id="CinEspanto.br" tvg-name="CinEspanto" tvg-logo="" group-title="Terror",CinEspanto
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/cda1dd579f4c4beea6fc1c6a0064d807/playlist.m3u8
+#EXTINF:-1 tvg-id="RuntimeCineEspanto.br" tvg-name="Runtime Cine Espanto" tvg-logo="" group-title="Terror",Runtime Cine Espanto
+https://run-th-br-lgchannels.otteravision.com/run/th_br/th_br.m3u8
+#EXTINF:-1 tvg-id="TerrorTrash.br" tvg-name="Terror Trash" tvg-logo="" group-title="Terror",Terror Trash
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/66aa67493a4ad2000806d91b/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D

@@ -170,7 +170,7 @@ https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeUTV.br" tvg-name="Rede UTV" tvg-logo="https://televisao.tv/images/rede-utv.webp" group-title="TV Aberta",Rede UTV
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeVivaxTV.br" tvg-name="Rede Vivax TV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767822603.png" group-title="TV Aberta",Rede Vivax TV
-https://video11.logicahost.com.br/redevivaxtv/redevivaxtv/playlist.m3u8
+https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 #EXTINF:-1 tvg-id="RFPTV.br" tvg-name="RFPTV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_352_1773029004.png" group-title="TV Aberta",RFPTV
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="RSPlay.br" tvg-name="RS Play" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767822963.png" group-title="TV Aberta",RS Play
@@ -620,7 +620,7 @@ https://amg01074-fueltv-fueltvbr-samsungbr-s1bib.amagi.tv/ts-us-w2-n2/playlist/a
 #EXTINF:-1 tvg-id="RealMadridTV.br" tvg-name="Real Madrid TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Esportes",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.br" tvg-name="Red Bull TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/5b3905ad-e475-4975-8ff8-c74347d4af54/red-bull-tv.png" group-title="Esportes",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+https://26b810d679b041cfa7719e3cd2c91b7b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORB-BR-PT-FAST-VIDAA/1026/vidaa/hls/master/playlist.m3u8?ads.ifa=IFA&ads.ifa_type=IFA_TYPE&ads.device_type=DEVICE_TYPE&ads.brand_name=BRAND_NAME&ads.device_country=DEVICE_COUNTRY&ads.device_osv=DEVICE_OSV&ads.device_language=DEVICE_LANGUAGE&ads.dnt=DNT&ads.gdpr=GDPR&ads.gdpr_consent=GDPR_CONSENT&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.vpi=VPI&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.vidaa_ads_param=1199898630
 #EXTINF:-1 tvg-id="RSSports1.br" tvg-name="RS Sports 1" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_87_1767985592.png" group-title="Esportes",RS Sports 1
 https://video07.logicahost.com.br/rssports01/rssports01/playlist.m3u8
 #EXTINF:-1 tvg-id="RSSports2.br" tvg-name="RS Sports 2" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_87_1767985749.png" group-title="Esportes",RS Sports 2

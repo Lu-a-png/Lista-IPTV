@@ -208,6 +208,10 @@ https://cdn-tiva-srv6-zcast-com-br.soultv.com.br/tvfloridausa/tvfloridausa/playl
 https://stmv1.transmissaodigital.com/folha-do-campo/folha-do-campo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Flogo_1.png" group-title="Canais Abertos e Regionais",Tv Mogiana
 https://a.cdni.live/mogianaonline4773/mogianaonline4773/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGOTIPO-TVIN-100X100_copiar.png" group-title="Canais Abertos e Regionais",TV Interior
+https://live.tvinterior.com.br/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2F100x100_1ET0LFK.png" group-title="Canais Abertos e Regionais",TV CNB
+https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/csNDxghatImLHNHszuimxC5PG84EJZpqJEExGWFDzkYjSqmWwLkpCsp5y0fEaPK8rhEx8Ol_v-t-vGZLgIYvUg=w526-h296-rw" group-title="Notícias",Cinturao Verde
 https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/wqOAIgT.png" group-title="Notícias",PLAN TV
@@ -386,6 +390,8 @@ https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FQTAL_channel_logo_REDUZIDO.png" group-title="Filmes",Q Tal Channel
 https://stmv1.transmissaodigital.com/qtalchannel/qtalchannel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FTV_Clube_Brasil_100x100.png" group-title="Filmes",TV Clube
+https://stream.ecast.com.br/jonas-silva/index.m3u8
 #EXTINF:-1 tvg-id="TV Guará HD" tvg-logo="https://i.imgur.com/8PErNBT.png" group-title="Record",TV Guara (720p) [Not 24/7]
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="record.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Record",RecordTV MT
@@ -470,6 +476,8 @@ https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/WPT/World_Poker_Tour_BR/World_Po
 https://origin-fast.b-cdn.net/NSPORTS/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Ftv_atitude_logo_100x100.png" group-title="Esportes",Atitude New
 https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_FMTV_100x100.png" group-title="Esportes",FMTV
+https://cdn-tiva-video08-logicahost-com-br.soultv.com.br/fmtvbr/fmtvbr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcWvl4alF8xOXxCQP3sAIbThMnvdwUxbh0DbqUd2CL92Mv5k6SRq-jglIezYaLupKwqJUW84ThdBH77TCoYKAmwGBsohpx8hKlQ6sZL3BVi_LtJ7TNPoiHRSLNidRaqQtElk-8xtgB3HYhyyCn0D-PdQAWArBMrX_vzorI-q6RG3VigkXEi2IASCqWfX8/s1600/TVM.webp" group-title="Música e Rádio",TVM Pará
 https://video09.logicahost.com.br/tvmpara/tvmpara/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gmSu21X.jpg" group-title="Música e Rádio",TV Cidade
@@ -1180,6 +1188,8 @@ http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_TV_QUEBRADA_100X100_COM_FUNDO_0fOHbbh.png" group-title="Variedades e Entretenimento",TV DA QUEBRADA
 https://stmv2.samcast.com.br/davi2252/davi2252/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLogo_TV_Estilo_png.png" group-title="Variedades e Entretenimento",Tv Estilo
+https://cdn-tiva-stmv8-samcast-com-br.soultv.com.br/tvestilo/tvestilo/playlist.m3u8
 #EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Homeful (720p)
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8
 #EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Mais MasterChef Brasil

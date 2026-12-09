@@ -347,7 +347,7 @@ https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 https://s1.tvr.ovh/video83070/video83070/playlist.m3u8
 #EXTINF:-1 tvg-id="TVInforbahia.br" tvg-name="TV Inforbahia" tvg-logo="" group-title="TV Aberta",TV Inforbahia
 https://stmv4.voxtvhd.com.br/tvinforbahia/tvinforbahia/playlist.m3u8
-#EXTINF:-1 tvg-id="TVInterior.br" tvg-name="TV Interior" tvg-logo="" group-title="TV Aberta",TV Interior
+#EXTINF:-1 tvg-id="TVInterior.br" tvg-name="TV Interior" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGOTIPO-TVIN-100X100_copiar.png" group-title="TV Aberta",TV Interior
 https://live.tvinterior.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVInteriorPaulista.br" tvg-name="TV Interior Paulista" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_318_1771611344.png" group-title="TV Aberta",TV Interior Paulista
 https://video10.logicahost.com.br/interiorpaulista/interiorpaulista/playlist.m3u8

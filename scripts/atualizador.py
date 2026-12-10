@@ -153,6 +153,36 @@ def sonda(url):
         return 'sem_resposta', tentativas
     return 'morto', tentativas
 
+BOOT_PLUTO = ('https://boot.pluto.tv/v4/start'
+    '?appName=web&appVersion=6.0.0&deviceVersion=120.0'
+    '&deviceModel=web&deviceMake=chrome&deviceType=web'
+    '&appId=1&clientID=1&clientModelNumber=1')
+PLAYOUT_PLUTO = 'https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel'
+
+def resolver_pluto_direto(urls_proxy):
+    """Resolve URLs do proxy próprio para o endpoint direto da Pluto,
+    com a mesma lógica do Worker (boot público -> JWT -> playout),
+    SEM bater no proxy — o proxy só redireciona. Retorna {url_proxy: url_direta}.
+    Se o boot falhar, retorna {} e os canais ficam como 'pulado' nessa rodada."""
+    from urllib.parse import quote
+    uuids = {}
+    for u in urls_proxy:
+        m = re.search(r'/plu-([0-9a-f]{24})\.m3u8', u, re.I)
+        if m:
+            uuids[u] = m.group(1).lower()
+    if not uuids:
+        return {}
+    try:
+        p = subprocess.run(['curl', '-s', '-m', '20', '-A', UA, BOOT_PLUTO],
+                           capture_output=True, timeout=30)
+        token = json.loads(p.stdout.decode('utf-8', 'replace')).get('sessionToken')
+    except Exception:
+        token = None
+    if not token:
+        return {}
+    return {u: f'{PLAYOUT_PLUTO}/{uuid}/master.m3u8?jwt={quote(token)}&includeExtendedEvents=true'
+            for u, uuid in uuids.items()}
+
 def extrair_m3u8_glostv(html):
     """Extrai (nome, url_m3u8) da página de um canal do GlosTV, ou (nome, None)."""
     nome = None
@@ -406,12 +436,19 @@ def main():
         for e in ents:
             todos.setdefault(e['url'], []).append((nome, e['name']))
     urls = list(todos.keys())
-    # a pedido do Lu-a-png (2026-12-10): NÃO testar o proxy próprio — pular sem marcar como morto
-    urls_pulados = [u for u in urls if 'pluto-proxy.lu-a-png.workers.dev' in u]
+    # Regra do Lu-a-png (2026-12-10 19:32/19:33): na checagem semanal de segunda, testar
+    # TAMBÉM os canais da Pluto, todos de uma vez, sem aprovação 1 por 1 — mas DIRETO
+    # na Pluto, NÃO pelo proxy próprio (o proxy só redireciona). Fora da checagem
+    # semanal, NÃO testar os canais da Pluto em verificações avulsas.
+    urls_proxy = [u for u in urls if 'pluto-proxy.lu-a-png.workers.dev' in u]
     urls = [u for u in urls if 'pluto-proxy.lu-a-png.workers.dev' not in u]
-    print(f'URLs únicas a testar: {len(urls)} (puladas sem testar, proxy próprio: {len(urls_pulados)})')
+    mapa_direto = resolver_pluto_direto(urls_proxy)
+    urls_pulados = [u for u in urls_proxy if u not in mapa_direto]
+    print(f'URLs únicas a testar: {len(urls) + len(mapa_direto)} (Pluto direto: {len(mapa_direto)}, puladas sem token: {len(urls_pulados)})')
     with ThreadPoolExecutor(max_workers=15) as ex:
         resultados = dict(zip(urls, ex.map(sonda, urls)))
+        res_direto = dict(zip(mapa_direto.keys(), ex.map(sonda, mapa_direto.values())))
+    resultados.update(res_direto)
     resultados.update({u: ('pulado', []) for u in urls_pulados})
     for nome, ents in listas.items():
         cont = {'vivo': 0, 'instavel': 0, 'morto': 0, 'bloqueado': 0, 'sem_resposta': 0, 'bloqueado_segmento': 0, 'pulado': 0}
@@ -457,12 +494,34 @@ def main():
                 if n in canais_nomes and base_url(e['url']) not in [base_url(canais_nomes[n])]:
                     atual = canais_nomes[n]
                     cls_atual, _ = resultados.get(atual, ('?', []))
-                    if e['url'] in resultados:
-                        cls_nova, _ = resultados[e['url']]
+                    if chave == 'pluto':
+                        # Regra do Lu-a-png (2026-12-10 19:33): trocar a UUID da Pluto
+                        # SÓ quando necessário — a atual precisa estar morta de verdade
+                        # (sem resposta não prova morte: a Pluto é lenta e timeout
+                        # acontece). A nova UUID precisa estar viva no endpoint
+                        # direto, e a proposta sai no formato do proxy próprio.
+                        if cls_atual != 'morto':
+                            continue
+                        m_uuid = re.search(r'/plu-([0-9a-f]{24})\.m3u8', e['url'], re.I)
+                        if not m_uuid:
+                            continue
+                        uuid_novo = m_uuid.group(1).lower()
+                        url_nova_proxy = f'https://pluto-proxy.lu-a-png.workers.dev/plu-{uuid_novo}.m3u8'
+                        if base_url(url_nova_proxy) == base_url(atual):
+                            continue
+                        mapa = resolver_pluto_direto([url_nova_proxy])
+                        if not mapa:
+                            continue
+                        cls_nova, _ = sonda(mapa[url_nova_proxy])
+                        if cls_nova == 'vivo':
+                            trocas.append({'nome': e['name'], 'url_atual': atual, 'url_nova': url_nova_proxy})
                     else:
-                        cls_nova, _ = sonda(e['url'])
-                    if cls_atual in ('morto', 'sem_resposta') and cls_nova == 'vivo':
-                        trocas.append({'nome': e['name'], 'url_atual': atual, 'url_nova': e['url']})
+                        if e['url'] in resultados:
+                            cls_nova, _ = resultados[e['url']]
+                        else:
+                            cls_nova, _ = sonda(e['url'])
+                        if cls_atual in ('morto', 'sem_resposta') and cls_nova == 'vivo':
+                            trocas.append({'nome': e['name'], 'url_atual': atual, 'url_nova': e['url']})
             rel['fontes'][fonte_nome] = {'total': len(fents), 'novos_vivos': 0, 'trocas_seguras': trocas}
             rel['trocas_seguras'].extend([{**t, 'fonte': fonte_nome} for t in trocas])
             print(f"{fonte_nome}: {len(fents)} entradas | novos fora do Canais: {len(novos)} | trocas seguras: {len(trocas)}")

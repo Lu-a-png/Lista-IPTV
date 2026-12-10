@@ -25,7 +25,9 @@ As categorias podem variar conforme a disponibilidade das fontes.
 🚀 Como utilizar
 
 1. Copie o link direto da playlist M3U.
+
 ( https://irpra.link/JZBPuG3 )
+
 2. Abra seu aplicativo de IPTV favorito.
 3. Procure a opção Adicionar playlist por URL.
 4. Cole o endereço da playlist.

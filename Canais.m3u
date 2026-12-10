@@ -1164,6 +1164,10 @@ https://origin2.epgbr.com.br/live/HALLO_ANIME/tracks-v1a1/mono.m3u8
 https://origin2.epgbr.com.br/live/HALLO_DORAMA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNmz7iyNyldzlSMOW6v8CltUXAX46GEkFrmjjCL95sHQJVJce9ul_ZS0QCjLmaBkNqSWIF29QhYP4KKgc6O3dcNe3Y8duJOFLqP-UjAKfa1UzfTBVkS9OdCxM8Db3urEhXFR2kvMbXS1xpBmYstQNT0rvhKT8GZf2Aeyx8wKXPpkrwAJUcLrpiCAj6BjE/s1600/halloseries.png" group-title="Canais HALLO",HALLO! Séries
 https://origin2.epgbr.com.br/live/HALLO_SERIES/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://hallo.tv.br/img/DOC.png" group-title="Canais HALLO",HALLO! Doc
+https://origin2.epgbr.com.br/live/HALLO_DOC/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://hallo.tv.br/img/MUSIC.png" group-title="Canais HALLO",HALLO! Music
+https://origin2.epgbr.com.br/live/HALLO_MUSIC/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/featuredImage.jpg" group-title="Canais Runtime",Runtime
 https://pluto-proxy.lu-a-png.workers.dev/plu-62c5d32e2c48f9000715b6e9.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuqCxDlLY3RnxMBzKQcuu24VloCW2L0drtv90yrLieLRYXlppia_E_3W17rYqyAhtlbpOKgT1N-SNrAKdD7GxBQ0XGjETkmyV0xtkizRu0cNR3GNQs-izT3BXqYASTOi0mNouqcA9eqqXK6lAeVwyehc8JVMiCQaF_2W3MqBFWcJ3aMaSFrrgjwk_uU_k/s1600/rua.webp" group-title="Canais Runtime",Runtime Ação
@@ -1196,6 +1200,8 @@ https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xdAW0D5.png" group-title="Canais Kuriakos" tvg-id="Kuriakos.TV.pt",Kuriakos TV (1080p)
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://kuriakosmusic.com/wp-content/uploads/2026/04/Logo_KuriakosMusic_V2_White.png" group-title="Canais Kuriakos",Kuriakos Music (1080p)
+https://w2.manasat.com/kmusic/smil:kmusic.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="trace.brazuca.br" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Canais Trace",Trace Brazuca HD (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Canais Trace" tvg-id="Trace.Urban.HD.pt",Trace Urban (1080p) 1

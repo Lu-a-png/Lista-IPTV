@@ -1,0 +1,48 @@
+# Checagem semanal das listas IPTV (segunda opinião — a checagem oficial
+# continua sendo a daqui, no cron atualizacao-semanal-iptv).
+# Roda toda segunda 07:52 -03 (10:52 UTC), salva o relatório JSON em
+# relatorios/ e abre uma issue com o resumo. Nada é aplicado às listas
+# sozinho — só relata, como a checagem daqui.
+name: Checagem semanal das listas IPTV
+
+on:
+  schedule:
+    # segundas 07:52 -03 = 10:52 UTC
+    - cron: '52 10 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# Evita duas execuções simultâneas brigando pelo commit em relatorios/.
+concurrency:
+  group: checagem-semanal
+  cancel-in-progress: false
+
+jobs:
+  checagem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rodar o atualizador
+        run: python3 scripts/atualizador.py
+
+      - name: Salvar relatório no repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add relatorios/
+          git diff --cached --quiet || git commit -m "Relatório da checagem semanal"
+          git push
+
+      - name: Abrir issue com o resumo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/resumo_issue.py

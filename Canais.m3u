@@ -4,8 +4,6 @@
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jl39ula.png" group-title="Canais Abertos e Regionais",Araruna TV (614p)
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="Canais Abertos e Regionais",Canal 25 Jundiai (404p) [Not 24/7]
-https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Canais Abertos e Regionais",COM Brasil (720p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XN6jjMR.png" group-title="Canais Abertos e Regionais",ConecTV Brasil (720p)
@@ -14,8 +12,6 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/chunklist-480p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Md3xibE.png" group-title="Canais Abertos e Regionais",Demais TV (720p)
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/5S4QHxX.png" group-title="Canais Abertos e Regionais",ELYTV
-https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="Canais Abertos e Regionais",Fala Litoral (480p)
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/X3lIFxM.png" group-title="Canais Abertos e Regionais",FALA LITORAL WEB TV
@@ -490,10 +486,6 @@ https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/tvguajara.png" group-title="SBT" tvg-id="SBT",SBT TV Guajará (PA)
 https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IkZfa4j.png" group-title="SBT" tvg-id="SBT",SBT Interior (720p)
-https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="SBT" tvg-id="SBT",SBT Nacional (1080p)
-https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="SBT" tvg-id="SBT",SBT Nacional
 https://aovivo.maissbt.com/channel.m3u8
 #EXTINF:-1 tvg-id="SBT News" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="SBT",SBT News 2
@@ -506,20 +498,10 @@ https://d1jvs4svzaqp8n.cloudfront.net/channel_720.m3u8
 https://d1jvs4svzaqp8n.cloudfront.net/channel_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KO1v3pS.png" group-title="SBT" tvg-id="SBT São Paulo",SBT SP
 https://gerenciar.vivatele.com:443/viva_padrao/viva2384/2
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" group-title="CNN",CNN Brasil (1080p) 1
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="CNN" tvg-id="CNN.Portugal.HD.pt",CNN Portugal (720p)
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-logo="https://i.imgur.com/4dfmnBs.png" group-title="CNN",CNN BRASIL ˢᴰ 2
-https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-640x360/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-logo="https://i.imgur.com/4dfmnBs.png" group-title="CNN",CNN BRASIL 3
-https://d25usgadhphvwi.cloudfront.net/hls/stv-plus1280x720/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png" group-title="CNN",CNN Brasil 4
-https://d25usgadhphvwi.cloudfront.net/hls/stv-plus1920x1080/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="CNN" tvg-id="CNN.Portugal.HD.pt",CNN Portugal (720p)
 https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/90joMXl.png" group-title="Esportes",STUDIO TV
-https://streamingtv.ddoti.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/X3lIFxM.png" group-title="Esportes",TV FALA LITORAL
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/chunklist_w1605044150.m3u8
 #EXTINF:-1 tvg-id="66997e8d3a4ad20008e50be9" tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/featuredImage.jpg" group-title="Esportes",FIFA+
@@ -794,8 +776,6 @@ https://streamer.terceiroanjo.com/salive/GMI3anjom/chunklist_w1654323045.m3u8
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/chunklist_w849474801_b1548000_sleng.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xrbBNPa.png" group-title="Séries e Novelas",TV ARACATI 1
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8?ManoTV
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wdyq9R9.png" group-title="Séries e Novelas",TV GRAMADO
-https://isaocorp.cloudecast.com/tvgramado/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="Séries e Novelas",AWTV (1080p) [Geo-blocked]
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbIwQBtmi6eePBMt3pBaIM-kJjNxkx-8JuVpcQpe65gCK24aACDt4qj5n4J4gC7jvxL5meUc0elzmc-2Xbe28I_EtbUqv4fkW84Ah6EiC6GuGRIAXKYSEvf68q7avs42zPjTvg6lF8pgobKqc8HBvKRM-K8Gll8QZpBBPHT9W20ighoz1pMEHZffxz5rc/s1600/seriesclassic.png" group-title="Séries e Novelas",CANAL SÉRIES CLASSIC
@@ -1190,8 +1170,6 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-6824ce10c5d53e1351ceb8d1.m3u8
 https://pluto-proxy.lu-a-png.workers.dev/plu-60f5fabf0721880007cd50e3.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" group-title="Canais Nickelodeon" tvg-id="645951c0e94c38000802d2cb",Nickelodeon Toons (720p)
 https://pluto-proxy.lu-a-png.workers.dev/plu-645951c0e94c38000802d2cb.m3u8
-#EXTINF:-1 tvg-logo="https://x1colegal.com/logo.png" group-title="Canais Nickelodeon",NickOnline HD (720p)
-https://x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJwe6wPgiTOIDvPYUCX-S2qD6cuYh7DYrzQwQGiGAafWDy7msQcpjfbBc7P4KyuwA-OeRvGO3c1KEJ47_eD-_k-hw_SLW84J3yzRvjB5BnkurXUHgRR5Qy7Nf9Slqi3jKEAIjKfLnmtimXuY_AxG26GlePiY4ZW93PRbRCmj9JikYrM_J0g1JyQBMEtLk/s1600/nicktoons.jpg" group-title="Canais Nickelodeon",Nicktoons
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/cinekuriakos.png" group-title="Canais Kuriakos" tvg-id="Kuriakos.Cine.pt",KURIAKOS CINE

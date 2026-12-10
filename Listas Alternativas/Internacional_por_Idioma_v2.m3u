@@ -65,6 +65,8 @@ https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBAmerican.br" tvg-name="CNB American" tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="TV Aberta em Inglês",CNB American
 https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/chunklist.m3u8
+#EXTINF:-1 tvg-name="RTTR" tvg-logo="https://i.imgur.com/6DyzN8M.png" group-title="TV Aberta em Italiano",RTTR
+https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV" tvg-name="ARTV Canal Parlamento" tvg-logo="https://i.imgur.com/UaQXbL1.png" group-title="Notícias em Português",ARTV Canal Parlamento
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/master.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="Notícias em Português",Record News

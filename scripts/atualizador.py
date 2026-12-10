@@ -362,6 +362,32 @@ def comparar_soultv(listas, resultados):
             'novos_nao_vivos_detalhe': nao_vivos,
             'trocas_seguras': trocas}
 
+def relatorio_publico(rel):
+    """Versão pública do relatório, sem expor as fontes por completo.
+
+    O relatório commitado no repo (público) NÃO leva URLs de stream nem
+    detalhes das fontes: só contagens e nomes de canais. O relatório
+    completo, com URLs e detalhes, fica só na checagem local (daqui).
+    """
+    import copy
+    pub = copy.deepcopy(rel)
+    for info in pub.get('listas', {}).values():
+        for itens in info.get('detalhes', {}).values():
+            for d in itens:
+                d.pop('url', None)
+    for f in pub.get('fontes', {}).values():
+        if not isinstance(f, dict):
+            continue
+        for chave in [k for k in f if k.endswith('_detalhe')]:
+            del f[chave]
+        if isinstance(f.get('trocas_seguras'), list):
+            f['trocas_seguras'] = len(f['trocas_seguras'])
+    pub['trocas_seguras'] = [{'nome': t.get('nome', ''), 'fonte': t.get('fonte', '')}
+                             for t in pub.get('trocas_seguras', [])]
+    pub['nota'] = ('Relatório público: sem URLs de stream e sem detalhes das '
+                   'fontes; o relatório completo fica na checagem local.')
+    return pub
+
 def main():
     agora = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     rel = {'data': agora, 'listas': {}, 'fontes': {}, 'trocas_seguras': []}
@@ -458,15 +484,17 @@ def main():
         print(f"soultv: {s['total']} canais ({s['origem']}) | com stream: {s['com_stream']} | cobertos: {s['cobertos']} | novos: {s['novos']} | novos vivos: {s['novos_vivos']} | trocas seguras: {len(s['trocas_seguras'])}")
     except Exception as e:
         print('erro soultv:', e)
-    # 4. salva relatório
+    # 4. salva relatório (versão PÚBLICA: sem URLs nem detalhes das fontes;
+    #    o relatório completo fica só na checagem local)
+    rel_pub = relatorio_publico(rel)
     stamp = datetime.now(timezone.utc).strftime('%Y%m%d_%H%M')
     out = BASE / f'relatorio_{stamp}.json'
-    out.write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding='utf-8')
-    (BASE / 'relatorio_ultimo.json').write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding='utf-8')
+    out.write_text(json.dumps(rel_pub, ensure_ascii=False, indent=1), encoding='utf-8')
+    (BASE / 'relatorio_ultimo.json').write_text(json.dumps(rel_pub, ensure_ascii=False, indent=1), encoding='utf-8')
     print('relatório salvo em', out)
     print('trocas seguras encontradas:', len(rel['trocas_seguras']))
     for t in rel['trocas_seguras']:
-        print('  -', t['nome'], '|', t['url_atual'][:70], '->', t['url_nova'][:70])
+        print('  -', t['nome'], '| fonte:', t.get('fonte', ''))
 
 if __name__ == '__main__':
     main()

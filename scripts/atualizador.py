@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Atualizador automático das listas IPTV do Williams.
+"""Atualizador automático das listas IPTV do Lu-a-png.
 
 Inspirado em free-tv/iptv check_channels.py: testa cada stream várias vezes,
 segue o manifesto HLS até um segmento de mídia (um manifesto válido não prova
@@ -25,7 +25,7 @@ O QUE FAZ:
 O QUE NÃO FAZ SOZINHO:
   - Não remove canais mortos (uma falha pode ser instabilidade ou token).
   - Não adiciona canais novos sem aprovação.
-  - Não envia nada ao GitHub (isso é feito depois, com aprovação do Williams,
+  - Não envia nada ao GitHub (isso é feito depois, com aprovação do Lu-a-png,
     no mesmo arquivo, com a versão e o que mudou na mensagem do commit).
 
 Uso:
@@ -380,7 +380,7 @@ def main():
         for e in ents:
             todos.setdefault(e['url'], []).append((nome, e['name']))
     urls = list(todos.keys())
-    # a pedido do Williams (2026-12-10): NÃO testar o proxy próprio — pular sem marcar como morto
+    # a pedido do Lu-a-png (2026-12-10): NÃO testar o proxy próprio — pular sem marcar como morto
     urls_pulados = [u for u in urls if 'pluto-proxy.lu-a-png.workers.dev' in u]
     urls = [u for u in urls if 'pluto-proxy.lu-a-png.workers.dev' not in u]
     print(f'URLs únicas a testar: {len(urls)} (puladas sem testar, proxy próprio: {len(urls_pulados)})')

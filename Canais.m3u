@@ -1158,8 +1158,12 @@ https://origin2.epgbr.com.br/live/HALLO_DOC/tracks-v1a1/mono.m3u8
 https://origin2.epgbr.com.br/live/HALLO_MUSIC/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/featuredImage.jpg" group-title="Canais Runtime",Runtime
 https://pluto-proxy.lu-a-png.workers.dev/plu-62c5d32e2c48f9000715b6e9.m3u8
+#EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/featuredImage.jpg" group-title="Canais Runtime",Runtime
+https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_br/rt_br.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuqCxDlLY3RnxMBzKQcuu24VloCW2L0drtv90yrLieLRYXlppia_E_3W17rYqyAhtlbpOKgT1N-SNrAKdD7GxBQ0XGjETkmyV0xtkizRu0cNR3GNQs-izT3BXqYASTOi0mNouqcA9eqqXK6lAeVwyehc8JVMiCQaF_2W3MqBFWcJ3aMaSFrrgjwk_uU_k/s1600/rua.webp" group-title="Canais Runtime",Runtime Ação
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuqCxDlLY3RnxMBzKQcuu24VloCW2L0drtv90yrLieLRYXlppia_E_3W17rYqyAhtlbpOKgT1N-SNrAKdD7GxBQ0XGjETkmyV0xtkizRu0cNR3GNQs-izT3BXqYASTOi0mNouqcA9eqqXK6lAeVwyehc8JVMiCQaF_2W3MqBFWcJ3aMaSFrrgjwk_uU_k/s1600/rua.webp" group-title="Canais Runtime",Runtime Ação
+https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_ra/rt_ra.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb9lgLJv9iKYk1YffvjL2f-YGh0THU9Us-VEkPrDj8SuFaMbHEQTiHDMfNmzR1Y_QucrkPyqE_VbK6QCArzScDCIZMyKKBiuNkZ4iO0yCZasFzm2FA_l102yYdBaU1vxvtVQgUuAlI37N8BmL1-h_oMyeg6mZ1Wgct7fHtlQoJWY0vlkkA4MRmviwbM7Q/s1600/runtime_cinespanto_16x9_1.jpg" group-title="Canais Runtime",Runtime CinEspanto
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih8vVnAvyf0t3AC09hssQJq09KgW7zTO5HYoLM7_91C1_Qw7-xMbS5vYeSFJCJZTL92huCHSYEy0x9Djc76t1RV4caQpz2WdI8ZVBuQWa5XlV38RIDCbjpyvMu-BfqWzjxEHDejWoPFeSpjpYOhs-1nwEbhfTOb0CjDy-IsXkETqQd_cCKgitn-DCR_94/s1600/runc.webp" group-title="Canais Runtime",Runtime Comédia

@@ -270,9 +270,9 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWkbhuKc_RfjIEijcZJDppTxalZ4aIaNGxysY_3INeLmrClzsByboN_0eDvzzTYIIoInFTuQqRqr4GN7caEnf1bcJ-0DXOQd4s5vhQ1OP7Hw6nRLT7iy1zNifb10LIAwN9iUTNF-h-kDoi7WGqWghYkQJzArlVJdS4_mO78SV4UIsrA9ODZ8QpYejRcww/s1600/vtr%20channel.jpg" group-title="Notícias",WTV Brasil
 https://stmv7.samcast.com.br/wtvbrasil/wtvbrasil/playlist.m3u8
-#EXTINF:-1 tvg-id="TV5Monde" tvg-logo="https://i.imgur.com/jhFxUc1.png" group-title="NOTÍCIAS",TV5 MOND
+#EXTINF:-1 tvg-id="TV5Monde" tvg-logo="https://i.imgur.com/jhFxUc1.png" group-title="Notícias",TV5 MOND
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
-#EXTINF:-1 tvg-id="Canal GOV HD" tvg-logo="https://i.imgur.com/9KwUxmX.png" group-title="NOTÍCIAS",CANAL GOV
+#EXTINF:-1 tvg-id="Canal GOV HD" tvg-logo="https://i.imgur.com/9KwUxmX.png" group-title="Notícias",CANAL GOV
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I7XGMhj.png" group-title="Notícias",TV A Folha (720p)
 https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8

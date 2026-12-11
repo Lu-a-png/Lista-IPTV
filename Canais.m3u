@@ -222,6 +222,28 @@ https://cdn.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 https://origin-fast.b-cdn.net/AGRO_PLUS/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.nxtv.com.br/resize/kCh1L2wlrWVmuJZYNOMJUXRAUFLJWkkq9QtqePB5.png" group-title="Canais Abertos e Regionais",Rede Mosaico
 https://origin-fast.b-cdn.net/MOSAICO/index.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/6Bg-LMwymWmbzJC7QlMfxIDkGgulEeMm.png" group-title="Canais Abertos e Regionais",Rede Excelsior
+https://srv3.zcast.com.br/clictribuna/clictribuna/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/sbt-nova-mutum.png" group-title="Canais Abertos e Regionais",SBT Nova Mutum
+https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tramandai-tv.png" group-title="Canais Abertos e Regionais",Tramandaí TV
+https://stmv2.srvif.com/redacaotrinoo/redacaotrinoo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-3-fronteiras.png" group-title="Canais Abertos e Regionais",TV 3 Fronteiras
+https://isaocorp.cloudecast.com/tv3fronteiras/index.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/zT4e9GBV8bAEaUVw_cHiW2N017p1o61f.png" group-title="Canais Abertos e Regionais",TV Brasil Sinop
+https://stmv7.voxtvhd.com.br/tvbrasilsinop/tvbrasilsinop/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",TV Com São Francisco de Paula
+https://video11.logicahost.com.br/comunidadefm/comunidadefm/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",TV da Cidade Joinville
+https://cdn.live.br1.jmvstream.com/w/LVW-8855/LVW8855_u7a7C4Oa4F/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-mais-marilia.png" group-title="Canais Abertos e Regionais",TV Mais Marília
+https://video01.logicahost.com.br/tvmais/tvmais/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metropolitana-belem.png" group-title="Canais Abertos e Regionais",TV Metropolitana Belém
+https://video09.logicahost.com.br/tvmpara/tvmpara/chunklist_w1770665011.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",TV Praia
+https://video08.logicahost.com.br/tvpraia/tvpraia/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/1XFpxabqi1P4tMVGTAcGDTMWfE6Gx02J.png" group-title="Canais Abertos e Regionais",TV Tribuna 10
+https://stmv8.samcast.com.br/alexandrodeoliveiragoncalves9861/alexandrodeoliveiragoncalves9861/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/csNDxghatImLHNHszuimxC5PG84EJZpqJEExGWFDzkYjSqmWwLkpCsp5y0fEaPK8rhEx8Ol_v-t-vGZLgIYvUg=w526-h296-rw" group-title="Notícias",Cinturao Verde
 https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/wqOAIgT.png" group-title="Notícias",PLAN TV
@@ -294,6 +316,12 @@ https://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist
 https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
 #EXTINF:-1 tvg-logo="https://images.nxtv.com.br/resize/8l6wUMmttvepEuoQHku6E8vinzh1xcrZwXU0fplP.png" group-title="Notícias",Oeste TV
 https://origin-fast.b-cdn.net/OESTE_TV/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Notícias",Canaã News TV
+https://video10.logicahost.com.br/canaanews/canaanews/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/rede-ultra-tv.png" group-title="Notícias",Rede Ultra TV
+https://stmv8.samcast.com.br/jcbrasil7363/jcbrasil7363/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metropolitana.png" group-title="Notícias",TV Metropolitana
+https://srv1.zcast.com.br/metropolitanatv/metropolitanatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/FY8kjgr.png" group-title="Filmes",TV GALLO
 https://5c483b9d1019c.streamlock.net/8202/8202/playlist-480p.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/3nNqJHr.png" group-title="Filmes",CLUBE WEB TV
@@ -582,6 +610,12 @@ https://origin-fast.b-cdn.net/PLAYHORSE_TV/index.m3u8
 https://origin-fast.b-cdn.net/PLAYOUT_02_NSC/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.nxtv.com.br/resize/A27ynrepAdKueljTYAv8x6jZX0F6uLsv8zU3uUCw.png" group-title="Esportes",GPTV
 https://origin-fast.b-cdn.net/GPTV/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Esportes",Rede UTV Brasil
+https://utvitv.acessaradios.com.br/utvitv/utvitv.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/yXFAyNPrFdHsuaUarh39WJPcZHfyc8mT.png" group-title="Esportes",SCC TV
+https://srv1.zcast.com.br/scctv/scctv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-da-pesca.png" group-title="Esportes",TV Da Pesca
+https://isaocorp.cloudecast.com/tvdapesca/index.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcWvl4alF8xOXxCQP3sAIbThMnvdwUxbh0DbqUd2CL92Mv5k6SRq-jglIezYaLupKwqJUW84ThdBH77TCoYKAmwGBsohpx8hKlQ6sZL3BVi_LtJ7TNPoiHRSLNidRaqQtElk-8xtgB3HYhyyCn0D-PdQAWArBMrX_vzorI-q6RG3VigkXEi2IASCqWfX8/s1600/TVM.webp" group-title="Música e Rádio",TVM Pará
 https://video09.logicahost.com.br/tvmpara/tvmpara/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gmSu21X.jpg" group-title="Música e Rádio",TV Cidade
@@ -670,6 +704,10 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-6a74c036a311e7c50e8c1ba6.m3u8
 http://cast4.audiostream.com.br:8655/mp3
 #EXTINF:-1 group-title="Música e Rádio",Rádio Tupi RJ
 http://cdn.rj.assocrj.com.br/live//tupi-estudio-video06/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/2024/07/LOGO-TV-100-800x450-2.png" group-title="Música e Rádio",TV 100% Caipira
+https://video10.logicahost.com.br/caipira/caipira/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/gsz_RgLmhlWvuWRl8jeac3eYFl-JWJTs.png" group-title="Música e Rádio",TV Mix Play
+https://Stmv1.samcast.com.br/leandroantonio7386/leandroantonio7386/playlist.m3u8
 #EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/featuredImage.jpg" group-title="MTV",MTV Biggest Pop (1080p)
 https://pluto-proxy.lu-a-png.workers.dev/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="MTV",MTV Classic BR (720p)
@@ -790,6 +828,16 @@ https://5a57bda70564a.streamlock.net/tvcristo/tvcristo.sdp/chunklist_w1826633450
 https://streamer.terceiroanjo.com/salive/GMI3anjom/chunklist_w1654323045.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jWOB0oU.png" group-title="Religiosos",KK TV (1080p)
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/chunklist_w849474801_b1548000_sleng.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/casa-gamela.png" group-title="Religiosos",Casa Gamela
+https://stmv3.voxtvhd.com.br/tvgamela/tvgamela/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/281/2023/09/MUSICA-GOSPEL-NOVAS-E-LANCAMENTOS.jpg" group-title="Religiosos",TopMix TV
+https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ch8L6WH/1280.jpg" group-title="Religiosos",TV Apóstolos
+https://video04.logicahost.com.br/tvapostolos/tvapostolos/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/SRMH3G7HuvpN4sl3SJDrtq6EHZzALWzu.png" group-title="Religiosos",TV Ave Maria
+https://stmv1.srvif.com/avemaria/avemaria/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/7M7kqA3uH6EvXUfH6QOwmvG7SssutBuL.png" group-title="Religiosos",TV Itapetinga
+https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xrbBNPa.png" group-title="Séries e Novelas",TV ARACATI 1
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8?ManoTV
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="Séries e Novelas",AWTV (1080p) [Geo-blocked]
@@ -816,6 +864,10 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/576p-vtt/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wdyq9R9.png" group-title="Séries e Novelas",TV GRAMADO
 https://video11.logicahost.com.br/gramadotv/gramadotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/68/2023/08/Fundo-transparente-1.png" group-title="Séries e Novelas",Nova Rio TV
+https://video04.logicahost.com.br/novariotv/novariotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Séries e Novelas",TV Acervo
+https://183.giatvcdn.com/giatvplayout7/giatv-211141/playlist.m3u8
 #EXTINF:-1 tvg-id="61f1d27a189ed10007b7393e" tvg-logo="https://i.imgur.com/jkmouY3.png" group-title="Canais 24hs",Diff'rent Strokes Arnold
 https://pluto-proxy.lu-a-png.workers.dev/plu-61f1d27a189ed10007b7393e.m3u8
 #EXTINF:-1 tvg-id="63eb9dc84e83e70008abea92" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/featuredImage.jpg" group-title="Canais 24hs",MacGyver
@@ -1006,6 +1058,12 @@ https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 https://video01.logicahost.com.br/canalcurta/canalcurta/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KHgoMKR.png" group-title="Documentários",Royalworld
 https://cc-4e6doav3fdfaw.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/alpha-channel.png" group-title="Documentários",Alpha Channel
+https://isaocorp.cloudecast.com/alphachannel/index.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/2322/2024/07/IMG-20240718-WA0065.jpg" group-title="Documentários",Auge TV
+https://video01.logicahost.com.br/canalaugetv/canalaugetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/lJdBqtTRZMmHjTwIpAKGmXI2PXupQ8J7.jpg" group-title="Documentários",RBSAT TV
+https://stmv.jnbhost.com.br/rbsattv/rbsattv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="Educação, Cultura e Públicas",Bem Mais TV (1080p)
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="Educação, Cultura e Públicas",Canal FDR (1080p)
@@ -1360,6 +1418,30 @@ https://origin-fast.b-cdn.net/TRAVEL_PLUS/index.m3u8
 https://origin-fast.b-cdn.net/WHE_PLAY/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.nxtv.com.br/resize/iACvhWuXVgb3j0SChklM6GPjYumeOFY2QuAMg4tO.png" group-title="Variedades e Entretenimento",TV PS
 https://edge-proxy.nxtv.com.br/nxplay/2082832/master.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/7tvs.png" group-title="Variedades e Entretenimento",7TVs
+https://Stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/nery-tv.png" group-title="Variedades e Entretenimento",Nery TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/playtv-horse.png" group-title="Variedades e Entretenimento",PlayTV Horse
+https://video04.logicahost.com.br/playtvhorse/playtvhorse/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/yti3Kn3fLb653Fdg9erL-M1bK906djv3.jpg" group-title="Variedades e Entretenimento",Rede Metropolitana
+https://stream.ecast.com.br/metropolitana/index.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/yAnwUYNBJxHpT5klaLqKDz8lRKU9qVSZ.png" group-title="Variedades e Entretenimento",TV Conexão
+https://pop.uniquetv.com.br/hls/conexaotv.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/VfI8vPfp8T7YREsbXMoUVd-lhp8LS3Rr.png" group-title="Variedades e Entretenimento",TV Goitacá
+https://video01.brascast.com/david7639/david7639/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/844/2024/02/images-1.jpeg" group-title="Variedades e Entretenimento",TV Metrópole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/chunklist_w545902318.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metropole-guaiuba.png" group-title="Variedades e Entretenimento",TV Metrópole Guaiuba
+https://stmv3.webtvninjas.com.br/tvguaiuba/tvguaiuba/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metrople-sobral-461.png" group-title="Variedades e Entretenimento",TV Metrópole Sobral
+https://stmv4.voxtvhd.com.br/tvmetropolesobral/tvmetropolesobral/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1188/2024/03/logo-i-TV.png" group-title="Variedades e Entretenimento",TV Recôncavo
+https://video04.logicahost.com.br/tvreconcavo/tvreconcavo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/tvc-tocantins.png" group-title="Variedades e Entretenimento",TVC Tocantins
+https://tv03.zas.media:1936/tvcristalto/tvcristalto/chunklist_w1189538587.m3u8
+#EXTINF:-1 tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/ntXF2n6qqICdKD4gvV-MAAl7XqSFCBSF.jpeg" group-title="Variedades e Entretenimento",Vicapró TV
+https://stmv2.srvif.com/vicaprotv/vicaprotv/playlist.m3u8
 #EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Homeful (720p)
 https://pluto-proxy.lu-a-png.workers.dev/plu-67603668f433320008760af1.m3u8
 #EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/featuredImage.jpg" group-title="Variedades e Estilo de Vida",Mais MasterChef Brasil

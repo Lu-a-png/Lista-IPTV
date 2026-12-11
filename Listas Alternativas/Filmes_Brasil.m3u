@@ -75,6 +75,10 @@ https://origin-fast.b-cdn.net/ENTRETENDO_FAST/index.m3u8
 https://origin-fast.b-cdn.net/FILM_PLUS/index.m3u8
 #EXTINF:-1 tvg-name="Film Family" tvg-logo="https://images.nxtv.com.br/resize/6a678809e30de_1785169929.png" group-title="Filmes",Film Family
 https://origin-fast.b-cdn.net/FILM_FAMILY/index.m3u8
+#EXTINF:-1 tvg-name="Brks TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/7Rgdr4t74VdC9zkC0Msszi2frXvTMf5x.png" group-title="Filmes",Brks TV
+https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Max 90" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-max-90.png" group-title="Filmes",TV Max 90
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15538/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.br" tvg-name="Maxcine Kids" tvg-logo="" group-title="Infantil",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmelierTVPaixao.br" tvg-name="Filmelier TV Paixão" tvg-logo="" group-title="Romance",Filmelier TV Paixão

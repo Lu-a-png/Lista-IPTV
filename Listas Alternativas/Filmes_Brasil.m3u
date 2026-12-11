@@ -19,6 +19,8 @@ https://3cc0f4a39247429eb514d724345c9be1.mediatailor.us-east-1.amazonaws.com/v1/
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f5db557dc5ea4552bb723690a52f5aee/playlist.m3u8
 #EXTINF:-1 tvg-name="SoPlay Western" tvg-logo="https://images.nxtv.com.br/resize/dv8pDyLhCapCNw7eiodBuLpfzQaqLVqxmcwoShli.png" group-title="Faroeste",SoPlay Western
 https://origin-fast.b-cdn.net/SOPLAY_WESTERN/index.m3u8
+#EXTINF:-1 tvg-name="Web TV Acauã Tropical" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/81fabd55-7a3e-4161-a7b1-b43ec846b10a.png" group-title="Faroeste",Web TV Acauã Tropical
+https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
 #EXTINF:-1 tvg-id="AdoroCinema.br" tvg-name="Adoro Cinema" tvg-logo="" group-title="Filmes",Adoro Cinema
 https://1e876365f9bb431e8eb8e87808b6f245.mediatailor.us-east-1.amazonaws.com/v1/master/28cabd810dcffe6911c4fb534c3616fcb64e6894/Adoro_Cinema/index.m3u8
 #EXTINF:-1 tvg-id="CineBrasil.br" tvg-name="Cine Brasil" tvg-logo="" group-title="Filmes",Cine Brasil
@@ -81,6 +83,10 @@ https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15538/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="GLN TV" tvg-logo="https://online-television.net/uploads/posts/2026-10/glntvoficial_fd46a090.webp" group-title="Filmes",GLN TV
 https://stmv2.srvsh.com.br/gerson8874/gerson8874/playlist.m3u8
+#EXTINF:-1 tvg-name="CinePlay" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/098fef54-2b94-42e2-a994-d4fa971eafa1.webp" group-title="Filmes",CinePlay
+https://painel.cineplaytv.help/live/live.m3u8
+#EXTINF:-1 tvg-name="SBC Pipoca" tvg-logo="https://televisao.tv/images/sbc-pipoca.webp" group-title="Filmes",SBC Pipoca
+https://video01.brascast.com/d8e52626/d8e52626/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.br" tvg-name="Maxcine Kids" tvg-logo="" group-title="Infantil",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmelierTVPaixao.br" tvg-name="Filmelier TV Paixão" tvg-logo="" group-title="Romance",Filmelier TV Paixão
@@ -91,6 +97,8 @@ https://service-stitcher-ipv4.clusters.pluto.tv/stitch/hls/channel/5f171f988ab97
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/daf56ed11a104537888487ebcc17c256/playlist.m3u8
 #EXTINF:-1 tvg-name="Film Emotion" tvg-logo="https://images.nxtv.com.br/resize/6a67878c78906_1785169804.png" group-title="Romance",Film Emotion
 https://origin-fast.b-cdn.net/FILM_EMOTION/index.m3u8
+#EXTINF:-1 tvg-name="Sony One Emoções" tvg-logo="https://televisao.tv/images/sony-one-emocoes.webp" group-title="Romance",Sony One Emoções
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmesSuspense.br" tvg-name="Pluto TV Filmes Suspense" tvg-logo="" group-title="Suspense",Pluto TV Filmes Suspense
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f171d3442a0500007362f22/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
 #EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="Runtime Crime" tvg-logo="" group-title="Suspense",Runtime Crime
@@ -103,3 +111,5 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/cda1dd579f4c
 https://run-th-br-lgchannels.otteravision.com/run/th_br/th_br.m3u8
 #EXTINF:-1 tvg-id="TerrorTrash.br" tvg-name="Terror Trash" tvg-logo="" group-title="Terror",Terror Trash
 http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/66aa67493a4ad2000806d91b/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D
+#EXTINF:-1 tvg-name="Sessão Trash" tvg-logo="https://televisao.tv/images/sessao-trash.webp" group-title="Terror",Sessão Trash
+https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist.m3u8

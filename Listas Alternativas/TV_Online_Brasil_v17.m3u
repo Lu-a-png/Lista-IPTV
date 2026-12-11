@@ -35,6 +35,8 @@ https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-id="CanalAbc.br" tvg-name="Canal ABC" tvg-logo="https://televisao.tv/images/abc-brasil.webp" group-title="TV Aberta",Canal ABC
 https://servidor2.vcrmedia.com.br/hls/canalabc_src.m3u8
+#EXTINF:-1 tvg-name="Canal ABC" tvg-logo="https://televisao.tv/images/abc-brasil.webp" group-title="TV Aberta" tvg-id="CanalAbc.br",Canal ABC
+https://servidor2.vcrmedia.com.br/hls/canalabc.m3u8
 #EXTINF:-1 tvg-id="CanalDoCriador.br" tvg-name="Canal do Criador" tvg-logo="https://yt3.googleusercontent.com/Qe4KnY8EnBPE6u43LWuJs_WlKwTZ-60GwhhQ-SsPiQI16teeEV8Tw2qZ63vQr0Q9HwbrkzaBTA=s900-c-k-c0x00ffffff-no-rj" group-title="TV Aberta",Canal do Criador
 https://isaocorp.cloudecast.com/rural-canal-criador/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Logo_Canal_Educa%C3%A7%C3%A3o.png" group-title="TV Aberta",Canal Educação
@@ -143,6 +145,8 @@ https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/2c489d00-883d-4633-b143-3e2f1b728d5d/rede_minas_150x150.png" group-title="TV Aberta",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Minas" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/2c489d00-883d-4633-b143-3e2f1b728d5d/rede_minas_150x150.png" group-title="TV Aberta" tvg-id="RedeMinas.br",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w376889350_b2771072.m3u8
 #EXTINF:-1 tvg-id="RedeMinasSintonizandoMinas.br" tvg-name="Rede Minas — Sintonizando Minas" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_da_Rede_Minas.svg/960px-Logo_da_Rede_Minas.svg.png" group-title="TV Aberta",Rede Minas — Sintonizando Minas
 https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeMultTV.br" tvg-name="Rede MultTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLjpJ6EQN09UZg58Sg8xYPTJBiPsow04-WaiW8VhSTVDDI1nn0ez7cAt5hinCGwKoi0IewL0Rlo1Zd414pkfRr6qlubI5vtf5eHF8ZEWcnU-MORYcOjB5xgpF4BYNMLiq-r-baE16K62uwQRqpi50w6Rsc_-jLCBfLdzySVP84eUUztq2LBGhMIXF5Drs/s320-rw/16e540bd2d97f7723b3800b018e2aabe.webp" group-title="TV Aberta",Rede MultTV
@@ -397,6 +401,8 @@ https://video03.logicahost.com.br/tvmarrecas/tvmarrecas/playlist.m3u8
 https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMeioNorte.br" tvg-name="TV Meio Norte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/TV_Meio_Norte_2025_logo.jpg" group-title="TV Aberta",TV Meio Norte
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
+#EXTINF:-1 tvg-name="TV Meio Norte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/TV_Meio_Norte_2025_logo.jpg" group-title="TV Aberta" tvg-id="TVMeioNorte.br",TV Meio Norte
+https://isaocorp.cloudecast.com/redemeio/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TVMetropole16.br" tvg-name="TV Metropole 16" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_538_1788031237.png" group-title="TV Aberta",TV Metropole 16
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMetropolitanaRio.br" tvg-name="TV Metropolitana Rio" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_463_1783204313.jpg" group-title="TV Aberta",TV Metropolitana Rio
@@ -433,6 +439,8 @@ https://video04.logicahost.com.br/tvpopular/tvpopular/playlist.m3u8
 https://video01.logicahost.com.br/tvcourinhos/tvcourinhos/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPampa.br" tvg-name="TV Pampa" tvg-logo="https://televisao.tv/images/tv-pampa.webp" group-title="TV Aberta",TV Pampa
 https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Pampa" tvg-logo="https://televisao.tv/images/tv-pampa.webp" group-title="TV Aberta" tvg-id="TVPampa.br",TV Pampa
+https://video04.logicahost.com.br/tvpampa/tvpampa/chunklist_w100232246.m3u8
 #EXTINF:-1 tvg-id="TVPantanal.br" tvg-name="TV Pantanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/53/Logotipo_TV_Pantanal.png" group-title="TV Aberta",TV Pantanal
 https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/playlist.m3u8
 #EXTINF:-1 tvg-id="TVParadise.br" tvg-name="TV Paradise" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767823438.png" group-title="TV Aberta",TV Paradise
@@ -477,6 +485,8 @@ https://video04.logicahost.com.br/santiagoproducoes/santiagoproducoes/playlist.m
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-id="TVSonora.br" tvg-name="TV Sonora" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="TV Aberta",TV Sonora
 https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8?hls_ctx=8vx8c428
+#EXTINF:-1 tvg-name="TV Sonora" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="TV Aberta" tvg-id="TVSonora.br",TV Sonora
+https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTodoDia.br" tvg-name="TV Todo Dia" tvg-logo="" group-title="TV Aberta",TV Todo Dia
 https://br5093.streamingdevideo.com.br/tvtododia/tvtododia/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTudo.br" tvg-name="TV Tudo" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767791728.png" group-title="TV Aberta",TV Tudo
@@ -563,6 +573,8 @@ https://s1.tvr.ovh/video63135/video63135/playlist.m3u8
 https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Yeeaah.br" tvg-name="Yeeaah" tvg-logo="" group-title="TV Aberta",Yeeaah
 https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
+#EXTINF:-1 tvg-name="Yeeaah" group-title="TV Aberta" tvg-id="Yeeaah.br",Yeeaah
+https://srv3.zcast.com.br/yeeaahdois/yeeaahdois/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalParlamento.br" tvg-name="Canal Parlamento" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_345_1773028377.png" group-title="Notícias",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/bitrate_1.m3u8
 #EXTINF:-1 tvg-id="Erenews.br" tvg-name="Erenews" tvg-logo="" group-title="Notícias",Erenews
@@ -615,6 +627,8 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DriveChannelTV.br" tvg-name="Drive Channel TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/f80a9ad4-4f12-4db8-b526-e9530dc8f476/drive-channel-tv.png" group-title="Esportes",Drive Channel TV
 https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
+#EXTINF:-1 tvg-name="Drive Channel TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/f80a9ad4-4f12-4db8-b526-e9530dc8f476/drive-channel-tv.png" group-title="Esportes" tvg-id="DriveChannelTV.br",Drive Channel TV
+https://drivechannel.com.br/aovivo/playlist.m3u8
 #EXTINF:-1 tvg-id="FCBarcelonaTV.br" tvg-name="FC Barcelona TV" tvg-logo="" group-title="Esportes",FC Barcelona TV
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/cb543e1e7b6c678e9dd43662cef340a3f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7356db80148b61299bce8c37683f03409a5e5afba358b1ebe35a4cd13ff3b71d55c77a46e19f43c8821da689865b9a5ed370f847ccc6f588d613d78ff3de986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a4ad3e03cfde542fc5809caa8a16ca5bfb5de504536e4c0542104a1e8b085b9415b2cba49c39bbf404ce39f277948895dd9372737da9d9953eca664a46e5d603fb84a98b97192bb7f30a4c810c73bbd28cfd5fd9b3c0d7d620b3db65cb79662e1e4bc12a7e31c3b554148acd5008ad69916076b41828f49c753358d9bdad3915e608a571254be34821b1d3a987d2c5df53df59f0b698b0d03917a68a80f7bd314bcf007dd93f6c94a7bb9d7cc47bf48eab601ddbf428a652e560fb6bd7d0a11022d9ebe285d704ac243e5c1c3ae225a57a2a49b8cb5395230301956039cf1a721cbfca7072956900368300e537df023d966d80c4c7a5eea16c1a30471c54b611aefa93b524d7fd4af958494ddde4ba575b19aaed94ef9fcfe0855669f0ae627872e54985d0c6be4daa6a4/53/1920x1080_5129264/index.m3u8
 #EXTINF:-1 tvg-id="FUELTVBrasil.br" tvg-name="FUEL TV Brasil" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/3939019d-6d0c-49e8-9f24-48741236b36e/fuel-tv-brasil.png" group-title="Esportes",FUEL TV Brasil
@@ -683,6 +697,8 @@ https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
 https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
 #EXTINF:-1 tvg-id="SBC.br" tvg-name="SBC" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_33_1789871571.png" group-title="Filmes",SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8?hls_ctx=113b2fn8
+#EXTINF:-1 tvg-name="SBC" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_33_1789871571.png" group-title="Filmes" tvg-id="SBC.br",SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="TCMTVCaboMossoro.br" tvg-name="TCM - TV Cabo Mossoró" tvg-logo="" group-title="Filmes",TCM - TV Cabo Mossoró
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TVChannelNetwork.br" tvg-name="TV Channel Network" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/a110f126-413e-44f4-a20f-006cd49a593c/tv_channel_network_150x150.png" group-title="Filmes",TV Channel Network
@@ -721,6 +737,8 @@ https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 #EXTINF:-1 tvg-id="SBCStudios.br" tvg-name="SBC Studios" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_87_1767830858.png" group-title="Séries",SBC Studios
 https://video01.brascast.com/tv411747/tv411747/playlist.m3u8?hls_ctx=d9829o73
+#EXTINF:-1 tvg-name="SBC Studios" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_87_1767830858.png" group-title="Séries" tvg-id="SBCStudios.br",SBC Studios
+https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 #EXTINF:-1 tvg-id="SevenTV.br" tvg-name="Seven TV" tvg-logo="" group-title="Séries",Seven TV
 https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneSharkTankBrasil.br" tvg-name="Sony One Shark Tank Brasil" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/b33f0739-e82e-4230-bc6f-eb2edc277618/sony_one_shark_150x150.png" group-title="Séries",Sony One Shark Tank Brasil
@@ -803,6 +821,10 @@ https://stmv3.voxtvhd.com.br/tvrtv/tvrtv/playlist.m3u8
 https://qfm.sistemasgerais.com.br//hlsq/index.m3u8
 #EXTINF:-1 tvg-id="ThatS90s00s.br" tvg-name="That's 90s00s" tvg-logo="https://televisao.tv/images/thats-90s00s.webp" group-title="Música",That's 90s00s
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-rakutengb/cb573e1e7b6c608d84c83f60cef24282967b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8744cc59e0a957f39e8fc8b307b24455a9c5a43e6a64ed6abb64244dd6ebfb102488b2f57f387169d8719bb858046cf12d07eec159cc4f196da11878f8c36af5fb0350c59727ecbd62da12e3cdcabf2e3842f1052243c67a4c5b1ec4f268f4b3124929df89e15319753eb5fec5338ae14900fa53d8f79a30aa69b3ec8577e6c23335083d15a7332acedaf99b9415b2cba49c39bbf404ce39f277948895dd9372737da9aa171d49445c6e671c2dc036c70de7d9c9094e523964cde88487292e054d24c634366160b855ceda96cd416ed79bdc21c1bfb2c2eb0b75ade8fd552312d1ac8d01e9c2412b7df8494cc4e15fe204a0aa630821b3265c2623827a535afce752ca8361a89300afe5a1e8956b3ed7fa2e988b346739ef6f36fd323afb903d9f3428e683f520dfab20f57574370d5a137586237930bb49d9aa1440806ede5c4b195006f496a4112298fe5a821cedc8e7953468f0354151e7a209f0ad266c81309517ebb79fd984925d5487157a9cd5670536f84c7a28e81c2b82d9876d0ddf22a203d4d19d31601216b93fbcd6ef4364f716d4ec2684046ae0c4e4dfa9fabb2c0600f2649f81e5e61895498b2fcb695878dec4c16c650fd/79/1920x1080_4716800/index.m3u8
+#EXTINF:-1 tvg-name="That's 90s00s" tvg-logo="https://televisao.tv/images/thats-90s00s.webp" group-title="Música" tvg-id="ThatS90s00s.br",That's 90s00s
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-name="That's 90s00s" tvg-logo="https://televisao.tv/images/thats-90s00s.webp" group-title="Música" tvg-id="ThatS90s00s.br",That's 90s00s
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="TopTV.br" tvg-name="Top TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/aef91f14-2460-487e-a0f4-889824088f84/top_tv_150x150.jpg" group-title="Música",Top TV
 https://isaocorp.cloudecast.com/toptv/index.m3u8
 #EXTINF:-1 tvg-id="TopTV.br" tvg-name="Top TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/aef91f14-2460-487e-a0f4-889824088f84/top_tv_150x150.jpg" group-title="Música",Top TV
@@ -843,6 +865,8 @@ https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IgrejaOnline.br" tvg-name="Igreja Online" tvg-logo="https://televisao.tv/images/igreja-online.webp" group-title="Religiosos",Igreja Online
 https://vz-68323952-633.b-cdn.net/77de4c9e-b8c2-487c-87f0-f333f267ac0f/1080p/video.m3u8
+#EXTINF:-1 tvg-name="Igreja Online" tvg-logo="https://televisao.tv/images/igreja-online.webp" group-title="Religiosos" tvg-id="IgrejaOnline.br",Igreja Online
+https://vz-68323952-633.b-cdn.net/77de4c9e-b8c2-487c-87f0-f333f267ac0f/playlist.m3u8
 #EXTINF:-1 tvg-id="IMPDTV.br" tvg-name="IMPD TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/3fdd985d-cfd6-4013-94f8-212789fcad24/igreja_mundial_150x150.jpg" group-title="Religiosos",IMPD TV
 https://68882bdaf156a.streamlock.net/impd/ngrp:impd_all/playlist.m3u8
 #EXTINF:-1 tvg-id="ParoquiaSaoJoaoBatista.br" tvg-name="Paróquia São João Batista" tvg-logo="" group-title="Religiosos",Paróquia São João Batista

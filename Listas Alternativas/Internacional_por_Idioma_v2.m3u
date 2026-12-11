@@ -63,6 +63,10 @@ https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Zoom.br" tvg-name="Zoom" tvg-logo="https://i.imgur.com/gNt3xcI.png" group-title="TV Aberta em Português",Zoom
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Miramar" tvg-logo="https://televisao.tv/images/miramar.webp" group-title="TV Aberta em Português",TV Miramar
+https://cdn.mycloudstream.io/hls/live/broadcast/8xdonf9w/index.m3u8
+#EXTINF:-1 tvg-name="TVM" tvg-logo="https://televisao.tv/images/tvm.webp" group-title="TV Aberta em Português",TVM
+https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBAmerican.br" tvg-name="CNB American" tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="TV Aberta em Inglês",CNB American
 https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/chunklist.m3u8
 #EXTINF:-1 tvg-name="RTTR" tvg-logo="https://i.imgur.com/6DyzN8M.png" group-title="TV Aberta em Italiano",RTTR
@@ -637,6 +641,8 @@ https://web.onair-radio.eu/explorecy/explorecy/master.m3u8
 https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Popular Science" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="Documentários em Inglês",Popular Science
 https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Crime e Investigação" tvg-logo="https://televisao.tv/images/crime-e-investigacao.webp" group-title="Documentários em Inglês",Crime e Investigação
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889430
 #EXTINF:-1 tvg-id="AndaluciaTurismo.es" tvg-name="Andalucía Turismo" tvg-logo="https://i.imgur.com/MK9DPEK.png" group-title="Documentários em Espanhol",Andalucía Turismo
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1253
 #EXTINF:-1 tvg-name="C4 en Alerta" tvg-logo="https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png" group-title="Documentários em Espanhol",C4 en Alerta
@@ -657,6 +663,8 @@ https://nasciparacantarserver.hopto.me:8443/hls/stream1.m3u8
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/master.m3u8
 #EXTINF:-1 tvg-id="Afrobeats.uk" tvg-name="Afrobeats" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="Música em Inglês",Afrobeats
 https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Afrobeats" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="Música em Inglês" tvg-id="Afrobeats.uk",Afrobeats
+https://stream.ecable.tv/afbtv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="ESBB19000012F" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/a4YXzGU.png" group-title="Música em Inglês",Clubbing TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=738
 #EXTINF:-1 tvg-name="Muzangala TV" tvg-logo="https://i.imgur.com/hf4UVo4.png" group-title="Música em Português",Muzangala TV
@@ -725,14 +733,40 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="The Spa" tvg-logo="https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png" group-title="Música em Inglês",The Spa
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-name="Brit Asia TV" tvg-logo="https://televisao.tv/images/brit-asia-tv.webp" group-title="Música em Inglês",Brit Asia TV
+https://hls.autopo.st/hls/britasiatv/index.m3u8
+#EXTINF:-1 tvg-name="RadioU TV" tvg-logo="https://televisao.tv/images/radiou-tv.webp" group-title="Música em Inglês",RadioU TV
+https://1840571692.rsc.cdn77.org/1840571692/index.m3u8
+#EXTINF:-1 tvg-name="Stingray Classica" tvg-logo="https://televisao.tv/images/stingray-classica.webp" group-title="Música em Inglês",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-name="That's 70s" tvg-logo="https://televisao.tv/images/thats-70s.webp" group-title="Música em Inglês",That's 70s
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="That's 80s" tvg-logo="https://televisao.tv/images/thats-80s.webp" group-title="Música em Inglês",That's 80s
+https://lightning-now80s-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="That's 80s" group-title="Música em Inglês",That's 80s
+https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="The Country Network" tvg-logo="https://televisao.tv/images/the-country-network.webp" group-title="Música em Inglês",The Country Network
+https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo '70s" tvg-logo="https://televisao.tv/images/vevo-70s.webp" group-title="Música em Inglês",Vevo '70s
+https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GB.m3u8
+#EXTINF:-1 tvg-name="Vevo '90s" tvg-logo="https://televisao.tv/images/vevo-90s.webp" group-title="Música em Inglês",Vevo '90s
+https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo POP" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a22e8d35-e942-4f35-bbb7-f563bb114b4b.png" group-title="Música em Inglês",Vevo POP
+https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5rxuagztow0k3/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBC19000017V
 #EXTINF:-1 tvg-id="RadioVTVVenezuela.us" tvg-name="Rádio VTV Venezuela" tvg-logo="https://i.imgur.com/bjSFUUQ.png" group-title="Música em Espanhol",Rádio VTV Venezuela
 https://guri.tepuyserver.net/8110/stream
 #EXTINF:-1 tvg-id="ESBA3300042Y6" tvg-name="Trace Latina" tvg-logo="https://i.imgur.com/IJRDWGo.png" group-title="Música em Espanhol",Trace Latina
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatina-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-name="Trace Latina" tvg-logo="https://i.imgur.com/IJRDWGo.png" group-title="Música em Espanhol" tvg-id="ESBA3300042Y6",Trace Latina
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Billboard Español TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/88e0bf85-8b11-4d7d-b67f-5ad11e972b06/Billboard-Espanol-TV_Logo_W.png" group-title="Música em Espanhol",Billboard Español TV
 https://amg00375-amg00375c13-hp-us-10845.playouts.now.amagi.tv/playlist/amg00375-fusemediafast-backstageespanol-hpus/playlist.m3u8
+#EXTINF:-1 tvg-name="Music TOP" tvg-logo="https://televisao.tv/images/music-top.webp" group-title="Música em Espanhol",Music TOP
+https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 #EXTINF:-1 tvg-id="DEBA2200007V6" tvg-name="Xite" tvg-logo="https://i.imgur.com/wvo2EYr.jpg" group-title="Música em Alemão",Xite
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/xiteaaaaa-xite-samsung-de/playlist.m3u8
+#EXTINF:-1 tvg-name="Deluxe Music" tvg-logo="https://televisao.tv/images/deluxe-music.webp" group-title="Música em Alemão",Deluxe Music
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-id="Mubeat.us" tvg-name="Mubeat" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=711
 #EXTINF:-1 tvg-id="Mubeat2.us" tvg-name="Mubeat 2" tvg-logo="https://i.imgur.com/Bl9rGPa.png" group-title="Música em Coreano",Mubeat 2
@@ -763,6 +797,8 @@ https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
 #EXTINF:-1 tvg-id="AstralTV.br" tvg-name="Astral TV" tvg-logo="https://i.imgur.com/V4pVaA9.png" group-title="Variedades em Português",Astral TV
 https://isaocorp.cloudecast.com/astraltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Astral TV" tvg-logo="https://i.imgur.com/V4pVaA9.png" group-title="Variedades em Português" tvg-id="AstralTV.br",Astral TV
+https://isaocorp.cloudecast.com/astraltv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-name="MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG.png" group-title="Variedades em Português",MasterChef Brasil
 https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP 1" tvg-logo="https://i.imgur.com/gsS7Kv5.png" group-title="Variedades em Português",RTP 1

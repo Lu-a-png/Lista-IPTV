@@ -61,7 +61,7 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3ada6fb1fe46
 https://d3vx6kwn4pkd9t.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fj2q06aizeppd-prod/run/rt_br/rt_br.m3u8
 #EXTINF:-1 tvg-id="TOPFilme.br" tvg-name="TOP Filme" tvg-logo="" group-title="Filmes",TOP Filme
 https://amg00609-amg00609c4-rlaxx-us-6404.playouts.now.amagi.tv/playlist/amg00609-palatinmediafast-topfilme-rlaxxus/playlist.m3u8?tag_id=105305&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0261&content_producer_name=Amagi_PalatinMedia_TopFilme&content_categories=IAB1-5%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
-#EXTINF:-1 tvg-id="UrbanMovies.br" tvg-name="Urban Movies" tvg-logo="" group-title="Filmes",Urban Movies
+#EXTINF:-1 tvg-id="UrbanMovies.br" tvg-name="Urban Movies" tvg-logo="https://www.sincroniza.net.br/img/canais/lifeline/urban-movies.png" group-title="Filmes",Urban Movies
 http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.br" tvg-name="Maxcine Kids" tvg-logo="" group-title="Infantil",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8

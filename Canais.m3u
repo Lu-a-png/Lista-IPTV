@@ -660,8 +660,6 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-6a74c036a311e7c50e8c1ba6.m3u8
 http://cast4.audiostream.com.br:8655/mp3
 #EXTINF:-1 group-title="Música e Rádio",Rádio Tupi RJ
 http://cdn.rj.assocrj.com.br/live//tupi-estudio-video06/playlist.m3u8
-#EXTINF:-1 group-title="Música e Rádio",Urban Retro
-http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
 #EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/featuredImage.jpg" group-title="MTV",MTV Biggest Pop (1080p)
 https://pluto-proxy.lu-a-png.workers.dev/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="MTV",MTV Classic BR (720p)
@@ -800,8 +798,6 @@ https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
 http://79.127.238.228:14455
 #EXTINF:-1 group-title="Séries e Novelas" tvg-id="malhacao-fast",Malhação Fast
 https://amg00716-globo-amg00716c4-tcl-br-9499.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Séries e Novelas",Urban Series
-http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/851wj7w.png" group-title="Séries e Novelas",A Escrava Isaura
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/A_Escrava_Isaura_BR/A_Escrava_Isaura.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tzYimlq.png" group-title="Séries e Novelas",Os Dez Mandamentos
@@ -954,8 +950,6 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://online-television.net/uploads/posts/2023-03/retro-cartoon-channel.webp" group-title="Infantil e Animação",Retro Cartoon
 https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-#EXTINF:-1 group-title="Infantil e Animação",Urban Kids
-http://200.194.238.229:8383/live/urbankids/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLogo2_PNGHD_1.png" group-title="Infantil e Animação",DM Kids TV
 https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/clouding.png" group-title="Infantil e Animação",Clouding TV
@@ -998,8 +992,6 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-61bb72a7bf8c520007a8fd27.m3u8
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g9AtH3s.png" group-title="Documentários" tvg-id="Curta!",CURTA!
 https://video01.logicahost.com.br/canalcurta/canalcurta/playlist.m3u8
-#EXTINF:-1 group-title="Documentários",Urban Docs
-http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KHgoMKR.png" group-title="Documentários",Royalworld
 https://cc-4e6doav3fdfaw.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="Educação, Cultura e Públicas",Bem Mais TV (1080p)
@@ -1218,6 +1210,18 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png" group-title="Canais RTP" tvg-id="RTP.Internacional.pt",RTP Mundo (576p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.sincroniza.net.br/img/canais/lifeline/urban-retro.png" group-title="Canais Urban",Urban Retro
+http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.sincroniza.net.br/img/canais/lifeline/urban-series.png" group-title="Canais Urban",Urban Series
+http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.weblacerda.net/wp-content/uploads/2022/11/urbankids.png" group-title="Canais Urban",Urban Kids
+http://200.194.238.229:8383/live/urbankids/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.sincroniza.net.br/img/canais/lifeline/urban-docs.png" group-title="Canais Urban",Urban Docs
+http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
+#EXTINF:-1 group-title="Canais Urban",Urban Drive
+http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.sincroniza.net.br/img/canais/lifeline/urban-travel.png" group-title="Canais Urban",Urban Travel
+http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/chHsCzB.png" group-title="Variedades e Entretenimento",L!ke (1080p)
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1LUbAVP.png" group-title="Variedades e Entretenimento",O Dia TV (450p)
@@ -1314,10 +1318,6 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
 https://pluto-proxy.lu-a-png.workers.dev/plu-6a74c028c1842722eafad356.m3u8
 #EXTINF:-1 group-title="Variedades e Entretenimento" tvg-id="receitas-fast",Receitas Fast
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_Fast.m3u8
-#EXTINF:-1 group-title="Variedades e Entretenimento",Urban Drive
-http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
-#EXTINF:-1 group-title="Variedades e Entretenimento",Urban Travel
-http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/WOOHOO.png" group-title="Variedades e Entretenimento" tvg-id="Woohoo.br",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_TV_QUEBRADA_100X100_COM_FUNDO_0fOHbbh.png" group-title="Variedades e Entretenimento",TV DA QUEBRADA

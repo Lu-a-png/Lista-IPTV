@@ -79,6 +79,8 @@ https://origin-fast.b-cdn.net/FILM_FAMILY/index.m3u8
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Max 90" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-max-90.png" group-title="Filmes",TV Max 90
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15538/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="GLN TV" tvg-logo="https://online-television.net/uploads/posts/2026-10/glntvoficial_fd46a090.webp" group-title="Filmes",GLN TV
+https://stmv2.srvsh.com.br/gerson8874/gerson8874/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.br" tvg-name="Maxcine Kids" tvg-logo="" group-title="Infantil",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmelierTVPaixao.br" tvg-name="Filmelier TV Paixão" tvg-logo="" group-title="Romance",Filmelier TV Paixão

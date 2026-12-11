@@ -755,6 +755,8 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8?hls_ctx=51401p08
 #EXTINF:-1 tvg-id="NickOnline.br" tvg-name="NickOnline" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/SbIbF2AYHTFNWOSeki9jmPo7ImmbrZUU.png" group-title="Infantil",NickOnline
 https://x1colegal.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="NickOnline.br" tvg-name="NickOnline" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/SbIbF2AYHTFNWOSeki9jmPo7ImmbrZUU.png" group-title="Infantil",NickOnline
+https://x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NossaTV.br" tvg-name="Nossa TV" tvg-logo="https://lh3.googleusercontent.com/WZpibH3_uimzhsSGCkzvBTncwAuCEwEbhej372aZ6ND8dwhJAwUo5U_bd6G4m4QUKJ8qJI7gVhBKxLiLOr7YVTbfpufylRTBvtcc" group-title="Infantil",Nossa TV
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="OtakuSignTV.br" tvg-name="Otaku Sign TV" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/f660da8b-6987-4678-83b3-2ad7b4e91525/otaku_sign_tv_150x150.jpg" group-title="Infantil",Otaku Sign TV
@@ -861,10 +863,14 @@ https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwCxrKTb3JcwSPHKl56ON0rzpntD9f80bXGRWi7Cc5H5M5OTEBE9ajD9jFP_r0XvdtH-4uTQUgraob502gRSI986NaOdcdSK4HHnE7m7CXoJeGrqG5QuPApLfukpBT1IGxdv0jdLEw_uOQsPrq286VubPHgqqx6cWvHYO4e_RZyoLkn5Tw8CgJLSzM4Jf7/s200/1000095889.png" group-title="Religiosos",Rede Vida
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwCxrKTb3JcwSPHKl56ON0rzpntD9f80bXGRWi7Cc5H5M5OTEBE9ajD9jFP_r0XvdtH-4uTQUgraob502gRSI986NaOdcdSK4HHnE7m7CXoJeGrqG5QuPApLfukpBT1IGxdv0jdLEw_uOQsPrq286VubPHgqqx6cWvHYO4e_RZyoLkn5Tw8CgJLSzM4Jf7/s200/1000095889.png" group-title="Religiosos",Rede Vida
+http://46.151.196.223:14244
 #EXTINF:-1 tvg-id="RedeVidaCaxias.br" tvg-name="Rede Vida Caxias" tvg-logo="" group-title="Religiosos",Rede Vida Caxias
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="RFTVRedeFamilia.br" tvg-name="RFTV Rede Família" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/RFTV_logo_2023.png" group-title="Religiosos",RFTV Rede Família
 https://tv03.zas.media:1936/rftv/rftv/playlist.m3u8
+#EXTINF:-1 tvg-id="RFTVRedeFamilia.br" tvg-name="RFTV Rede Família" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/RFTV_logo_2023.png" group-title="Religiosos",RFTV Rede Família
+http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rit-br.png" group-title="Religiosos",RIT TV
 https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rit-br.png" group-title="Religiosos",RIT TV
@@ -891,6 +897,8 @@ https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.
 https://stmv7.voxtvhd.com.br/tvconexaocelestial/tvconexaocelestial/playlist.m3u8
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/TV_Evangelizar_logo_2019.png" group-title="Religiosos",TV Evangelizar
 https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8
+#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/TV_Evangelizar_logo_2019.png" group-title="Religiosos",TV Evangelizar
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 tvg-id="TVFeliz.br" tvg-name="TV Feliz" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/05f5d59b-ce4c-4404-9090-e0180be24db6/tv_feliz_150x150.jpg" group-title="Religiosos",TV Feliz
 https://video01.logicahost.com.br/tvfeliz/tvfeliz/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGideoes.br" tvg-name="TV Gideões" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS8c_KAdtzhE1zNdSvea0L2ki444kh5Ocj4gm1XNFgvSlY0k4wsVkyiMVG-l38m7E8vREafVXSr8pNRRy8lw1vp8Ru9gc5o3WPOQ8FF_22jsUfCURDRflCOsAd4YUF_ztVPnq-w0D57HOj7-Z1abflHo8sYbrT58VAet85SIKd1sE_z3sGAS1lSmdxTPY/s200/TV%20GIDE%C3%95ES.webp" group-title="Religiosos",TV Gideões
@@ -915,6 +923,8 @@ https://stmv4.voxtvhd.com.br/tvpontodeencontro/tvpontodeencontro/playlist.m3u8
 https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSeculo21.br" tvg-name="TV Século 21" tvg-logo="" group-title="Religiosos",TV Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSeculo21.br" tvg-name="TV Século 21" tvg-logo="" group-title="Religiosos",TV Século 21
+http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-id="TVSuperGospel.br" tvg-name="TV Super Gospel" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_S8MZ7o9NZOmP4CXkM-eMCDkrrLsfLFCj1YYJS5uaPAUuYPQgE7SnO1e7pTF92Rul8cjmcGU0_m7DQrF8pPske3Qbgkdd0ot5Cq4RWMrhPb6pGqNMjUaKAo2AXYHOL3648Tm9mEFFphXuirNi_3Zjr5qIGK2N1mBsRXx32PxI8guidH_-nuLJcIiht7A/w200-h100/TV%20SUPER%20GOSPEL.jpg" group-title="Religiosos",TV Super Gospel
 https://stmv6.voxtvhd.com.br/22240/22240/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTemploDeSalomao.br" tvg-name="TV Templo de Salomão" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/f915ee34-1b3a-4925-858d-a531deb39780/tv_templo_de_salomao_150x150.jpeg" group-title="Religiosos",TV Templo de Salomão

@@ -323,6 +323,8 @@ https://5c483b9d1019c.streamlock.net/8202/8202/playlist.m3u8
 https://stmv3.voxtvhd.com.br/tvgaucha/tvgaucha/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/2ff573c3-c5ee-4ebb-a752-a0af0623dc8e/tv_gazeta_150x150.jpg" group-title="TV Aberta",TV Gazeta
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/2ff573c3-c5ee-4ebb-a752-a0af0623dc8e/tv_gazeta_150x150.jpg" group-title="TV Aberta",TV Gazeta
+http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="TVGazetaNorteDeMinas.br" tvg-name="TV Gazeta Norte de Minas" tvg-logo="" group-title="TV Aberta",TV Gazeta Norte de Minas
 https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGazin.br" tvg-name="TV Gazin" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1767822694.png" group-title="TV Aberta",TV Gazin

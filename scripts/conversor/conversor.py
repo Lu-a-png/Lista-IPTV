@@ -2,7 +2,7 @@
 """Conversor de listas IPTV/VOD (Lu-a-png) — várias fontes, vários formatos.
 
 Entradas (--fonte, repetível; a ordem manda no dedupe por URL):
-    saimo:<pasta>           JSON do buscador do Saimo (vod/canais/radios)
+    catalogo:<pasta>           JSON do buscador do catálogo (vod/canais/radios)
     m3u:<arquivo.m3u>       lista M3U/M3U8 qualquer (ex.: Brazuka)
     xtream                  painel Xtream Codes via player_api.php
                             (XTREAM_HOST/XTREAM_USER/XTREAM_PASS no ambiente)
@@ -20,11 +20,11 @@ adultos sempre fora das listas principais, dedupe por URL (nome
 repetido pode). URLs de stream 100% intactas. Não testa streams.
 
 Exemplos:
-    python3 conversor.py --fonte saimo:~/workspace/iptv/fontes/saimo \
+    python3 conversor.py --fonte catalogo:~/workspace/iptv/fontes/catalogo \
         --formato generos,canais --saida ~/workspace/iptv/conversor/saida
     python3 conversor.py --fonte m3u:~/workspace/iptv/fontes/brazuka_filmes_series_raw.m3u \
         --formato unico --saida /tmp/brazuka
-    python3 conversor.py --fonte m3u:brazuka.m3u --fonte saimo:pasta_saimo \
+    python3 conversor.py --fonte m3u:brazuka.m3u --fonte catalogo:pasta_catalogo \
         --formato unico,generos --saida /tmp/mescla
     XTREAM_HOST=http://painel:8080 XTREAM_USER=u XTREAM_PASS=p \
         python3 conversor.py --fonte xtream --formato generos --saida /tmp/xtream
@@ -38,7 +38,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from entradas import Xtream, ler_m3u, ler_saimo, ler_xtream_get          # noqa: E402
+from entradas import Xtream, ler_m3u, ler_catalogo, ler_xtream_get          # noqa: E402
 from nucleo import MapaImagens, dedupe, enriquecer      # noqa: E402
 import saidas                                           # noqa: E402
 
@@ -47,8 +47,8 @@ FONTES = PASTA.parent / 'fontes'
 
 
 def ler_fonte(spec, args):
-    if spec.startswith('saimo:'):
-        return ler_saimo(spec[len('saimo:'):])
+    if spec.startswith('catalogo:'):
+        return ler_catalogo(spec[len('catalogo:'):])
     if spec.startswith('m3u:'):
         return ler_m3u(spec[len('m3u:'):])
     if spec.startswith('xtream-fixture:'):
@@ -69,15 +69,15 @@ def ler_fonte(spec, args):
                           episodios=not args.xtream_sem_episodios,
                           live_ext=args.xtream_live_ext)
     raise SystemExit(f'ERRO: fonte desconhecida: {spec!r} '
-                     '(use saimo:, m3u:, xtream ou xtream-fixture:)')
+                     '(use catalogo:, m3u:, xtream ou xtream-fixture:)')
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Conversor de listas: Saimo/M3U/Xtream -> '
+        description='Conversor de listas: Catálogo/M3U/Xtream -> '
                     'M3U único, por gênero, JSON, canais/rádios.')
     parser.add_argument('--fonte', action='append', required=True,
-                        help='saimo:<pasta> | m3u:<arquivo> | xtream | xtream-get | '
+                        help='catalogo:<pasta> | m3u:<arquivo> | xtream | xtream-get | '
                              'xtream-fixture:<pasta> (repetível)')
     parser.add_argument('--formato', default='unico',
                         help='unico,generos,json,canais (padrão: unico)')
@@ -98,7 +98,7 @@ def main():
                         default='global',
                         help='global: URL única na saída (mescla); '
                              'tipo: URL única por tipo (padrão do '
-                             'conversor_saimo.py)')
+                             'conversor_catalogo.py)')
     parser.add_argument('--sem-imdb', action='store_true',
                         help='não casar no IMDb (só mapa/cache/tconst)')
     parser.add_argument('--sem-cache', action='store_true')
@@ -131,10 +131,10 @@ def main():
 
     cache = {}
     if not args.sem_cache:
-        # semeia com o cache do conversor do Saimo, se existir
-        cache_saimo = FONTES / 'saimo' / 'generos_cache.json'
-        if cache_saimo.exists():
-            cache.update(json.loads(cache_saimo.read_text(encoding='utf-8')))
+        # semeia com o cache do conversor do catálogo, se existir
+        cache_catalogo = FONTES / 'catalogo' / 'generos_cache.json'
+        if cache_catalogo.exists():
+            cache.update(json.loads(cache_catalogo.read_text(encoding='utf-8')))
         if args.cache.exists():
             cache.update(json.loads(args.cache.read_text(encoding='utf-8')))
         if cache:

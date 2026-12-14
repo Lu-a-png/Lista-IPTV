@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Núcleo compartilhado do conversor de listas (Lu-a-png).
 
-Modelo de item único para todas as fontes (Saimo, M3U qualquer, Xtream),
+Modelo de item único para todas as fontes (catálogo JSON, M3U qualquer, Xtream),
 enriquecimento compartilhado (gênero mais específico via IMDb, imagem só
 conhecida/verificada, adultos separados, dedupe por URL) e utilidades de
 texto. Só biblioteca padrão. Não baixa nada além do que as entradas pedem,
@@ -76,7 +76,7 @@ def slug(s):
 
 def clean_list_title(name, explicit_year=None):
     """Candidatos de título normalizado + ano (mesmo método da mescla
-    Saimo+Brazuka e do conversor_saimo.py)."""
+    catálogo+M3U e do conversor_catalogo.py)."""
     year = explicit_year
     m = YEAR_PAT.search(name)
     if year is None and m:
@@ -116,7 +116,7 @@ class Item:
         self.episodio = episodio
         self.versao = versao        # 'dub'|'leg'|None
         self.url = url              # 100% intacta
-        self.origem = origem        # 'saimo'|'m3u:<arquivo>'|'xtream'
+        self.origem = origem        # 'catalogo'|'m3u:<arquivo>'|'xtream'
         self.logo = logo
         self.grupo = grupo          # categoria original (canais/rádios)
         self.extras = extras        # linhas #EXTVLCOPT/#KODIPROP
@@ -400,7 +400,7 @@ def dedupe(itens, escopo='global'):
     vence — a ordem das fontes na linha de comando manda).
     escopo='global': URL única na saída inteira (mescla de fontes).
     escopo='tipo': URL única dentro de cada tipo (como o
-    conversor_saimo.py, que deduplica por arquivo — a mesma URL pode
+    conversor_catalogo.py, que deduplica por arquivo — a mesma URL pode
     existir como série e como anime)."""
     vistos = set()
     saida = []

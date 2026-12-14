@@ -2,15 +2,15 @@
 
 Ferramenta única (só biblioteca padrão do Python) que converte várias
 fontes para o nosso formato padronizado, e testa/veta sites e listas
-externas. O conversor antigo do Saimo
-(`~/workspace/iptv/fontes/saimo/conversor_saimo.py`) continua funcionando
+externas. O conversor antigo do catálogo
+(`~/workspace/iptv/fontes/catalogo/conversor_catalogo.py`) continua funcionando
 como antes; este é o ampliado.
 
 ## Entradas suportadas (`--fonte`, repetível)
 
 | Fonte | Sintaxe | Observação |
 |---|---|---|
-| Catálogo Saimo | `saimo:<pasta>` | JSON do buscador `saimo_fonte.py` (vod/canais/radios) |
+| Catálogo JSON | `catalogo:<pasta>` | JSON do buscador `buscador_catalogo.py` (vod/canais/radios) |
 | Lista M3U qualquer | `m3u:<arquivo.m3u>` | classifica filme/episódio/canal/rádio por URL (`/movie/`, `/series/`, `/live/`), `SxxExx`, `tvg-type` e `group-title` |
 | Painel Xtream (API) | `xtream` | `player_api.php`; credenciais em `XTREAM_HOST`/`XTREAM_USER`/`XTREAM_PASS` no ambiente |
 | Painel Xtream (link get.php) | `xtream-get` | link `get.php?...&type=m3u_plus` em `XTREAM_GET_URL` no ambiente; baixa a playlist completa. Com `--xtream-via-api`, deriva a base do painel e usa `player_api.php` |
@@ -41,10 +41,10 @@ stream — uso local, nunca publicar.
   **Sem Gênero**, nunca inventado.
 - `tvg-logo` só de imagem conhecida/verificada (mapa
   `../fontes/imagens_titulos_com_imagem.json`, capas dos destaques do
-  Saimo, ou logo que já veio na fonte). Sem imagem, atributo omitido.
+  catálogo, ou logo que já veio na fonte). Sem imagem, atributo omitido.
 - Adultos sempre fora das listas principais (arquivos +18).
 - Dedupe por URL: `--dedupe global` (padrão, mescla de fontes) ou
-  `--dedupe tipo` (URL única por tipo, como o conversor do Saimo).
+  `--dedupe tipo` (URL única por tipo, como o conversor do catálogo).
   Nome repetido pode; URL repetida não.
 - URLs de stream 100% intactas. Nada é aplicado/publicado sozinho.
 
@@ -53,9 +53,9 @@ stream — uso local, nunca publicar.
 ```bash
 cd ~/workspace/iptv/conversor
 
-# Saimo -> estrutura on-demand + canais/rádios (reproduz a saída atual)
-python3 conversor.py --fonte saimo:~/workspace/iptv/fontes/saimo \
-  --dedupe tipo --formato generos,canais --saida saida_saimo
+# Catálogo -> estrutura on-demand + canais/rádios (reproduz a saída atual)
+python3 conversor.py --fonte catalogo:~/workspace/iptv/fontes/catalogo \
+  --dedupe tipo --formato generos,canais --saida saida_catalogo
 
 # Lista M3U qualquer (ex.: Brazuka) -> M3U único com gênero e imagem
 python3 conversor.py \
@@ -65,7 +65,7 @@ python3 conversor.py \
 # Mescla de fontes (a ordem manda no dedupe: primeira fonte vence)
 python3 conversor.py \
   --fonte m3u:~/workspace/iptv/fontes/brazuka_filmes_series_raw.m3u \
-  --fonte saimo:~/workspace/iptv/fontes/saimo \
+  --fonte catalogo:~/workspace/iptv/fontes/catalogo \
   --formato unico,generos,json --saida saida_mescla
 
 # Painel Xtream pela API (credenciais só no ambiente)

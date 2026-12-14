@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Entradas do conversor: catálogo Saimo (JSON), lista M3U qualquer e
+"""Entradas do conversor: catálogo JSON (JSON), lista M3U qualquer e
 painel Xtream Codes (player_api.php).
 
 Credenciais Xtream vêm de variáveis de ambiente (XTREAM_HOST,
@@ -18,7 +18,7 @@ from pathlib import Path
 
 from nucleo import EP_PAT, Item, YEAR_PAT, normalize
 
-# ---------------------------------------------------------------- Saimo
+# ---------------------------------------------------------------- Catálogo
 
 def _nome_base(titulo, ano):
     nome = titulo
@@ -32,8 +32,8 @@ def _tag_versao(versao):
     return f' [{v.upper()}]' if v in ('dub', 'leg') else ''
 
 
-def ler_saimo(pasta):
-    """JSON do buscador saimo_fonte.py (vod/canais/radios)."""
+def ler_catalogo(pasta):
+    """JSON do buscador buscador_catalogo.py (vod/canais/radios)."""
     pasta = Path(pasta).expanduser()
     itens = []
     vod_path = pasta / 'vod.json'
@@ -55,7 +55,7 @@ def ler_saimo(pasta):
                     itens.append(Item(
                         nome=base + _tag_versao(fonte.get('versao')),
                         titulo=titulo['titulo'], ano=titulo.get('ano'),
-                        tipo=tipo, url=fonte['url'], origem='saimo',
+                        tipo=tipo, url=fonte['url'], origem='catalogo',
                         versao=fonte.get('versao'), logo=logo))
             else:
                 for ep in titulo.get('episodios', []):
@@ -67,7 +67,7 @@ def ler_saimo(pasta):
                         itens.append(Item(
                             nome=nome, titulo=titulo['titulo'],
                             ano=titulo.get('ano'), tipo=tipo, url=url,
-                            origem='saimo', temporada=temp, episodio=num,
+                            origem='catalogo', temporada=temp, episodio=num,
                             versao=ep.get('versao'), logo=logo))
     canais_path = pasta / 'canais.json'
     if canais_path.exists():
@@ -92,7 +92,7 @@ def ler_saimo(pasta):
                     nome = f"{nome} [{fonte['nome']}]"
                 itens.append(Item(
                     nome=nome, titulo=canal['nome'], ano=None, tipo='canal',
-                    url=fonte['url'], origem='saimo', logo=canal.get('logo'),
+                    url=fonte['url'], origem='catalogo', logo=canal.get('logo'),
                     grupo=canal.get('categoria') or 'Sem Categoria',
                     extras=tuple(extras)))
     radios_path = pasta / 'radios.json'
@@ -101,7 +101,7 @@ def ler_saimo(pasta):
         for radio in dados.get('radios', []):
             itens.append(Item(
                 nome=radio['nome'], titulo=radio['nome'], ano=None,
-                tipo='radio', url=radio['url'], origem='saimo',
+                tipo='radio', url=radio['url'], origem='catalogo',
                 logo=radio.get('logo'), grupo='Rádios'))
     return itens
 

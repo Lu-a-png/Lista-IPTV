@@ -986,7 +986,7 @@ https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 https://pluto-proxy.lu-a-png.workers.dev/plu-66c7982f6838ee00085f0d24.m3u8
 #EXTINF:-1 tvg-id="63eba189c111bc0008ff59c5" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/featuredImage.jpg" group-title="Canais 24hs",Moranguinho
 https://pluto-proxy.lu-a-png.workers.dev/plu-63eba189c111bc0008ff59c5.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/featuredImage.jpg" group-title="Canais 24hs" tvg-id="69fca7dd2387729708faa32c",Mr Bean
+#EXTINF:-1 tvg-id="69fca7dd2387729708faa32c" tvg-logo="https://i.imgur.com/eu93gIQ.png" group-title="Canais 24hs",Mr Bean Animação
 https://pluto-proxy.lu-a-png.workers.dev/plu-69fca7dd2387729708faa32c.m3u8
 #EXTINF:-1 tvg-id="5f6df5a173d7340007c559f7" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/featuredImage.jpg" group-title="Canais 24hs",Naruto
 https://pluto-proxy.lu-a-png.workers.dev/plu-5f6df5a173d7340007c559f7.m3u8
@@ -1104,7 +1104,7 @@ https://cdn-tiva-video03-logicahost-com-br.soultv.com.br/dmkidstv/dmkidstv/playl
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/chunklist_w459304988.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rbc6oFF.png" group-title="Infantil e Animação",D.P.A
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/DPA_Fast_BR/DPA_Fast.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eu93gIQ.png" group-title="Infantil e Animação",Mr Bean Animated
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eu93gIQ.png" group-title="Canais 24hs",Mr Bean Animação
 https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Banijay/Mr_Bean_BR/Mr_Bean.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cEE3Bv1.png" group-title="Infantil e Animação" tvg-id="São.Paulo/SP..cartoonito.br",Cartoonito
 https://stream.mgfiles.lat/stream/86fd7bc87538bd3b6e6cb53f77138573/error.m3u8
@@ -1120,7 +1120,7 @@ https://video11.logicahost.com.br/latv/latv/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" group-title="Comédia" tvg-id="comedy-central-pluto-tv-ptv1",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://images.pluto.tv/channels/67802a22a5d8215f99dcee30/featuredImage.jpg" group-title="Comédia",Pegadinhas Just for Laughs (720p)
+#EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2f/Just_For_Laughs_Gags_logo_%282005-2007%29.png/revision/latest?cb=20241231022131" group-title="Comédia",Just for Laughs Gags
 https://pluto-proxy.lu-a-png.workers.dev/plu-67802a22a5d8215f99dcee30.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69440d0611f6c6384ab78306/featuredImage.jpg" group-title="Comédia" tvg-id="69440d0611f6c6384ab78306",PortaTV
 https://pluto-proxy.lu-a-png.workers.dev/plu-69440d0611f6c6384ab78306.m3u8

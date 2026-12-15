@@ -1,1105 +1,1110 @@
 {
- "data": "2026-12-10",
- "total": 220,
+ "data": "2026-12-15",
+ "total": 221,
  "canais": [
   {
    "slug": "adesso-tv",
-   "nome": "Adesso TV",
+   "nome": "Adesso TV Ao Vivo Online",
    "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
   },
   {
    "slug": "adrenalina-pura-tv",
-   "nome": "Adrenalina Pura TV",
+   "nome": "Adrenalina Pura TV Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "adult-swim",
-   "nome": "Adult Swim Brasil",
+   "nome": "Adult Swim Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "agitomax-tv",
-   "nome": "AGITOMAX TV",
+   "nome": "AGITOMAX TV Ao Vivo Online",
    "stream_url": "https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8"
   },
   {
-   "slug": "alpha-channel-tv",
-   "nome": "Alpha Channel TV",
-   "stream_url": null
-  },
-  {
    "slug": "amazon-sat",
-   "nome": "Amazon Sat",
+   "nome": "Amazon Sat Ao Vivo Online",
    "stream_url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
   },
   {
    "slug": "anime-tv-channel",
-   "nome": "Anime TV Channel",
+   "nome": "Anime TV Channel Ao Vivo Online",
    "stream_url": "https://stmv2.painelvideocast.com.br/animetv/animetv/playlist.m3u8"
   },
   {
    "slug": "awtv",
-   "nome": "AWTV",
+   "nome": "AWTV Ao Vivo Online",
    "stream_url": "https://awtv.nuvemplay.live/hls/stream.m3u8"
   },
   {
    "slug": "band-mg",
-   "nome": "Band MG",
-   "stream_url": null
-  },
-  {
-   "slug": "band-tv",
-   "nome": "Band TV",
+   "nome": "Band MG Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "band-vale",
-   "nome": "TV Band Vale",
+   "nome": "TV Band Vale Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "bdc-tv",
-   "nome": "BDC TV",
+   "nome": "BDC TV Ao Vivo Online",
    "stream_url": "https://video01.brascast.com/bdctv/bdctv/playlist.m3u8"
   },
   {
    "slug": "betelhost-sertanejo",
-   "nome": "Betelhost Sertanejo",
+   "nome": "Betelhost Sertanejo Ao Vivo Online",
    "stream_url": "https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8"
   },
   {
    "slug": "blink-102-fm",
-   "nome": "Blink 102 FM",
+   "nome": "Blink 102 FM Ao Vivo Online",
    "stream_url": "https://5ad482a77183d.streamlock.net/blinkblink.com.br/blinkblink.com.br/playlist.m3u8"
   },
   {
    "slug": "blits-tv",
-   "nome": "BLITS TV",
+   "nome": "BLITS TV Ao Vivo Online",
    "stream_url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8"
   },
   {
    "slug": "bluey-portugues-brasil",
-   "nome": "Bluey em Português",
-   "stream_url": null
-  },
-  {
-   "slug": "boca-tv",
-   "nome": "BocaTV",
+   "nome": "Bluey em Português Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "br8-tv",
-   "nome": "BR8 TV",
+   "nome": "BR8 TV Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "bs-tv",
-   "nome": "BS TV",
+   "nome": "BS TV Ao Vivo Online",
    "stream_url": "https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8"
   },
   {
    "slug": "bs-tv-online",
-   "nome": "BS-TV Online",
+   "nome": "BS-TV Online Ao Vivo Online",
    "stream_url": "https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8"
   },
   {
    "slug": "c5n",
-   "nome": "C5N",
+   "nome": "C5N Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "canal-29",
-   "nome": "Canal 29",
+   "nome": "Canal 29 Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/channel80s/channel80s/playlist.m3u8"
   },
   {
    "slug": "canal-educacao",
-   "nome": "Canal Educação",
+   "nome": "Canal Educação Ao Vivo Online",
    "stream_url": "https://canaleducacao-stream.ebc.com.br/index.m3u8"
   },
   {
    "slug": "canal-futura",
-   "nome": "Canal Futura",
+   "nome": "Canal Futura Ao Vivo Online",
    "stream_url": "https://tv.unisc.br/hls/test.m3u8"
   },
   {
    "slug": "canal-goat",
-   "nome": "Canal GOAT",
+   "nome": "Canal GOAT Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "cariri-tv",
-   "nome": "Cariri TV",
+   "nome": "Cariri TV Ao Vivo Online",
    "stream_url": "https://video05.logicahost.com.br/cariritv/cariritv/playlist.m3u8"
   },
   {
    "slug": "cartoon-network-brasil",
-   "nome": "Cartoon Network Brasil",
+   "nome": "Cartoon Network Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "catolica-radio",
-   "nome": "Católica Rádio",
+   "nome": "Católica Rádio Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "cazetv",
-   "nome": "CazéTV",
+   "nome": "CazéTV Ao Vivo Online",
    "stream_url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8"
   },
   {
    "slug": "cbtv",
-   "nome": "CBTV",
+   "nome": "CBTV Ao Vivo Online",
    "stream_url": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8"
   },
   {
    "slug": "classique-tv",
-   "nome": "Classique TV",
+   "nome": "Classique TV Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
   },
   {
    "slug": "clouding-tv",
-   "nome": "Clouding TV",
+   "nome": "Clouding TV Ao Vivo Online",
    "stream_url": "https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8"
   },
   {
    "slug": "cnbc-times-brasil",
-   "nome": "CNBC Times Brasil",
+   "nome": "CNBC Times Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "cnn-brasil",
-   "nome": "CNN Brasil",
+   "nome": "CNN Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "cnn-brasil-money",
-   "nome": "CNN Brasil Money",
+   "nome": "CNN Brasil Money Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "cnt-belo-horizonte",
-   "nome": "CNT Belo Horizonte",
+   "nome": "CNT Belo Horizonte Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "discovery-brasil",
-   "nome": "Discovery Brasil",
+   "nome": "Discovery Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "discovery-kids",
-   "nome": "Discovery Kids",
+   "nome": "Discovery Kids Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "educativa-ms",
-   "nome": "Educativa MS",
+   "nome": "Educativa MS Ao Vivo Online",
    "stream_url": "https://stream01.digilab.com.br/fertel/live/playlist.m3u8"
   },
   {
    "slug": "erenews",
-   "nome": "EreNews",
+   "nome": "EreNews Ao Vivo Online",
    "stream_url": "https://video10.logicahost.com.br/erenews/erenews/playlist.m3u8"
   },
   {
    "slug": "espn-brasil-no-youtube",
-   "nome": "ESPN Brasil no Youtube",
+   "nome": "ESPN Brasil no Youtube Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "esporte-na-band",
-   "nome": "Esporte na Band",
+   "nome": "Esporte na Band Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "euronews-portugues",
-   "nome": "Euronews Português",
+   "nome": "Euronews Português Ao Vivo Online",
    "stream_url": "https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8"
   },
   {
    "slug": "filmelier-tv",
-   "nome": "Filmelier TV",
+   "nome": "Filmelier TV Ao Vivo Online",
    "stream_url": "https://amg00740-sofa-amg00740c8-tcl-us-7180.playouts.now.amagi.tv/playlist.m3u8"
   },
   {
    "slug": "folha-politica",
-   "nome": "Folha Política",
+   "nome": "Folha Política Ao Vivo Online",
    "stream_url": null
   },
   {
-   "slug": "fonte-tv",
-   "nome": "Fonte TV",
-   "stream_url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8"
+   "slug": "gaucha",
+   "nome": "Gaúcha Ao Vivo Online",
+   "stream_url": null
   },
   {
    "slug": "ge-tv",
-   "nome": "Ge TV",
+   "nome": "Ge TV Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "geekdot",
-   "nome": "Geekdot",
+   "nome": "Geekdot Ao Vivo Online",
    "stream_url": "https://stream.ichibansys.com:3764/hybrid/play.m3u8"
   },
   {
    "slug": "giro-tv-news",
-   "nome": "Giro TV News",
+   "nome": "Giro TV News Ao Vivo Online",
    "stream_url": "https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8"
   },
   {
    "slug": "gospel-cartoon",
-   "nome": "Gospel Cartoon",
+   "nome": "Gospel Cartoon Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8"
   },
   {
    "slug": "istv",
-   "nome": "ISTV",
+   "nome": "ISTV Ao Vivo Online",
    "stream_url": "https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8"
   },
   {
    "slug": "jovem-pan-news",
-   "nome": "Jovem Pan TV",
+   "nome": "Jovem Pan TV Ao Vivo Online",
    "stream_url": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8"
   },
   {
    "slug": "jovem-pan-news-av-paulista",
-   "nome": "Jovem Pan News Av. Paulista",
+   "nome": "Jovem Pan News Av. Paulista Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "kpop-tv-play-ao-vivo",
-   "nome": "Kpop TV Play",
+   "nome": "Kpop TV Play Ao Vivo Online",
    "stream_url": "https://d1243acc59954ef9bdd02bd9d13025cb.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-br_NewKPop/playlist.m3u8"
   },
   {
+   "slug": "ktv-brasil",
+   "nome": "KTV Brasil Ao Vivo Online",
+   "stream_url": "https://stmv1.samcast.com.br/paulohenrique5216/paulohenrique5216/playlist.m3u8"
+  },
+  {
    "slug": "kuriakos-cine",
-   "nome": "Kuriakos Cine",
+   "nome": "Kuriakos Cine Ao Vivo Online",
    "stream_url": "https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8"
   },
   {
    "slug": "ladybug-miraculous",
-   "nome": "Ladybug &#8211; Miraculous",
+   "nome": "Ladybug &#8211; Miraculous Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "lareira",
-   "nome": "Lareira",
+   "nome": "Lareira Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "lucas-tv",
-   "nome": "Lucas TV",
+   "nome": "Lucas TV Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8"
   },
   {
    "slug": "luluzinha-wildbrain",
-   "nome": "Luluzinha",
+   "nome": "Luluzinha Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "mais-um",
-   "nome": "+ Mais Um",
+   "nome": "+ Mais Um Ao Vivo Online",
    "stream_url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
   },
   {
    "slug": "master-tv",
-   "nome": "Master TV",
+   "nome": "Master TV Ao Vivo Online",
    "stream_url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8"
   },
   {
    "slug": "metropoles-tv",
-   "nome": "Metrópoles TV",
+   "nome": "Metrópoles TV Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "ministerio-infantil-tv",
-   "nome": "Ministério Infantil TV",
+   "nome": "Ministério Infantil TV Ao Vivo Online",
    "stream_url": "https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8"
   },
   {
    "slug": "mytime-movie-network-brasil",
-   "nome": "MyTime Movie Network Brasil",
+   "nome": "MyTime Movie Network Brasil Ao Vivo Online",
    "stream_url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
   },
   {
    "slug": "n-sports",
-   "nome": "N Sports",
+   "nome": "N Sports Ao Vivo Online",
    "stream_url": "https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt_720p.m3u8"
   },
   {
    "slug": "nc-news",
-   "nome": "NC News",
+   "nome": "NC News Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "nickelodeon-brasil",
-   "nome": "Nickelodeon em Português",
+   "nome": "Nickelodeon em Português Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "nossa-tv",
-   "nome": "Nossa TV (Mossoró RN)",
+   "nome": "Nossa TV (Mossoró RN) Ao Vivo Online",
    "stream_url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
   },
   {
    "slug": "nova-era-webtv",
-   "nome": "Nova Era WEBTV",
+   "nome": "Nova Era WEBTV Ao Vivo Online",
    "stream_url": "https://stmv1.conectastreaming.com/novaera/novaera/playlist.m3u8"
   },
   {
    "slug": "novo-pica-pau",
-   "nome": "Novo Pica Pau",
+   "nome": "Novo Pica Pau Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "ortv-filmes-e-variedades",
-   "nome": "ORTV Filmes e Variedades",
+   "nome": "ORTV Filmes e Variedades Ao Vivo Online",
    "stream_url": "https://tv.ortv.com.br/hls/stream.m3u8"
   },
   {
    "slug": "otaku-sign-tv",
-   "nome": "Otaku Sign TV",
+   "nome": "Otaku Sign TV Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/anime/anime/playlist.m3u8"
   },
   {
    "slug": "peppa-pig-em-portugues",
-   "nome": "Peppa Pig em Português",
+   "nome": "Peppa Pig em Português Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "pica-pau-portugues",
-   "nome": "Pica Pau",
+   "nome": "Pica Pau Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "playtv",
-   "nome": "PlayTV",
+   "nome": "PlayTV Ao Vivo Online",
    "stream_url": "https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8"
   },
   {
    "slug": "q-fm",
-   "nome": "Q FM",
+   "nome": "Q FM Ao Vivo Online",
    "stream_url": "https://qfm.sistemasgerais.com.br//hlsq/index.m3u8"
   },
   {
    "slug": "radio-alpha-fm",
-   "nome": "Rádio Alpha FM",
+   "nome": "Rádio Alpha FM Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-antena-1",
-   "nome": "Rádio Antena 1",
+   "nome": "Rádio Antena 1 Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-bandeirantes",
-   "nome": "Rádio Bandeirantes",
+   "nome": "Rádio Bandeirantes Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-bandnews-fm",
-   "nome": "Rádio BandNews FM",
+   "nome": "Rádio BandNews FM Ao Vivo Online",
    "stream_url": "https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8"
   },
   {
    "slug": "radio-clube-1005-fm",
-   "nome": "Rádio Clube 100,5 FM",
+   "nome": "Rádio Clube 100,5 FM Ao Vivo Online",
    "stream_url": "https://live.cdn.upx.com/5e5c_5/myStream.sdp/playlist.m3u8"
   },
   {
    "slug": "radio-clube-1055-fm",
-   "nome": "Rádio Clube 105,5 FM",
+   "nome": "Rádio Clube 105,5 FM Ao Vivo Online",
    "stream_url": "https://clubefm1.brasilstream.com.br/hls/clubefm1/index.m3u8"
   },
   {
    "slug": "radio-globo",
-   "nome": "Rádio Globo",
+   "nome": "Rádio Globo Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-interativa-94-9-fm",
-   "nome": "Rádio Interativa 94.9 FM",
+   "nome": "Rádio Interativa 94.9 FM Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-itatiaia",
-   "nome": "Rádio Itatiaia",
+   "nome": "Rádio Itatiaia Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-mix",
-   "nome": "Radio Mix",
+   "nome": "Radio Mix Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-nativa-fm",
-   "nome": "Rádio Nativa FM",
+   "nome": "Rádio Nativa FM Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-natureza-fm",
-   "nome": "Natureza FM",
+   "nome": "Natureza FM Ao Vivo Online",
    "stream_url": "https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8"
   },
   {
    "slug": "radio-redentor-df",
-   "nome": "Rádio Redentor DF",
+   "nome": "Rádio Redentor DF Ao Vivo Online",
    "stream_url": "https://virtues.live:1936/redentor2/redentor2/playlist.m3u8"
   },
   {
    "slug": "radio-saudade-fm",
-   "nome": "Rádio Saudade",
+   "nome": "Rádio Saudade Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-terra-fm",
-   "nome": "Rádio Terra FM",
+   "nome": "Rádio Terra FM Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "radio-tropical-fm",
-   "nome": "Rádio Tropical",
-   "stream_url": null
-  },
-  {
-   "slug": "rbi-tv",
-   "nome": "RBI TV",
+   "nome": "Rádio Tropical Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rbtv",
-   "nome": "RBTV",
+   "nome": "RBTV Ao Vivo Online",
    "stream_url": "https://redebrasileira.nuvemplay.live/hls/stream.m3u8"
   },
   {
+   "slug": "record-bahia",
+   "nome": "Record Bahia Ao Vivo Online",
+   "stream_url": null
+  },
+  {
    "slug": "record-news",
-   "nome": "Record News",
+   "nome": "Record News Ao Vivo Online",
    "stream_url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
   },
   {
    "slug": "record-news-es",
-   "nome": "Record News ES",
+   "nome": "Record News ES Ao Vivo Online",
    "stream_url": "https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8"
   },
   {
    "slug": "rede-blitz-tv",
-   "nome": "Rede Blitz TV",
+   "nome": "Rede Blitz TV Ao Vivo Online",
    "stream_url": "https://video01.logicahost.com.br/redeblitz/redeblitz/playlist.m3u8"
   },
   {
    "slug": "rede-brasil-de-televisao",
-   "nome": "Rede Brasil de Televisão",
+   "nome": "Rede Brasil de Televisão Ao Vivo Online",
    "stream_url": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8"
   },
   {
    "slug": "rede-cidade-livre",
-   "nome": "Rede Cidade Livre",
+   "nome": "Rede Cidade Livre Ao Vivo Online",
    "stream_url": "https://tvcidadelivre.com.br/aovivo/livestream.m3u8"
   },
   {
    "slug": "rede-de-radio-e-tv-web-jesus-cristo-para-as-nacoes",
-   "nome": "Rede de Rádio e TV Web Jesus Cristo",
+   "nome": "Rede de Rádio e TV Web Jesus Cristo Ao Vivo Online",
    "stream_url": "https://stmv4.liveplushd.com.br/robertomaciel/robertomaciel/playlist.m3u8"
   },
   {
    "slug": "rede-gazeta-brasil",
-   "nome": "Rede Gazeta Brasil",
+   "nome": "Rede Gazeta Brasil Ao Vivo Online",
    "stream_url": "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8"
   },
   {
    "slug": "rede-minas",
-   "nome": "Rede Minas",
+   "nome": "Rede Minas Ao Vivo Online",
    "stream_url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
   },
   {
    "slug": "rede-mult-tv",
-   "nome": "Rede Mult TV",
+   "nome": "Rede Mult TV Ao Vivo Online",
    "stream_url": "https://stmv7.samcast.com.br/redemulttv/redemulttv/playlist.m3u8"
   },
   {
    "slug": "rede-mundo-tv-sp",
-   "nome": "Rede Mundo TV &#8211; SP",
+   "nome": "Rede Mundo TV &#8211; SP Ao Vivo Online",
    "stream_url": "https://video03.logicahost.com.br/redemundotvsat/redemundotvsat/playlist.m3u8"
   },
   {
    "slug": "rede-ngt",
-   "nome": "Rede NGT",
+   "nome": "Rede NGT Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rede-utv-brasil",
-   "nome": "Rede UTV Brasil",
+   "nome": "Rede UTV Brasil Ao Vivo Online",
    "stream_url": "https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8"
   },
   {
    "slug": "rede-vida-de-educacao",
-   "nome": "Rede Vida de Educação",
+   "nome": "Rede Vida de Educação Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rede-web-tv",
-   "nome": "Rede Web TV",
+   "nome": "Rede Web TV Ao Vivo Online",
    "stream_url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8"
   },
   {
    "slug": "redetv",
-   "nome": "RedeTV!",
+   "nome": "RedeTV! Ao Vivo Online",
    "stream_url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
   },
   {
    "slug": "redevida",
-   "nome": "Rede Vida",
+   "nome": "Rede Vida Ao Vivo Online",
    "stream_url": "https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8"
   },
   {
    "slug": "retro-cartoon",
-   "nome": "Retrô Cartoon",
+   "nome": "Retrô Cartoon Ao Vivo Online",
    "stream_url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8"
   },
   {
    "slug": "revista-oeste",
-   "nome": "TV Oeste",
+   "nome": "TV Oeste Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rfptv",
-   "nome": "RFPtv",
+   "nome": "RFPtv Ao Vivo Online",
    "stream_url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8"
   },
   {
    "slug": "rick-and-morty-brasil",
-   "nome": "Rick and Morty Brasil",
+   "nome": "Rick and Morty Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rtp-2",
-   "nome": "RTP 2",
+   "nome": "RTP 2 Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "rtp-3",
-   "nome": "RTP 3",
+   "nome": "RTP 3 Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "runtime",
-   "nome": "Runtime",
+   "nome": "Runtime Ao Vivo Online",
    "stream_url": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8"
   },
   {
    "slug": "runtime-acao",
-   "nome": "Runtime Ação",
+   "nome": "Runtime Ação Ao Vivo Online",
    "stream_url": "https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8"
   },
   {
    "slug": "runtime-comedia",
-   "nome": "Runtime Comédia",
+   "nome": "Runtime Comédia Ao Vivo Online",
    "stream_url": "https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8"
   },
   {
    "slug": "runtime-crime",
-   "nome": "Runtime Crime",
+   "nome": "Runtime Crime Ao Vivo Online",
    "stream_url": "https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8"
   },
   {
    "slug": "runtime-familia",
-   "nome": "Runtime Família",
+   "nome": "Runtime Família Ao Vivo Online",
    "stream_url": "https://run-rufb.otteravision.com/run/rufb/rufb.m3u8"
   },
   {
    "slug": "runtime-romance",
-   "nome": "Runtime Romance",
+   "nome": "Runtime Romance Ao Vivo Online",
    "stream_url": "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8"
   },
   {
    "slug": "sbt",
-   "nome": "SBT",
+   "nome": "SBT Ao Vivo Online",
+   "stream_url": null
+  },
+  {
+   "slug": "sbt-central",
+   "nome": "SBT Central Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "sbt-news",
-   "nome": "SBT News",
+   "nome": "SBT News Ao Vivo Online",
    "stream_url": "https://sbtnews.maissbt.com/3.m3u8"
   },
   {
    "slug": "sesc-tv-ao-vivo",
-   "nome": "SESC TV",
+   "nome": "SESC TV Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "sessao-trash",
-   "nome": "Sessão Trash",
+   "nome": "Sessão Trash Ao Vivo Online",
    "stream_url": "https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist1080p.m3u8"
   },
   {
    "slug": "som-que-alimenta",
-   "nome": "Som Que Alimenta",
+   "nome": "Som Que Alimenta Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "sony-one-cinema",
-   "nome": "Sony One Cinema",
+   "nome": "Sony One Cinema Ao Vivo Online",
    "stream_url": "https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8"
   },
   {
    "slug": "sportynet",
-   "nome": "SportyNet",
+   "nome": "SportyNet Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tadaboom-portugues",
-   "nome": "TaDaBoom Português",
+   "nome": "TaDaBoom Português Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tmc-news",
-   "nome": "TMC News",
+   "nome": "TMC News Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tn-argentina",
-   "nome": "TN Argentina",
+   "nome": "TN Argentina Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tnt-sports-brasil",
-   "nome": "TNT Sports Brasil",
+   "nome": "TNT Sports Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "toon-goggles-em-portugues",
-   "nome": "Toon Goggles em português",
+   "nome": "Toon Goggles em português Ao Vivo Online",
    "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=274"
   },
   {
    "slug": "top-mix-tv",
-   "nome": "TOP MIX TV",
+   "nome": "TOP MIX TV Ao Vivo Online",
    "stream_url": "https://video01.logicahost.com.br/topmixtvgospel01/topmixtvgospel01/playlist.m3u8"
   },
   {
    "slug": "top-tv",
-   "nome": "Top TV",
+   "nome": "Top TV Ao Vivo Online",
    "stream_url": "https://isaocorp.cloudecast.com/toptv/index.m3u8"
   },
   {
-   "slug": "tres-passos-tv",
-   "nome": "Três Passos TV",
-   "stream_url": "https://cdn.live.br1.jmvstream.com/webtv/trespassostv/playlist/playlist.m3u8"
-  },
-  {
    "slug": "tv-a-folha-tva-ao-vivo",
-   "nome": "TV A Folha (TVA)",
+   "nome": "TV A Folha (TVA) Ao Vivo Online",
    "stream_url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
   },
   {
    "slug": "tv-aberta-sao-paulo",
-   "nome": "TV Aberta São Paulo",
+   "nome": "TV Aberta São Paulo Ao Vivo Online",
    "stream_url": "https://br5093.streamingdevideo.com.br/tvaberto/tvaberto/playlist.m3u8"
   },
   {
    "slug": "tv-alfenas",
-   "nome": "TV Alfenas",
+   "nome": "TV Alfenas Ao Vivo Online",
    "stream_url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15327/playlist/playlist.m3u8"
   },
   {
    "slug": "tv-alpha",
-   "nome": "TV Alpha",
+   "nome": "TV Alpha Ao Vivo Online",
    "stream_url": "https://video05.logicahost.com.br/tvalpha/tvalpha/playlist.m3u8"
   },
   {
+   "slug": "tv-aparecida",
+   "nome": "TV Aparecida Ao Vivo Online",
+   "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8"
+  },
+  {
    "slug": "tv-aracati",
-   "nome": "TV Aracati",
+   "nome": "TV Aracati Ao Vivo Online",
    "stream_url": null
   },
   {
-   "slug": "tv-aratu",
-   "nome": "TV Aratu",
-   "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
-  },
-  {
    "slug": "tv-balneario-camboriu",
-   "nome": "TV Balneário Camboriú",
+   "nome": "TV Balneário Camboriú Ao Vivo Online",
    "stream_url": "https://stmv2.samcast.com.br/sandro9822/sandro9822/playlist.m3u8"
   },
   {
    "slug": "tv-beltrao",
-   "nome": "TV Beltrão",
+   "nome": "TV Beltrão Ao Vivo Online",
    "stream_url": "https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8"
   },
   {
    "slug": "tv-brasil",
-   "nome": "TV Brasil",
+   "nome": "TV Brasil Ao Vivo Online",
    "stream_url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
   },
   {
    "slug": "tv-brasil-central",
-   "nome": "TV Brasil Central",
+   "nome": "TV Brasil Central Ao Vivo Online",
    "stream_url": "https://tbc.zoeweb.tv/tbc/tbc/playlist.m3u8"
   },
   {
    "slug": "tv-brasil-internacional",
-   "nome": "TV Brasil Internacional",
+   "nome": "TV Brasil Internacional Ao Vivo Online",
    "stream_url": "https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8"
   },
   {
    "slug": "tv-brics",
-   "nome": "TV BRICS Português",
+   "nome": "TV BRICS Português Ao Vivo Online",
    "stream_url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
   },
   {
    "slug": "tv-brusque-ao-vivo",
-   "nome": "TV Brusque",
+   "nome": "TV Brusque Ao Vivo Online",
    "stream_url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/rodrigotvbrusque.com.br/playlist.m3u8"
   },
   {
    "slug": "tv-cafe-viola",
-   "nome": "TV Café Viola",
+   "nome": "TV Café Viola Ao Vivo Online",
    "stream_url": "https://srv5.zcast.com.br/tvcafe/tvcafe/playlist.m3u8"
   },
   {
+   "slug": "tv-camara-juiz-de-fora",
+   "nome": "TV Câmara Juiz de Fora Ao Vivo Online",
+   "stream_url": null
+  },
+  {
    "slug": "tv-cancao-nova",
-   "nome": "TV Canção Nova",
+   "nome": "TV Canção Nova Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-carioca-internacional",
-   "nome": "TV Carioca Internacional",
+   "nome": "TV Carioca Internacional Ao Vivo Online",
    "stream_url": "https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8"
   },
   {
    "slug": "tv-channel-network",
-   "nome": "TV Channel Network",
+   "nome": "TV Channel Network Ao Vivo Online",
    "stream_url": "https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8"
   },
   {
    "slug": "tv-cidade-10",
-   "nome": "TV Cidade 10",
+   "nome": "TV Cidade 10 Ao Vivo Online",
    "stream_url": "https://video10.logicahost.com.br/tvcidade10/tvcidade10/playlist.m3u8"
   },
   {
+   "slug": "tv-cidade-bacabal-ma",
+   "nome": "TV Cidade Bacabal MA Ao Vivo Online",
+   "stream_url": null
+  },
+  {
    "slug": "tv-cidade-verde",
-   "nome": "TV Cidade Verde",
+   "nome": "TV Cidade Verde Ao Vivo Online",
    "stream_url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8"
   },
   {
    "slug": "tv-clube-rn",
-   "nome": "TV Clube RN",
+   "nome": "TV Clube RN Ao Vivo Online",
    "stream_url": "https://radios.braviahost.com.br:2020/hls/tvclubern/tvclubern.m3u8"
   },
   {
    "slug": "tv-conquista-rede-record",
-   "nome": "TV Conquista (Rede Record)",
+   "nome": "TV Conquista (Rede Record) Ao Vivo Online",
    "stream_url": "https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8"
   },
   {
    "slug": "tv-cultura",
-   "nome": "TV Cultura",
+   "nome": "TV Cultura Ao Vivo Online",
    "stream_url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
   },
   {
    "slug": "tv-cultura-do-para",
-   "nome": "TV Cultura do Pará",
+   "nome": "TV Cultura do Pará Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-diario-de-santa-maria",
-   "nome": "TV Diário",
+   "nome": "TV Diário Ao Vivo Online",
    "stream_url": "https://cdn-diariosm.ciclano.io:1443/diariosm/diariosm/playlist.m3u8"
   },
   {
    "slug": "tv-diario-macapa-ao-vivo",
-   "nome": "TV Diário Macapá",
+   "nome": "TV Diário Macapá Ao Vivo Online",
    "stream_url": "https://video02.logicahost.com.br/tvdiario/tvdiario/playlist.m3u8"
   },
   {
+   "slug": "tv-difusora-leste-sbt-ao-vivo",
+   "nome": "TV Difusora Leste (SBT) Ao Vivo Online",
+   "stream_url": null
+  },
+  {
+   "slug": "tv-difusora-sbt-sao-luis",
+   "nome": "TV Difusora (SBT São Luís) Ao Vivo Online",
+   "stream_url": null
+  },
+  {
    "slug": "tv-diversidade",
-   "nome": "TV Diversidade",
+   "nome": "TV Diversidade Ao Vivo Online",
    "stream_url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12928/playlist/playlist.m3u8"
   },
   {
    "slug": "tv-do-povo-ao-vivo",
-   "nome": "TV do Povo",
+   "nome": "TV do Povo Ao Vivo Online",
    "stream_url": "https://video11.logicahost.com.br/tvdopovo/tvdopovo/playlist.m3u8"
   },
   {
-   "slug": "tv-evangelizar",
-   "nome": "TV Evangelizar",
-   "stream_url": "https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8"
-  },
-  {
    "slug": "tv-fronteira",
-   "nome": "TV Fronteira",
+   "nome": "TV Fronteira Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-futuro-cultura-rn",
-   "nome": "TV Futuro (Cultura RN)",
+   "nome": "TV Futuro (Cultura RN) Ao Vivo Online",
    "stream_url": "https://tv03.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8"
   },
   {
    "slug": "tv-gazeta",
-   "nome": "TV Gazeta",
+   "nome": "TV Gazeta Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-gazeta-norte-de-minas",
-   "nome": "TV Gazeta Norte de Minas",
+   "nome": "TV Gazeta Norte de Minas Ao Vivo Online",
    "stream_url": "https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8"
   },
   {
-   "slug": "tv-gazin-ao-vivo",
-   "nome": "TV Gazin",
-   "stream_url": "https://spectra.axonglobal.io/live/ax_tvgazin_ju3t/llhls.m3u8"
-  },
-  {
    "slug": "tv-globo",
-   "nome": "TV Globo",
+   "nome": "TV Globo Ao Vivo Online",
    "stream_url": null
   },
   {
-   "slug": "tv-grande-rede",
-   "nome": "TV Grande Rede",
-   "stream_url": "https://cdn-ronaldo-8623-1.ciclano.io:1443/ronaldo-8623-1/ronaldo-8623-1/playlist.m3u8"
-  },
-  {
    "slug": "tv-guananbi-band-ms",
-   "nome": "TV Guanandi (Band MS)",
+   "nome": "TV Guanandi (Band MS) Ao Vivo Online",
    "stream_url": "https://cpbr.appflux.com.br:2000/hls/tvimslive/tvimslive.m3u8"
   },
   {
    "slug": "tv-guara",
-   "nome": "TV Guará (Record News MA)",
+   "nome": "TV Guará (Record News MA) Ao Vivo Online",
    "stream_url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
   },
   {
    "slug": "tv-horizonte",
-   "nome": "TV Horizonte",
+   "nome": "TV Horizonte Ao Vivo Online",
    "stream_url": "https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8"
   },
   {
    "slug": "tv-inforbahia",
-   "nome": "TV InforBahia",
+   "nome": "TV InforBahia Ao Vivo Online",
    "stream_url": "https://stmv4.voxtvhd.com.br/tvinforbahia/tvinforbahia/playlist.m3u8"
   },
   {
    "slug": "tv-j-sid",
-   "nome": "TV J.SID",
+   "nome": "TV J.SID Ao Vivo Online",
    "stream_url": "https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8"
   },
   {
    "slug": "tv-litoral",
-   "nome": "TV Litoral",
+   "nome": "TV Litoral Ao Vivo Online",
    "stream_url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
   },
   {
    "slug": "tv-loading",
-   "nome": "TV Loading",
+   "nome": "TV Loading Ao Vivo Online",
    "stream_url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
   },
   {
    "slug": "tv-mais-brasil",
-   "nome": "TV Mais Brasil",
+   "nome": "TV Mais Brasil Ao Vivo Online",
    "stream_url": "https://stmv8.samcast.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8"
   },
   {
    "slug": "tv-marajoara",
-   "nome": "TV Marajoara",
+   "nome": "TV Marajoara Ao Vivo Online",
    "stream_url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
   },
   {
    "slug": "tv-marrecas",
-   "nome": "TV Marrecas",
+   "nome": "TV Marrecas Ao Vivo Online",
    "stream_url": "https://video03.logicahost.com.br/tvmarrecas/tvmarrecas/playlist.m3u8"
   },
   {
    "slug": "tv-montanhesa",
-   "nome": "TV Montanhesa",
+   "nome": "TV Montanhesa Ao Vivo Online",
    "stream_url": "https://qfm.sistemasgerais.com.br/hlsm/index.m3u8"
   },
   {
    "slug": "tv-nbt",
-   "nome": "TV NBT",
+   "nome": "TV NBT Ao Vivo Online",
    "stream_url": "https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8"
   },
   {
    "slug": "tv-nova-nordeste",
-   "nome": "TV Nova Nordeste",
+   "nome": "TV Nova Nordeste Ao Vivo Online",
    "stream_url": "https://stream.ecast.com.br/nova-tv/index.m3u8"
   },
   {
    "slug": "tv-novo-milenio",
-   "nome": "TV Novo Milênio",
+   "nome": "TV Novo Milênio Ao Vivo Online",
    "stream_url": "https://5a57bda70564a.streamlock.net/mileniotv/mileniotv.sdp/playlist.m3u8"
   },
   {
    "slug": "tv-one",
-   "nome": "TV One",
+   "nome": "TV One Ao Vivo Online",
    "stream_url": "https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8"
   },
   {
    "slug": "tv-osorio-news",
-   "nome": "TV Osório News",
+   "nome": "TV Osório News Ao Vivo Online",
    "stream_url": "https://stmv2.srvsh.com.br/0003/0003/playlist.m3u8"
   },
   {
    "slug": "tv-pampa",
-   "nome": "TV Pampa",
+   "nome": "TV Pampa Ao Vivo Online",
    "stream_url": "https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8"
   },
   {
    "slug": "tv-paradise",
-   "nome": "TV Paradise",
+   "nome": "TV Paradise Ao Vivo Online",
    "stream_url": "https://stmv5.samcast.com.br/marcos3057/marcos3057/playlist.m3u8"
   },
   {
    "slug": "tv-parana-turismo",
-   "nome": "TV Paraná Turismo",
+   "nome": "TV Paraná Turismo Ao Vivo Online",
    "stream_url": "https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8"
   },
   {
+   "slug": "tv-paranaiba-record-mg",
+   "nome": "TV Paranaiba (Record MG) Ao Vivo Online",
+   "stream_url": null
+  },
+  {
    "slug": "tv-plug",
-   "nome": "TV Plug",
+   "nome": "TV Plug Ao Vivo Online",
    "stream_url": "https://stmv3.voxtvhd.com.br/tvplug/tvplug/playlist.m3u8"
   },
   {
    "slug": "tv-pocos",
-   "nome": "TV Poços",
+   "nome": "TV Poços Ao Vivo Online",
    "stream_url": "https://video01.logicahost.com.br/tvpocos/tvpocos/playlist.m3u8"
   },
   {
    "slug": "tv-portal-hd",
-   "nome": "TV Portal HD",
+   "nome": "TV Portal HD Ao Vivo Online",
    "stream_url": "https://flussonic-tv.jupiter.com.br/portalativo/index.m3u8"
   },
   {
+   "slug": "tv-sao-raimundo",
+   "nome": "TV São Raimundo Ao Vivo Online",
+   "stream_url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
+  },
+  {
    "slug": "tv-seculo-21",
-   "nome": "TV SÉCULO 21",
+   "nome": "TV SÉCULO 21 Ao Vivo Online",
    "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8"
   },
   {
    "slug": "tv-sonata",
-   "nome": "TV Sonata",
+   "nome": "TV Sonata Ao Vivo Online",
    "stream_url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8"
   },
   {
    "slug": "tv-tropical",
-   "nome": "TV Tropical",
+   "nome": "TV Tropical Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-ufg",
-   "nome": "TV UFG",
+   "nome": "TV UFG Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tv-universal-ao-vivo",
-   "nome": "TV Universal",
+   "nome": "TV Universal Ao Vivo Online",
    "stream_url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8"
   },
   {
    "slug": "tv-vianney-ao-vivo",
-   "nome": "TV Vianney",
+   "nome": "TV Vianney Ao Vivo Online",
    "stream_url": "https://cpbr.appflux.com.br:2000/hls/paroquiavianneylive/paroquiavianneylive.m3u8"
   },
   {
    "slug": "tv3-curitiba",
-   "nome": "TV3 Curitiba",
+   "nome": "TV3 Curitiba Ao Vivo Online",
    "stream_url": "https://cdn.mbcbrasil.tv.br/tv3_web/index.m3u8?cookieCheck=1"
   },
   {
    "slug": "tval-tv-assembleia-sc",
-   "nome": "TVAL TV Assembleia SC",
+   "nome": "TVAL TV Assembleia SC Ao Vivo Online",
    "stream_url": null
   },
   {
+   "slug": "tvbe-tv-brasil",
+   "nome": "TVBE (TV Brasil) Ao Vivo Online",
+   "stream_url": "https://stmv1.samcast.com.br/junior5083/junior5083/playlist.m3u8"
+  },
+  {
    "slug": "tvc-panorama",
-   "nome": "TVC Panorama",
+   "nome": "TVC Panorama Ao Vivo Online",
    "stream_url": "https://tv02.zas.media:1936/panorama/panorama/playlist.m3u8"
   },
   {
    "slug": "tvc-tv-concordia",
-   "nome": "TVC TV Concórdia",
+   "nome": "TVC TV Concórdia Ao Vivo Online",
    "stream_url": "https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8"
   },
   {
    "slug": "tvcb-digital",
-   "nome": "TVCB Digital",
+   "nome": "TVCB Digital Ao Vivo Online",
    "stream_url": "https://stmv2.samcast.com.br/dermeval8653/dermeval8653/playlist.m3u8"
   },
   {
    "slug": "tvci",
-   "nome": "TVCI",
+   "nome": "TVCI Ao Vivo Online",
    "stream_url": "https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8"
   },
   {
    "slug": "tve-bahia",
-   "nome": "TVE Bahia",
+   "nome": "TVE Bahia Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "tve-espirito-santo",
-   "nome": "TVE Espiríto Santo",
+   "nome": "TVE Espiríto Santo Ao Vivo Online",
    "stream_url": "https://video.fundacaocarmelia.com.br/live/215e24479d64_abr.m3u8"
   },
   {
    "slug": "tve-rs",
-   "nome": "TVE RS",
+   "nome": "TVE RS Ao Vivo Online",
    "stream_url": "https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/playlist.m3u8"
   },
   {
    "slug": "tvr-sul",
-   "nome": "TVR SUL",
+   "nome": "TVR SUL Ao Vivo Online",
    "stream_url": "https://5a57bda70564a.streamlock.net/tvrsul/tvrsul.sdp/playlist.m3u8"
   },
   {
    "slug": "viva-web-tv",
-   "nome": "Viva Web TV",
+   "nome": "Viva Web TV Ao Vivo Online",
    "stream_url": "https://video01.brascast.com/cypriano46326/cypriano46326/playlist.m3u8"
   },
   {
    "slug": "voz-do-esporte",
-   "nome": "Voz do Esporte",
+   "nome": "Voz do Esporte Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "warner-bros",
-   "nome": "Warner Bros.",
+   "nome": "Warner Bros. Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "way-tv",
-   "nome": "Way TV",
+   "nome": "Way TV Ao Vivo Online",
    "stream_url": "https://live.wayone.cloud/waytv/waytv1/playlist.m3u8"
   },
   {
    "slug": "wb-kids-brasil",
-   "nome": "WB Kids Brasil",
+   "nome": "WB Kids Brasil Ao Vivo Online",
    "stream_url": null
   },
   {
    "slug": "web-tv-alternativa",
-   "nome": "WEB TV Alternativa",
+   "nome": "WEB TV Alternativa Ao Vivo Online",
    "stream_url": "https://video04.logicahost.com.br/webtvalternativa/webtvalternativa/playlist.m3u8"
   },
   {
-   "slug": "web-tv-santuario-sao-judas-tadeu",
-   "nome": "Web TV Santuário São Judas Tadeu",
-   "stream_url": null
-  },
-  {
    "slug": "web-tv-xtreme",
-   "nome": "Web TV Xtreme",
+   "nome": "Web TV Xtreme Ao Vivo Online",
    "stream_url": "https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8"
   },
   {
    "slug": "wording-tv",
-   "nome": "Wording TV",
+   "nome": "Wording TV Ao Vivo Online",
    "stream_url": "https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8"
   },
   {
    "slug": "yeeaah",
-   "nome": "Yeeaah!",
+   "nome": "Yeeaah! Ao Vivo Online",
    "stream_url": "https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "source": "https://www.soultv.com.br/api/tv/v1/brand/all",
  "origem": "api",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-15",
  "total": 76,
  "channels": [
   {
@@ -23,6 +23,17 @@
    "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FTV_Clube_Brasil_100x100.png",
    "categories": [
     "4"
+   ]
+  },
+  {
+   "id": 265,
+   "name": "Vivax",
+   "stream": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
+   "stream_backup": "https://video11.logicahost.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
+   "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_VIVAX_100x100.png",
+   "categories": [
+    "16",
+    "12"
    ]
   },
   {
@@ -52,7 +63,6 @@
    "stream_backup": "https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/isonata/isonata/playlist.m3u8",
    "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Flogo-tvsonata.png",
    "categories": [
-    "16",
     "4"
    ]
   },
@@ -87,17 +97,6 @@
    ]
   },
   {
-   "id": 149,
-   "name": "AWTV",
-   "stream": "https://awtv.nuvemplay.live/hls/stream.m3u8",
-   "stream_backup": "https://awtv.nuvemplay.live/hls/stream.m3u8",
-   "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_AWTV_SOULTV_AMARELO_reduz.png",
-   "categories": [
-    "16",
-    "4"
-   ]
-  },
-  {
    "id": 74,
    "name": "ISTV",
    "stream": "https://cdn-tiva-video10-logicahost-com-br.soultv.com.br/redeistv/redeistv/playlist.m3u8",
@@ -105,6 +104,16 @@
    "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Flogo_istv_png.png",
    "categories": [
     "16",
+    "4"
+   ]
+  },
+  {
+   "id": 149,
+   "name": "AWTV",
+   "stream": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+   "stream_backup": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+   "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_AWTV_SOULTV_AMARELO_reduz.png",
+   "categories": [
     "4"
    ]
   },
@@ -728,17 +737,6 @@
    "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2Flogo-tvgrande_oWDAuUv_6EznC9m.jpg",
    "categories": [
     "9"
-   ]
-  },
-  {
-   "id": 265,
-   "name": "Vivax",
-   "stream": "https://cdn-tiva-video11-logicahost-com-br.soultv.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
-   "stream_backup": "https://video11.logicahost.com.br/redevivaxtv/redevivaxtv/playlist.m3u8",
-   "logo": "https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLOGO_VIVAX_100x100.png",
-   "categories": [
-    "16",
-    "12"
    ]
   },
   {

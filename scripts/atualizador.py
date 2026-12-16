@@ -18,9 +18,21 @@ O QUE FAZ:
      - Soul TV (API pública /api/tv/v1/brand/all) x as 4 listas: mesmo
        critério do GlosTV — canal é "coberto" se o stream principal OU o
        backup (origem direta) já estiver em alguma lista; só testa os novos
-  4. Gera relatório JSON em relatorios/ (na raiz do repositório)
+     - Fontes extras (ampliação 2026-12-15): ISTVPLAY (catálogo salvo;
+       site exige sessão de visitante), Rede ITV, XTTV, Televisão.TV,
+       Worlds TV Mobile, Online Television, Kuriakos/HALLO (catálogo
+       conhecido), Olhos na TV (feed) e Catálogo (grade ao vivo;
+       endereço via ATUALIZADOR_CATALOGO_URL, sem padrão nesta versão
+       pública) — novos, segundas opções e sumiços vs. snapshot.
+       Desligar uma: --sem-fonte=<nome> ou ATUALIZADOR_DESLIGAR=a,b.
+     - Pasta on-demand: cobertura leve (contagem por arquivo vs. rodada
+       anterior + amostra por host p/ host morto inteiro; +18 só
+       contagem). Desligar: --sem-ondemand.
+  4. Gera relatório JSON PÚBLICO em relatorios/ (só contagens e nomes;
+     sem URLs de stream nem detalhes das fontes — o relatório completo
+     fica só na checagem local)
   5. Prepara RASCUNHOS de trocas seguras (URL atual morta + URL nova viva,
-     mesmo canal) — NÃO aplica nada sozinho e NÃO envia nada ao GitHub.
+     mesmo canal) — NÃO aplica nada sozinho e NÃO envia ao GitHub.
 
 O QUE NÃO FAZ SOZINHO:
   - Não remove canais mortos (uma falha pode ser instabilidade ou token).
@@ -31,6 +43,7 @@ O QUE NÃO FAZ SOZINHO:
 Uso:
     python3 atualizador.py            # checagem completa + relatório
     python3 atualizador.py --rapido   # só manifesto, sem seguir segmento
+    python3 atualizador.py --validar-fontes  # só coletores, sem testar streams
 """
 import json, re, subprocess, pathlib, unicodedata, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -38,10 +51,10 @@ from datetime import datetime, timezone
 
 # Versão para o GitHub Actions: todos os caminhos são relativos à raiz do
 # repositório (o script vive em scripts/). NENHUM caminho local fixo aqui —
-# no runner não existe /home/hatch. Os catálogos salvos de GlosTV/Soul TV
-# não existem no runner: o código já lida com a falta deles (usa a API
-# direto no caso da Soul TV; descobre os slugs nas páginas no caso do
-# GlosTV) e salva os catálogos atualizados em BASE.
+# no runner não existe a pasta local da checagem. Catálogos salvos de
+# vetagens locais (Online/ISTVPLAY/Kuriakos-HALLO) não existem no runner:
+# essas fontes entram como indisponíveis ou parciais nesta versão, e o
+# relatório marca isso. GlosTV/Soul TV usam a API direto.
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = REPO_ROOT / 'relatorios'
 BASE.mkdir(parents=True, exist_ok=True)
@@ -128,7 +141,7 @@ def sonda(url):
     if not url or not url.startswith('http'):
         return 'sem_url', []
     tentativas = []
-    for _ in range(2):
+    for rodada in range(3):  # 3ª rodada = reteste antes de condenar
         code, ctype, body, final = fetch_url(url)
         tentativas.append(code)
         if code in ('200', '206'):
@@ -144,6 +157,8 @@ def sonda(url):
                 return 'vivo', tentativas
             return 'morto', tentativas  # 200 mas não é stream
         if code in ('401', '402', '403', '451'):
+            if rodada < 2:
+                continue  # retesta antes de marcar bloqueado
             return 'bloqueado', tentativas
         if code in ('404', '410'):
             return 'morto', tentativas
@@ -392,26 +407,571 @@ def comparar_soultv(listas, resultados):
             'novos_nao_vivos_detalhe': nao_vivos,
             'trocas_seguras': trocas}
 
+# =====================================================================
+# Fontes extras comparadas (ampliação de 2026-12-15, pedido do Lu-a-png)
+# Além das 5 automáticas originais (TV Online HD, tt.txt, PlutoTV BR,
+# GlosTV, Soul TV), a checagem semanal compara também as fontes vetadas
+# que renderam canais e são buscáveis automaticamente. Para cada uma:
+# candidatos novos, segundas opções (URL diferente e viva de canal já
+# listado) e canais nossos que sumiram da fonte (snapshot da rodada
+# anterior). Fonte que falhar entra como "indisponível nesta rodada"
+# sem derrubar a checagem. Nada é aplicado sem aprovação.
+#
+# Fora, de propósito: ManoTV crua (só o arquivo filtrado que o Lu-a-png
+# manda), Plex e Rei dos Canais (streams com token; só conferência
+# manual de grade/identidade), CXTV/Scribd (documento, não fonte
+# automática), Live TV Central (sem rendimento, só embeds).
+#
+# Como desligar uma fonte: --sem-fonte=<nome> (repetível) ou variável
+# ATUALIZADOR_DESLIGAR=istvplay,xttv. On-demand: --sem-ondemand.
+# Validação sem testar streams: --validar-fontes.
+# =====================================================================
+import os
+from urllib.parse import urlsplit
+
+FONTES_EXTRAS = ['istvplay', 'redeitv', 'xttv', 'televisao', 'worlds',
+                 'online', 'kuriakos_hallo', 'olhos', 'catalogo']
+DESLIGADAS = set(x.strip() for x in os.environ.get('ATUALIZADOR_DESLIGAR', '').split(',') if x.strip())
+DESLIGADAS |= set(a.split('=', 1)[1] for a in sys.argv if a.startswith('--sem-fonte='))
+VALIDAR_FONTES = '--validar-fontes' in sys.argv
+SEM_ONDEMAND = '--sem-ondemand' in sys.argv or 'ondemand' in DESLIGADAS
+MAX_TESTES_POR_FONTE = 150  # teto de candidatos testados por fonte/rodada
+
+MARCAS_PLUTO = ('pluto.tv', 'jmp2.uk', 'pluto-proxy', 'stitcher',
+                'plutotv', '/plu-')
+
+def eh_pluto(url):
+    u = (url or '').lower()
+    return any(m in u for m in MARCAS_PLUTO)
+
+def _get_json(url, headers=None, timeout=30):
+    cmd = ['curl', '-s', '-m', str(timeout), '-L', '-A', UA]
+    for k, v in (headers or {}).items():
+        cmd += ['-H', f'{k}: {v}']
+    cmd.append(url)
+    p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
+    if p.returncode != 0 or not p.stdout:
+        return None
+    return json.loads(p.stdout.decode('utf-8', 'replace'))
+
+def _get_texto(url, timeout=25, referer=None):
+    cmd = ['curl', '-s', '-m', str(timeout), '-L', '-A', UA]
+    if referer:
+        cmd += ['-e', referer]
+    cmd.append(url)
+    try:
+        p = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
+    except Exception:
+        return None
+    if p.returncode != 0 or not p.stdout:
+        return None
+    return p.stdout.decode('utf-8', 'replace')
+
+# ------------------------------------------------------------- coletores
+# Cada coletor devolve (canais, meta); canais = [{nome, url, grupo}].
+# Levantar exceção ou devolver None = fonte indisponível nesta rodada.
+
+def coletar_redeitv():
+    dados = _get_json('https://v2.redeitv.com.br/channels')
+    if not isinstance(dados, list) or not dados:
+        return None, {}
+    cats = {}
+    try:
+        for c in _get_json('https://v2.redeitv.com.br/categories?limit=200') or []:
+            cats[c.get('id')] = c.get('name')
+    except Exception:
+        pass
+    canais = [{'nome': c.get('name') or '', 'url': (c.get('hlsUrl') or '').strip(),
+               'grupo': cats.get(c.get('categoryId')) or ''}
+              for c in dados if c.get('isActive') and (c.get('hlsUrl') or '').startswith('http')]
+    return canais, {'total_fonte': len(dados)}
+
+def coletar_xttv():
+    # Catálogo público do Supabase do próprio site; a chave anon é lida do
+    # bundle público em tempo de execução (não fica gravada aqui).
+    home = _get_texto('https://xttv.com.br/')
+    if not home:
+        return None, {}
+    m = re.search(r'src="(/assets/index-[^"]+\.js)"', home)
+    if not m:
+        return None, {}
+    bundle = _get_texto('https://xttv.com.br' + m.group(1), timeout=40)
+    if not bundle:
+        return None, {}
+    mk = re.search(r'eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+', bundle)
+    if not mk:
+        return None, {}
+    chave = mk.group(0)
+    dados = _get_json('https://bcknd.xttv.com.br/rest/v1/stations'
+                      '?select=name,genre,stream_url,type,removed&limit=1000',
+                      headers={'apikey': chave, 'Authorization': f'Bearer {chave}'})
+    if not isinstance(dados, list) or not dados:
+        return None, {}
+    canais = [{'nome': c.get('name') or '', 'url': (c.get('stream_url') or '').strip(),
+               'grupo': c.get('genre') or ''}
+              for c in dados if c.get('type') in ('tv', 'exclusive')
+              and not c.get('removed')
+              and (c.get('stream_url') or '').startswith('http')]
+    return canais, {'total_fonte': len(dados)}
+
+def coletar_worlds():
+    dados = _get_json('https://api.worldstvmobile.com/channelsbycountry?country=BR')
+    if not isinstance(dados, list) or not dados:
+        return None, {}
+    def stream_de(c):
+        try:
+            s = _get_json('https://api.worldstvmobile.com/streambyid?id=' + c['id'], timeout=15)
+            if isinstance(s, dict) and (s.get('url') or '').startswith('http'):
+                return {'nome': c.get('name') or s.get('title') or '',
+                        'url': s['url'],
+                        'grupo': ', '.join(c.get('categories') or [])}
+        except Exception:
+            pass
+        return None
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        canais = [c for c in ex.map(stream_de, dados) if c]
+    return canais, {'total_fonte': len(dados)}
+
+def coletar_online():
+    # As páginas 2+ da listagem não trazem os cards no HTML via curl
+    # (grade montada no navegador): base = catálogo salvo da vetagem de
+    # 11/12 (120 canais) + página 1 fresca p/ detectar canais novos.
+    canais, vistos = [], set()
+    caminho = BASE / 'online_canais.json'  # catálogo salvo local; ausente no runner
+    try:
+        dados = json.loads(caminho.read_text(encoding='utf-8'))
+        for c in dados.get('canais') or []:
+            url = (c.get('stream') or '').strip()
+            if url.startswith('http') and url not in vistos:
+                vistos.add(url)
+                canais.append({'nome': c.get('nome') or '', 'url': url, 'grupo': ''})
+    except Exception:
+        pass
+    html = _get_texto('https://online-television.net/pt/canais-de-tv/brazil/')
+    links = []
+    if html:
+        for caminho_link in re.findall(r'href="(?:https://online-television\.net)?(/\d+-[^"]+\.html)"', html):
+            link = 'https://online-television.net' + caminho_link
+            if link not in links:
+                links.append(link)
+    def canal_de(link):
+        pagina = _get_texto(link, timeout=15)
+        if not pagina:
+            return None
+        m = re.search(r'data-url="([^"]+)"', pagina)
+        if not m or not m.group(1).startswith('http'):
+            return None
+        t = re.search(r'<title>([^<]+)</title>', pagina)
+        nome = re.sub(r'\s*[-|].*$', '', t.group(1)).strip() if t else link
+        return {'nome': nome, 'url': m.group(1), 'grupo': ''}
+    novos_pagina1 = 0
+    if links:
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            for c in ex.map(canal_de, links):
+                if c and c['url'] not in vistos:
+                    vistos.add(c['url'])
+                    canais.append(c)
+                    novos_pagina1 += 1
+    if not canais:
+        return None, {}
+    return canais, {'base': 'catalogo_salvo_20261211+pagina1',
+                    'pagina1_links': len(links), 'pagina1_novos': novos_pagina1,
+                    'aviso': 'paginas 2+ sem cards no HTML via curl; deteccao de novos parcial'}
+
+def coletar_televisao():
+    sitemap = _get_texto('https://televisao.tv/sitemap.xml')
+    if not sitemap:
+        return None, {}
+    slugs = [s for s in re.findall(r'<loc>https://televisao\.tv/([a-z0-9-]+)</loc>', sitemap)
+             if not s.startswith('canais-')]
+    if not slugs:
+        return None, {}
+    def canal_de(slug):
+        time.sleep(0.25)  # rajada toma bloqueio do Cloudflare
+        html = _get_texto(f'https://televisao.tv/{slug}', timeout=15)
+        if not html:
+            time.sleep(1)
+            html = _get_texto(f'https://televisao.tv/{slug}', timeout=15)
+        if not html:
+            return None
+        t = re.search(r'<title>([^<]+)</title>', html)
+        nome = re.sub(r'\s+ao vivo.*$', '', t.group(1), flags=re.I).strip() if t else slug
+        nome = re.sub(r'\s*\|.*$', '', nome).strip()
+        m = re.search(r'<iframe[^>]+src="(/iframes/hls-player\.php\?ch=[^"]+)"', html)
+        if not m:
+            return {'nome': nome, 'url': '', 'grupo': ''}  # sem stream direto
+        player = _get_texto('https://televisao.tv' + m.group(1), timeout=15,
+                            referer=f'https://televisao.tv/{slug}')
+        if not player:
+            return {'nome': nome, 'url': '', 'grupo': ''}
+        urls = re.findall(r'https?://[^\s"\']+\.m3u8[^\s"\']*', player)
+        return {'nome': nome, 'url': urls[0] if urls else '', 'grupo': ''}
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        todos = [c for c in ex.map(canal_de, slugs) if c]
+    canais = [c for c in todos if c['url'].startswith('http')]
+    return canais, {'total_fonte': len(todos), 'sem_stream_direto': len(todos) - len(canais)}
+
+def coletar_olhos():
+    dados = _get_json(FONTES['olhos_feed'])
+    entries = ((dados or {}).get('feed') or {}).get('entry') or []
+    if not entries:
+        return None, {}
+    canais = []
+    for e in entries:
+        titulo = ((e.get('title') or {}).get('$t') or '').strip()
+        conteudo = ((e.get('content') or {}).get('$t') or '')
+        urls = re.findall(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*', conteudo)
+        if titulo and urls:
+            canais.append({'nome': titulo, 'url': urls[0], 'grupo': ''})
+    return canais, {'posts_no_feed': len(entries)}
+
+def coletar_kuriakos_hallo():
+    # Player da HALLO entrega URLs criptografadas e o site da Kuriakos não
+    # lista a grade: a base é o catálogo conhecido da vetagem de 10/12
+    # (existentes + novos). Canal novo do provedor só aparece em vetagem
+    # manual; aqui conferimos presença/URLs conhecidas e segundas opções.
+    caminho = BASE / 'kuriakos_hallo_canais.json'  # catálogo salvo local; ausente no runner
+    dados = json.loads(caminho.read_text(encoding='utf-8'))
+    canais = []
+    for item in (dados.get('existentes') or []) + (dados.get('novos') or []):
+        if (item.get('url') or '').startswith('http'):
+            canais.append({'nome': item.get('nome') or '', 'url': item['url'],
+                           'grupo': item.get('grupo') or ''})
+    meta = {'base': 'catalogo_conhecido_20261210'}
+    home = _get_texto('https://hallo.tv.br/', timeout=15)
+    meta['site_hallo_responde'] = bool(home)
+    return canais, meta
+
+def coletar_istvplay():
+    # O site exige sessão de visitante (redireciona p/ /login) e a API do
+    # gateway não é pública sem essa sessão: canais novos não são
+    # detectáveis automaticamente hoje. Comparamos o catálogo salvo da
+    # vetagem de 10/12 (68 com stream) p/ segundas opções e sumiços, e o
+    # relatório marca a limitação. URLs salvas sem parâmetros de sessão.
+    caminho = BASE / 'istvplay_canais.json'  # catálogo salvo local; ausente no runner
+    dados = json.loads(caminho.read_text(encoding='utf-8'))
+    canais = []
+    for c in dados:
+        url = (c.get('url_hls') or '').split('?')[0].strip()
+        if url.startswith('http'):
+            canais.append({'nome': c.get('title') or '', 'url': url,
+                           'grupo': c.get('category_name') or ''})
+    meta = {'base': 'catalogo_salvo_20261210',
+            'aviso': 'site exige sessao de visitante; canais novos nao detectaveis automaticamente'}
+    return canais, meta
+
+def coletar_catalogo():
+    # Grade ao vivo de um catálogo público. O endereço NÃO fica embutido
+    # nesta versão pública: vem de ATUALIZADOR_CATALOGO_URL; sem a
+    # variável, a fonte entra como indisponível nesta rodada.
+    url_catalogo = os.environ.get('ATUALIZADOR_CATALOGO_URL', '').strip()
+    if not url_catalogo:
+        raise RuntimeError('endereço do catálogo não configurado '
+                           '(ATUALIZADOR_CATALOGO_URL)')
+    texto = _get_texto(url_catalogo, timeout=40)
+    if not texto or 'canal:' not in texto:
+        return None, {}
+    canais, atual, fonte = [], None, None
+    def fechar_fonte():
+        if atual is not None and fonte and fonte.get('url'):
+            atual['fontes'].append(dict(fonte))
+    def fechar_canal():
+        fechar_fonte()
+        if atual and atual.get('nome'):
+            canais.append(atual)
+    for linha in texto.splitlines():
+        linha = linha.strip()
+        if not linha or linha.startswith('#'):
+            continue
+        chave, _, valor = linha.partition(':')
+        chave, valor = chave.strip().lower(), valor.strip()
+        if chave == 'canal':
+            fechar_canal()
+            atual = {'nome': valor, 'categoria': '', 'fontes': []}
+            fonte = None
+        elif atual is None:
+            continue
+        elif chave == 'categoria':
+            atual['categoria'] = valor
+        elif chave == 'fonte':
+            fechar_fonte()
+            fonte = {'url': valor}
+        elif fonte is not None and chave in ('referer', 'agente', 'chave'):
+            fonte[chave] = valor
+    fechar_canal()
+    saida = []
+    for c in canais:
+        fontes = [f for f in c['fontes'] if f['url'].startswith('http')]
+        if not fontes:
+            continue
+        # prefere fonte "limpa" (sem ClearKey/referer/agente) p/ teste;
+        # a primeira fonte continua valendo p/ casamento de URL.
+        limpa = next((f for f in fontes if not any(k in f for k in ('chave', 'referer', 'agente'))), None)
+        escolhida = limpa or fontes[0]
+        saida.append({'nome': c['nome'], 'url': escolhida['url'],
+                      'grupo': c['categoria'],
+                      'urls_alternativas': [f['url'] for f in fontes if f is not escolhida],
+                      'testavel': limpa is not None})
+    return saida, {'total_fonte': len(canais)}
+
+COLETORES = {
+    'istvplay': coletar_istvplay,
+    'redeitv': coletar_redeitv,
+    'xttv': coletar_xttv,
+    'televisao': coletar_televisao,
+    'worlds': coletar_worlds,
+    'online': coletar_online,
+    'kuriakos_hallo': coletar_kuriakos_hallo,
+    'olhos': coletar_olhos,
+    'catalogo': coletar_catalogo,
+}
+
+# ------------------------------------------------------------ comparação
+
+def comparar_fonte_extra(nome_fonte, canais, meta, listas, resultados, snapshot_ant):
+    """Classifica os canais da fonte contra as 4 listas e testa candidatos.
+
+    ja_temos: mesma URL já listada. segunda_opcao: mesmo nome, URL
+    diferente e viva. novo: nome fora das listas e stream vivo.
+    sumiram: canais nossos que estavam no snapshot anterior da fonte e
+    não estão mais nela. Pluto nunca é testada aqui (regra da checagem:
+    Pluto só direto, todos de uma vez, na parte principal)."""
+    todas_bases, nomes_listas = set(), {}
+    for nome_lista, ents in listas.items():
+        for e in ents:
+            todas_bases.add(base_url(e['url']))
+            nomes_listas.setdefault(norm(e['name']), []).append((nome_lista, e['url']))
+    ja_temos, candidatos, pluto_sem_teste = 0, [], 0
+    nomes_fonte = set()
+    for c in canais:
+        nomes_fonte.add(norm(c['nome']))
+        urls = [c['url']] + c.get('urls_alternativas', [])
+        if any(base_url(u) in todas_bases for u in urls):
+            ja_temos += 1
+        elif eh_pluto(c['url']):
+            pluto_sem_teste += 1
+        elif c.get('testavel', True):
+            candidatos.append(c)
+        else:
+            candidatos.append({**c, 'sem_teste_motivo': 'fonte exige referer/agente/ClearKey'})
+    testaveis = [c for c in candidatos if not c.get('sem_teste_motivo')][:MAX_TESTES_POR_FONTE]
+    nao_testados = len(candidatos) - len(testaveis)
+    vivos = []
+    if testaveis:
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            classes = list(ex.map(lambda c: sonda(c['url'])[0], testaveis))
+        for c, cls in zip(testaveis, classes):
+            c['status'] = cls
+            if cls == 'vivo':
+                vivos.append(c)
+    segundas, novos = [], []
+    for c in vivos:
+        item = {'nome': c['nome'], 'url': c['url'], 'grupo': c.get('grupo', '')}
+        if norm(c['nome']) in nomes_listas:
+            item['listas_com_mesmo_nome'] = sorted(set(l for l, _ in nomes_listas[norm(c['nome'])]))
+            segundas.append(item)
+        else:
+            novos.append(item)
+    # trocas seguras: mesmo nome, URL nossa morta/sem resposta + nova viva
+    trocas = []
+    for c in vivos:
+        for lista_nome, url_atual in nomes_listas.get(norm(c['nome']), []):
+            cls_atual, _ = resultados.get(url_atual, ('?', []))
+            if cls_atual in ('morto', 'sem_resposta'):
+                trocas.append({'nome': c['nome'], 'lista': lista_nome,
+                               'url_atual': url_atual, 'url_nova': c['url']})
+    sumiram = []
+    ant = (snapshot_ant or {}).get(nome_fonte) or {}
+    for nome_norm, nome_exib in ant.items():
+        if nome_norm not in nomes_fonte and nome_norm in nomes_listas:
+            sumiram.append(nome_exib)
+    return {'total': len(canais), **meta, 'ja_temos': ja_temos,
+            'pluto_sem_teste': pluto_sem_teste,
+            'candidatos': len(candidatos), 'nao_testados': nao_testados,
+            'novos_vivos': len(novos), 'novos_vivos_detalhe': novos,
+            'segundas_opcoes': len(segundas), 'segundas_opcoes_detalhe': segundas,
+            'trocas_seguras': trocas,
+            'sumiram_da_fonte': sorted(sumiram)}
+
+def rodar_fontes_extras(listas, resultados, rel):
+    snap_path = BASE / 'fontes_snapshot.json'
+    try:
+        snapshot_ant = json.loads(snap_path.read_text(encoding='utf-8'))
+    except Exception:
+        snapshot_ant = {}
+    snapshot_novo = dict(snapshot_ant)
+    for nome_fonte in FONTES_EXTRAS:
+        if nome_fonte in DESLIGADAS:
+            rel['fontes'][nome_fonte] = {'desligada': True}
+            print(f'{nome_fonte}: desligada (--sem-fonte/ATUALIZADOR_DESLIGAR)')
+            continue
+        try:
+            canais, meta = COLETORES[nome_fonte]()
+            if not canais:
+                raise RuntimeError('coletor não devolveu canais')
+            r = comparar_fonte_extra(nome_fonte, canais, meta, listas, resultados, snapshot_ant)
+            rel['fontes'][nome_fonte] = r
+            rel['trocas_seguras'].extend([{**t, 'fonte': nome_fonte} for t in r['trocas_seguras']])
+            snapshot_novo[nome_fonte] = {norm(c['nome']): c['nome'] for c in canais}
+            print(f"{nome_fonte}: {r['total']} canais | já temos: {r['ja_temos']} | "
+                  f"novos vivos: {r['novos_vivos']} | segundas opções: {r['segundas_opcoes']} | "
+                  f"sumiram: {len(r['sumiram_da_fonte'])} | trocas seguras: {len(r['trocas_seguras'])}")
+        except Exception as e:
+            rel['fontes'][nome_fonte] = {'indisponivel': True, 'erro': str(e)[:200]}
+            print(f'{nome_fonte}: INDISPONÍVEL nesta rodada ({e}) — checagem segue com as demais')
+    snap_path.write_text(json.dumps(snapshot_novo, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# ------------------------------------------------- on-demand (cobertura leve)
+# Não testa os ~769 mil itens: contagem por arquivo vs. rodada anterior
+# (listagem via API do GitHub; itens contados no espelho local, que é a
+# mesma geração enviada) + amostra por host p/ detectar host morto
+# inteiro. +18 só contagem. Nada aplicado; só relatório.
+
+ONDEMAND_LOCAL = REPO_ROOT / 'Filmes e Séries On-Demand'
+ONDEMAND_API = ('https://api.github.com/repos/Lu-a-png/Lista-IPTV/contents/'
+                'Filmes%20e%20S%C3%A9ries%20On-Demand')
+
+def _listar_github(pasta_api):
+    dados = _get_json(pasta_api, headers={'Accept': 'application/vnd.github+json'})
+    if not isinstance(dados, list):
+        return None
+    return {d['name']: d.get('size') for d in dados if d.get('type') == 'file'}
+
+def cobertura_ondemand():
+    snap_path = BASE / 'ondemand_snapshot.json'
+    try:
+        ant = json.loads(snap_path.read_text(encoding='utf-8'))
+    except Exception:
+        ant = {}
+    arquivos_github = _listar_github(ONDEMAND_API)
+    # API sem autenticação tem rate limit baixo (IP compartilhado): se a
+    # primeira chamada falhar, não gasta a segunda; contagens e hosts
+    # seguem pelo espelho local.
+    adultos_github = _listar_github(ONDEMAND_API + '/%2B18') if arquivos_github is not None else None
+    # contagem e hosts pelo espelho local (mesma geração do envio)
+    contagens, hosts = {}, {}
+    if ONDEMAND_LOCAL.is_dir():
+        for arq in sorted(ONDEMAND_LOCAL.glob('*.m3u')):
+            n = 0
+            for linha in arq.read_text(encoding='utf-8', errors='replace').splitlines():
+                if linha.startswith('#EXTINF'):
+                    n += 1
+                elif linha.startswith('http'):
+                    host = urlsplit(linha.strip()).netloc
+                    hosts.setdefault(host, [])
+                    if len(hosts[host]) < 3:
+                        hosts[host].append(linha.strip())
+                    hosts[host + '\0total'] = hosts.get(host + '\0total', 0) + 1
+            contagens[arq.name] = n
+    adultos_local = {}
+    pasta18 = ONDEMAND_LOCAL / '+18'
+    if not pasta18.is_dir():
+        pasta18 = ONDEMAND_LOCAL / 'mais18'
+    if pasta18.is_dir():
+        for arq in sorted(pasta18.glob('*.m3u')):
+            adultos_local[arq.name] = sum(1 for l in arq.read_text(
+                encoding='utf-8', errors='replace').splitlines() if l.startswith('#EXTINF'))
+    # amostra por host: até 3 URLs, só cabeçalho/início do corpo
+    def checar_host(item):
+        host, urls = item
+        codigos = []
+        for u in urls:
+            code, ctype, body, _ = fetch_url(u, timeout=12, max_bytes=2048)
+            codigos.append(code)
+            if code in ('200', '206'):
+                return host, 'vivo', codigos
+        if all(c in ('404', '410') for c in codigos):
+            return host, 'morto', codigos
+        return host, 'inconclusivo', codigos
+    amostra = [(h, u) for h, u in hosts.items() if not h.endswith('\0total')]
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        resultados_host = list(ex.map(checar_host, amostra))
+    hosts_rel = [{'host': h, 'status': s, 'itens': hosts.get(h + '\0total', 0),
+                  'codigos_amostra': codigos}
+                 for h, s, codigos in sorted(resultados_host)]
+    mudancas = []
+    for nome, n in sorted(contagens.items()):
+        antes = (ant.get('contagens') or {}).get(nome)
+        if antes is not None and antes != n:
+            mudancas.append({'arquivo': nome, 'antes': antes, 'agora': n})
+    rel = {'arquivos_github': len(arquivos_github) if arquivos_github is not None else None,
+           'arquivos_locais': len(contagens),
+           'itens_total_local': sum(contagens.values()),
+           'contagens': contagens,
+           'mudancas_contagem': mudancas,
+           'adultos_mais18_itens': sum(adultos_local.values()),
+           'adultos_arquivos_github': len(adultos_github) if adultos_github is not None else None,
+           'hosts': hosts_rel,
+           'hosts_mortos': [h['host'] for h in hosts_rel if h['status'] == 'morto']}
+    snap_path.write_text(json.dumps({'contagens': contagens,
+                                     'arquivos_github': arquivos_github},
+                                    ensure_ascii=False, indent=1), encoding='utf-8')
+    return rel
+
+def validar_fontes():
+    """Modo seco: busca cada fonte nova uma vez e imprime contagens.
+    NÃO testa streams (nem Pluto) e não grava snapshots."""
+    print('Validação dos coletores (sem testar streams):')
+    for nome_fonte in FONTES_EXTRAS:
+        if nome_fonte in DESLIGADAS:
+            print(f'  {nome_fonte}: desligada')
+            continue
+        try:
+            canais, meta = COLETORES[nome_fonte]()
+            if not canais:
+                print(f'  {nome_fonte}: INDISPONÍVEL (coletor sem canais) {meta}')
+            else:
+                print(f'  {nome_fonte}: {len(canais)} canais {meta}')
+        except Exception as e:
+            print(f'  {nome_fonte}: INDISPONÍVEL ({e})')
+    if not SEM_ONDEMAND:
+        arquivos = _listar_github(ONDEMAND_API)
+        locais = len(list(ONDEMAND_LOCAL.glob('*.m3u'))) if ONDEMAND_LOCAL.is_dir() else 0
+        print(f'  ondemand: arquivos no GitHub: '
+              f'{len(arquivos) if arquivos is not None else "API indisponível"} | '
+              f'espelho local: {locais} arquivos (sem amostra de hosts na validação)')
+
+
+
 def relatorio_publico(rel):
     """Versão pública do relatório, sem expor as fontes por completo.
 
     O relatório commitado no repo (público) NÃO leva URLs de stream nem
     detalhes das fontes: só contagens e nomes de canais. O relatório
-    completo, com URLs e detalhes, fica só na checagem local (daqui).
+    completo, com URLs e detalhes, fica só na checagem local.
     """
     import copy
     pub = copy.deepcopy(rel)
-    for info in pub.get('listas', {}).values():
-        for itens in info.get('detalhes', {}).values():
-            for d in itens:
-                d.pop('url', None)
+    def limpar(obj):
+        if isinstance(obj, dict):
+            for chave in list(obj):
+                if chave in ('url', 'url_atual', 'url_nova', 'url_backup',
+                             'stream', 'stream_url', 'urls_alternativas',
+                             'hosts'):
+                    del obj[chave]
+                elif chave == 'erro' and isinstance(obj[chave], str):
+                    obj[chave] = re.sub(r'https?://\S+', '[endereço removido]',
+                                        obj[chave])
+                else:
+                    limpar(obj[chave])
+        elif isinstance(obj, list):
+            for item in obj:
+                limpar(item)
+    limpar(pub)
     for f in pub.get('fontes', {}).values():
         if not isinstance(f, dict):
             continue
         for chave in [k for k in f if k.endswith('_detalhe')]:
-            del f[chave]
+            itens = f[chave]
+            # detalhe público = só os nomes, sem URL nem grupo
+            f[chave] = [i.get('nome', '') if isinstance(i, dict) else i
+                        for i in itens] if isinstance(itens, list) else itens
         if isinstance(f.get('trocas_seguras'), list):
             f['trocas_seguras'] = len(f['trocas_seguras'])
+    if isinstance(pub.get('ondemand'), dict):
+        # hosts são detalhe de fonte: público só com contagens
+        if isinstance(pub['ondemand'].get('hosts_mortos'), list):
+            pub['ondemand']['hosts_mortos'] = len(pub['ondemand']['hosts_mortos'])
     pub['trocas_seguras'] = [{'nome': t.get('nome', ''), 'fonte': t.get('fonte', '')}
                              for t in pub.get('trocas_seguras', [])]
     pub['nota'] = ('Relatório público: sem URLs de stream e sem detalhes das '
@@ -543,6 +1103,31 @@ def main():
         print(f"soultv: {s['total']} canais ({s['origem']}) | com stream: {s['com_stream']} | cobertos: {s['cobertos']} | novos: {s['novos']} | novos vivos: {s['novos_vivos']} | trocas seguras: {len(s['trocas_seguras'])}")
     except Exception as e:
         print('erro soultv:', e)
+    # 3e. fontes extras comparadas (ISTVPLAY, Rede ITV, XTTV, Televisão.TV,
+    # Worlds, Online, Kuriakos/HALLO, Olhos na TV, Catálogo) — cada uma isolada:
+    # se uma falhar, entra como indisponível e a checagem segue.
+    try:
+        rodar_fontes_extras(listas, resultados, rel)
+    except Exception as e:
+        print('erro fontes extras:', e)
+    # 3f. cobertura leve da pasta on-demand (contagens + amostra por host)
+    if not SEM_ONDEMAND:
+        try:
+            od = cobertura_ondemand()
+            rel['ondemand'] = od
+            print(f"ondemand: {od['arquivos_github']} arquivos no GitHub | "
+                  f"{od['itens_total_local']} itens (espelho local) | "
+                  f"hosts: {len(od['hosts'])} | mortos: {od['hosts_mortos']} | "
+                  f"mudanças de contagem: {len(od['mudancas_contagem'])}")
+        except Exception as e:
+            rel['ondemand'] = {'indisponivel': True, 'erro': str(e)[:200]}
+            print('ondemand: INDISPONÍVEL nesta rodada (', e, ')')
+    # bloqueados após reteste, nominalmente (regra do Lu-a-png, 14/12)
+    rel['bloqueados_apos_reteste'] = sorted(set(
+        d['nome'] for lista in rel['listas'].values()
+        for d in lista['detalhes'].get('bloqueado', [])))
+    if rel['bloqueados_apos_reteste']:
+        print('bloqueados após reteste:', ', '.join(rel['bloqueados_apos_reteste']))
     # 4. salva relatório (versão PÚBLICA: sem URLs nem detalhes das fontes;
     #    o relatório completo fica só na checagem local)
     rel_pub = relatorio_publico(rel)
@@ -556,4 +1141,7 @@ def main():
         print('  -', t['nome'], '| fonte:', t.get('fonte', ''))
 
 if __name__ == '__main__':
-    main()
+    if VALIDAR_FONTES:
+        validar_fontes()
+    else:
+        main()

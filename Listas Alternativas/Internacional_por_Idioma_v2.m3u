@@ -942,7 +942,7 @@ https://aka-live1050.delivery.roku.com/a35e5260-14c9-48d4-a704-1ffb9f92e57c/t2-o
 #EXTINF:-1 tvg-name="Mi Casa" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fba2f51d-9bc8-418d-ae07-14e84f6e7fc8/channel_logo_1500x1000_light.png.png" group-title="Variedades em Espanhol",Mi Casa
 https://d1si3n1st4nkgb.cloudfront.net/10502/89006011/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=89006011&ads.xumo_streamId=89006011&ads.channelId=89006011&ads.caid=IndigeniusMiCasaSpanish&ads.csid=samsungtvplus_es_indigeniusmicasaspanish_ssai&ads._fw_content_language=es&ads.xumo_platform=samsung
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="https://i.imgur.com/H6oHlis.png" group-title="Religiosos em Português",Rede Gospel
-https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/chunklist.m3u8
 #EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21" tvg-logo="https://i.imgur.com/ZHO33ib.png" group-title="Religiosos em Português",Rede Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/master.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Rede_Vida_logo.png" group-title="Religiosos em Português",Rede Vida

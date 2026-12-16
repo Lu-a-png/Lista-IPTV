@@ -448,7 +448,7 @@ https://stmv5.samcast.com.br/marcos3057/marcos3057/playlist.m3u8
 #EXTINF:-1 tvg-id="TVParaense.br" tvg-name="TV Paraense" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Tvparaenselogo.png" group-title="TV Aberta",TV Paraense
 https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo" tvg-logo="" group-title="TV Aberta",TV Paraná Turismo
-https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-id="TVPlanalto.br" tvg-name="TV Planalto" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_106_1767831555.png" group-title="TV Aberta",TV Planalto
 https://pop.uniquetv.com.br/hls/tvplanaltonorte.m3u8
 #EXTINF:-1 tvg-id="TVPlug.br" tvg-name="TV Plug" tvg-logo="" group-title="TV Aberta",TV Plug

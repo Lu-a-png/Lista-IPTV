@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Canal Exemplo" tvg-logo="https://exemplo.invalid/logo.png" group-title="TV Aberta",Canal Exemplo
-http://painel.exemplo.invalid:8080/live/usuario_teste/senha_teste/77.ts
-#EXTINF:-1 tvg-name="Filme Exemplo (2020)" tvg-logo="https://exemplo.invalid/capa.jpg" group-title="Filmes | Ação",Filme Exemplo (2020)
-http://painel.exemplo.invalid:8080/movie/usuario_teste/senha_teste/101.mkv
-#EXTINF:-1 tvg-name="Série Exemplo S01 E01" group-title="Séries",Série Exemplo S01 E01
-http://painel.exemplo.invalid:8080/series/usuario_teste/senha_teste/9001.mp4

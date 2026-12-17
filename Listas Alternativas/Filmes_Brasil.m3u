@@ -53,6 +53,8 @@ https://amg00353-amg00353c29-tcl-us-6383.playouts.now.amagi.tv/playlist.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimemovie-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="Netmovies.br" tvg-name="Netmovies" tvg-logo="" group-title="Filmes",Netmovies
 http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/663b9de4f999220008230fa8/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D
+#EXTINF:-1 tvg-id="Netmovies.br" tvg-name="Netmovies" tvg-logo="" group-title="Filmes",Netmovies
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalcon/RestreamLive/v1/6a731cc3056f7bc47781e9fc/main.m3u8
 #EXTINF:-1 tvg-id="PlaypocaFilmes.br" tvg-name="Playpoca Filmes" tvg-logo="" group-title="Filmes",Playpoca Filmes
 http://168.205.87.198:8555/live/1355/123456/326.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineFamilia.br" tvg-name="Pluto TV Cine Família" tvg-logo="" group-title="Filmes",Pluto TV Cine Família
@@ -73,6 +75,8 @@ https://origin-fast.b-cdn.net/SOPLAY_MOVIES/index.m3u8
 https://origin-fast.b-cdn.net/BORAFILMES_FAST/index.m3u8
 #EXTINF:-1 tvg-name="Entretendo" tvg-logo="https://images.nxtv.com.br/resize/iQ02joBRV0x6z3UQs3sQuTzvIHW8ABdH3rBExHco.png" group-title="Filmes",Entretendo
 https://origin-fast.b-cdn.net/ENTRETENDO_FAST/index.m3u8
+#EXTINF:-1 tvg-name="Entretendo" tvg-logo="https://images.nxtv.com.br/resize/iQ02joBRV0x6z3UQs3sQuTzvIHW8ABdH3rBExHco.png" group-title="Filmes",Entretendo
+https://cdn-5.nxplay.com.br/ENTRETENDO/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Film Plus" tvg-logo="https://images.nxtv.com.br/resize/6a6788aea7b1d_1785170094.png" group-title="Filmes",Film Plus
 https://origin-fast.b-cdn.net/FILM_PLUS/index.m3u8
 #EXTINF:-1 tvg-name="Film Family" tvg-logo="https://images.nxtv.com.br/resize/6a678809e30de_1785169929.png" group-title="Filmes",Film Family
@@ -99,6 +103,10 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/daf56ed11a10
 https://origin-fast.b-cdn.net/FILM_EMOTION/index.m3u8
 #EXTINF:-1 tvg-name="Sony One Emoções" tvg-logo="https://televisao.tv/images/sony-one-emocoes.webp" group-title="Romance",Sony One Emoções
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Emoções" tvg-logo="https://televisao.tv/images/sony-one-emocoes.webp" group-title="Romance",Sony One Emoções
+https://f9387554367349db8374885adb2d48cf.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-br_SonyOneEmocoes/playlist.m3u8?ManoTV
+#EXTINF:-1 tvg-name="Sony One Emoções" tvg-logo="https://televisao.tv/images/sony-one-emocoes.webp" group-title="Romance",Sony One Emoções
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmesSuspense.br" tvg-name="Pluto TV Filmes Suspense" tvg-logo="" group-title="Suspense",Pluto TV Filmes Suspense
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f171d3442a0500007362f22/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
 #EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="Runtime Crime" tvg-logo="" group-title="Suspense",Runtime Crime

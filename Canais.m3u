@@ -1919,6 +1919,8 @@ https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
 #EXTINF:-1 tvg-id="tv.aparecida.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/2018091805332321logotipo_da_tv_aparecida.png" group-title="Religiosos",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="tv.aparecida.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/2018091805332321logotipo_da_tv_aparecida.png" group-title="Religiosos",TV Aparecida
+https://origin-fast.b-cdn.net/TV_APARECIDA/index.m3u8
+#EXTINF:-1 tvg-id="tv.aparecida.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/2018091805332321logotipo_da_tv_aparecida.png" group-title="Religiosos",TV Aparecida
 https://iptv-nexus-xtream.bulutworks.workers.dev/play/814.m3u8
 #EXTINF:-1 tvg-id="tv.aparecida.br" tvg-logo="https://listaiptvbrasil.com/logos/imagens/2018091805332321logotipo_da_tv_aparecida.png" group-title="Religiosos",TV Aparecida
 http://170.83.16.50/TV_APARECIDA/index.m3u8
@@ -3201,7 +3203,7 @@ https://stmv2.centralcast.com.br/central/central/playlist.m3u8
 #EXTINF:-1 group-title="Canais Abertos e Regionais",PLOUS TV
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
 #EXTINF:-1 group-title="Canais Abertos e Regionais",TV Cruzeiro do Brasil
-https://tcbnacional.redetcb.com.br/api/hls/tv384bf02dac/index.m3u8
+https://painel.redetcb.com.br/hls/480c25f679/index.m3u8
 #EXTINF:-1 group-title="Canais Abertos e Regionais",IETV
 https://stmv2.painelvideocast.com.br/7976/7976/playlist.m3u8
 #EXTINF:-1 group-title="Canais Abertos e Regionais",TV Luzilândia

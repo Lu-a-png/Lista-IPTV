@@ -2255,6 +2255,8 @@ https://iptv-nexus-xtream.bulutworks.workers.dev/play/770.m3u8
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://i.imgur.com/NJCEHbQ.png" group-title="Religiosos em Português",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/master.m3u8
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://i.imgur.com/NJCEHbQ.png" group-title="Religiosos em Português",TV Aparecida
+https://origin-fast.b-cdn.net/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-id="TVManaBrasil.br" tvg-name="TV Maná Brasil" tvg-logo="https://static.wixstatic.com/media/bc26fa_37a468a15e8e49bba8cfdf0c7a99af19~mv2.png/v1/fill/w_363,h_151,al_c,lg_1,q_85,enc_avif,quality_auto/LOGO_TV_MANA_BRASIL_V4-396x108-1.png" group-title="Religiosos em Português",TV Maná Brasil
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaBrasil.br" tvg-name="TV Maná Brasil" tvg-logo="https://static.wixstatic.com/media/bc26fa_37a468a15e8e49bba8cfdf0c7a99af19~mv2.png/v1/fill/w_363,h_151,al_c,lg_1,q_85,enc_avif,quality_auto/LOGO_TV_MANA_BRASIL_V4-396x108-1.png" group-title="Religiosos em Português",TV Maná Brasil

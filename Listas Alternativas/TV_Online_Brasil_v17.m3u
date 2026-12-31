@@ -129,6 +129,10 @@ https://stmv7.voxtvhd.com.br/celso6243/celso6243/playlist.m3u8
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 #EXTINF:-1 tvg-id="Playtv.br" tvg-name="Playtv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/play-tv-br.png" group-title="TV Aberta",Playtv
 https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="Playtv.br" tvg-name="Playtv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/play-tv-br.png" group-title="TV Aberta",Playtv
+https://origin-fast.b-cdn.net/PLAY_TV/index.m3u8
+#EXTINF:-1 tvg-id="Playtv.br" tvg-name="Playtv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/play-tv-br.png" group-title="TV Aberta",Playtv
+https://cdn-tiva-maystreaming-cloudecast-com.soultv.com.br/playtv/index.m3u8
 #EXTINF:-1 tvg-id="PlenaTV.br" tvg-name="Plena TV" tvg-logo="https://blogdavania.com/wp-content/uploads/2026/08/Plena-TV-330x330-1.jpg" group-title="TV Aberta",Plena TV
 https://cdn.live.br1.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 #EXTINF:-1 tvg-id="PoopTV.br" tvg-name="PoopTV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_93_1767830290.png" group-title="TV Aberta",PoopTV
@@ -241,6 +245,8 @@ https://video02.logicahost.com.br/canal11teretv/canal11teretv/playlist.m3u8
 https://video05.logicahost.com.br/toptvonbrasil/toptvonbrasil/playlist.m3u8
 #EXTINF:-1 tvg-id="TubaCastTV.br" tvg-name="TubaCast TV+" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1786971089.png" group-title="TV Aberta",TubaCast TV+
 https://tv.rbti.tv.br/rbti4/index.m3u8
+#EXTINF:-1 tvg-id="TubaCastTV.br" tvg-name="TubaCast TV+" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1786971089.png" group-title="TV Aberta",TubaCast TV+
+https://origin-fast.b-cdn.net/RBTi_TUBACAST/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica" tvg-logo="" group-title="TV Aberta",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAFolha.br" tvg-name="TV A Folha" tvg-logo="" group-title="TV Aberta",TV A Folha
@@ -269,6 +275,8 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 https://srt01.logicahost.com.br/a10mais/index.m3u8
 #EXTINF:-1 tvg-id="TVAracati.br" tvg-name="TV Aracati" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_74_1781318065.png" group-title="TV Aberta",TV Aracati
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAracati.br" tvg-name="TV Aracati" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_74_1781318065.png" group-title="TV Aberta",TV Aracati
+https://livedata.xttv.com.br/live/17f991e9-e841-4aed-bce6-e4b53969d117/playlist.m3u8
 #EXTINF:-1 tvg-id="TVArapuan.br" tvg-name="TV Arapuan" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/0a/Logomarca_TV_Arapuan.png" group-title="TV Aberta",TV Arapuan
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAratu.br" tvg-name="TV Aratu" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/60/Logotipo_da_TV_Aratu.png" group-title="TV Aberta",TV Aratu
@@ -541,6 +549,8 @@ https://video04.logicahost.com.br/santiagoproducoes/santiagoproducoes/playlist.m
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-id="TVSonora.br" tvg-name="TV Sonora" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="TV Aberta",TV Sonora
 https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8?hls_ctx=8vx8c428
+#EXTINF:-1 tvg-id="TVSonora.br" tvg-name="TV Sonora" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="TV Aberta",TV Sonora
+https://video11.logicahost.com.br/tvsonora/tvsonora/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Sonora" tvg-logo="https://televisao.tv/images/tv-sonora.webp" group-title="TV Aberta" tvg-id="TVSonora.br",TV Sonora
 https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTodoDia.br" tvg-name="TV Todo Dia" tvg-logo="" group-title="TV Aberta",TV Todo Dia

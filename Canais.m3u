@@ -42,6 +42,8 @@ https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BR/fala_
 https://5c483b9d1019c.streamlock.net:443/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",Energia TV
 https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
+#EXTINF:-1 tvg-id="Eutv.br" tvg-name="EUTV" tvg-logo="https://i.imgur.com/8PxpamC.png" group-title="Canais Abertos e Regionais",EUTV
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",Iblizz
 https://srv3.zcast.com.br/grupo1970/grupo1970/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Canais Abertos e Regionais",ISTV Baixada Santista
@@ -68,6 +70,8 @@ https://tvgrandenatalhdtv.duckdns.org:3334/hls/redelivretv.m3u8
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KVdTi0M.png" group-title="Canais Abertos e Regionais",Rede Meio Norte (720p)
 https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BR/rede_meio_norte_720p_a3ad8708.m3u8
+#EXTINF:-1 tvg-id="SBC.br" tvg-name="REDE SBC" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="Canais Abertos e Regionais",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="Canais Abertos e Regionais",Rede SPTV (360p)
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="Canais Abertos e Regionais",Rede SPTV (360p)
